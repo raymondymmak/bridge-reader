@@ -215,7 +215,7 @@ const EMBEDDED_SCHEMA = {
       type: "object", additionalProperties: false,
       required: ["status", "basis", "attribution", "shareAlike", "reviewedBy", "reviewedAt"],
       properties: {
-        status: { enum: ["public-domain-us", "public-domain-worldwide", "cc0", "cc-by-4.0", "cc-by-sa-4.0"] },
+        status: { enum: ["public-domain-us", "public-domain-us-gov", "public-domain-worldwide", "cc0", "cc-by-4.0", "cc-by-sa-4.0"] },
         basis: { type: "string", minLength: 8 }, attribution: { type: "string", minLength: 1 },
         shareAlike: { type: "boolean" }, reviewedBy: { type: "string", minLength: 1 }, reviewedAt: { type: "string", minLength: 1 },
       },

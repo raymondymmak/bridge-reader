@@ -20,7 +20,7 @@ const BANDS = {
   C: { o: [9.0, 12.5], p: [6.0, 8.0], g: [3.5, 5.5], words: 1400 },
 };
 const TOL = 0.8;
-const ACCEPTED_LICENSE = ["public-domain-us", "public-domain-worldwide", "cc0", "cc-by-4.0", "cc-by-sa-4.0"];
+const ACCEPTED_LICENSE = ["public-domain-us", "public-domain-us-gov", "public-domain-worldwide", "cc0", "cc-by-4.0", "cc-by-sa-4.0"];
 const isX = (p) => p && typeof p.x === "string" && p.x.length > 0;
 const xIndexes = (story) => (story.paras || []).map((p, i) => (isX(p) ? i : -1)).filter((i) => i >= 0);
 const wordCount = (s) => wordsOf(s).length;
@@ -417,6 +417,17 @@ export function validateStory(story, sourceText, ctx = {}) {
     // provenance.md match is a build-time concern; here check basis mentions the year.
     if (typeof year === "number" && lic.basis && !String(lic.basis).includes(String(year)))
       warn("V14", "license.basis", `basis does not mention published year ${year} (provenance.md must agree)`);
+  }
+  if (lic.status === "public-domain-us-gov") {
+    // Statute-made public domain (17 U.S.C. §105): no publication-year gate
+    // — that is the point of the separate status. Instead the basis must
+    // evidence the statute/agency; a vague basis is an error, never a pass.
+    // (No phrase exemption on public-domain-us: this status exists so the
+    // old gate stays exact.)
+    if (!lic.basis || !/17\s*U\.?S\.?C\.?\s*§?\s*105|federal (agency|government)|government work/i.test(String(lic.basis)))
+      err("V14", "license.basis", "public-domain-us-gov requires basis evidencing 17 U.S.C. §105 / a federal agency or government work", "cite the statute and agency, e.g. 'U.S. federal government work under 17 U.S.C. §105'");
+    // shareAlike === false already enforced by the generic check above
+    // (expectShare is false for every non-cc-by-sa status).
   }
   if (lic.status === "public-domain-worldwide") {
     const dy = src.authorDeathYear;
