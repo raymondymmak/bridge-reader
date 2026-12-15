@@ -1,0 +1,45 @@
+Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos.
+
+“The IMAP mission is giving us a better view of our heliosphere and home in the universe than ever before,” said Joe Westlake, director of NASA’s Heliophysics Division at the agency’s headquarters in Washington. “The step-up in resolution IMAP provides is like seeing mountain ranges and rivers where before we could only see continents.”
+
+The high-resolution data is unveiling structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. It is also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in the local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.
+
+“These structures are important because each one of them represents a different physical process taking place in the outer heliosphere,” said Matina Gkioulidou, IMAP project scientist at Johns Hopkins Applied Physics Laboratory. “We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like. We’re finally getting a clearer picture.”
+
+Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. The mission builds on the legacy of NASA’s IBEX (Interstellar Boundary Explorer), which first mapped the heliosphere in 2009.
+
+“The step-up in the quality of the observations is so great that even with six months of data from IMAP, we can already answer questions that nearly two decades of IBEX data couldn’t,” said David McComas, IMAP principal investigator at Princeton University. McComas is also the principal investigator of the IBEX mission.
+
+The new findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on Dec. 7 and 8.
+
+The IMAP mission charts the heliosphere with instruments that collect energetic neutral atoms, or ENAs. Many ENAs originate as positively charged particles in the solar wind — the material constantly expelled by the Sun in powerful gusts. After racing across the solar system, some of these particles pick up electrons at the edge of the heliosphere. In this interaction, those positively charged particles become neutral, creating energetic neutral atoms. Some newly formed ENAs then travel back toward the Sun.
+
+Charged particles are forced to follow magnetic field lines, but ENAs travel in straight lines, unaffected by the twisting, turbulent magnetic fields that permeate space and shape the boundary of the heliosphere. This means scientists can track where these atomic messengers came from to map the heliosphere’s boundary and study distant regions of space.
+
+With advanced instrumentation, IMAP is providing much clearer observations of ENAs than before. The instruments measure ENAs spanning an energy range 15 times larger than before and up to 100 times higher sensitivity and resolution. This expanded look revealed that some ENAs originate from particles in interstellar space, not the Sun.
+
+The new ENA maps revealed a never-before-seen wispy structure in the heliosphere called the filament. This structure was predicted by scientists, but earlier instruments couldn’t resolve it.
+
+Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle. During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere.
+
+The filament provides the first evidence of such a vortex at the edge of the heliosphere. Since these vortices move over time, scientists will continue to track the filament’s position to help confirm its origin.
+
+The boundary of the heliosphere is an important shield against cosmic rays coming from across the galaxy, and these findings show this region is complex.
+
+“These findings could help us better understand how this region of space filters away cosmic rays,” said Eric Zirnstein, IMAP scientist at the University of Alabama in Huntsville.
+
+As the Sun travels through space, interstellar winds and magnetic fields press against the heliosphere, much like wind pushes on a windsock. As a result, the heliosphere has a tail extending behind it.
+
+In 2013, data from IBEX showed the tail region contained distinct populations of ENA particles that showed up on the heliosphere maps as four lobes. The lobes are created by fast and slow streams of solar wind, and their orientations are an important indicator of the direction of interstellar magnetic fields.
+
+The IMAP data now shows a new structure in the central region of the tail between the lobes, though its cause is not yet clear.
+
+“We’re now going back and forth between the observations and models to help us refine our understanding of what’s going on here,” said Frederic Allegrini, IMAP scientist at the Southwest Research Institute.
+
+Data from IMAP also shows that a previously identified structure does not exist. Known as the “belt,” this structure appeared as a wide band in maps from NASA’s Cassini mission but was absent from IBEX observations. The new IMAP data revealed that the belt actually is a collection of distinct heliospheric structures that couldn’t previously be seen.
+
+“It is like we finally put our glasses on and can see our heliosphere at high energies in much greater detail,” Gkioulidou said.
+
+These findings also inform scientists’ understanding of the heliosphere’s shape. Previously, some scientists thought the belt indicated the heliosphere was largely spherical, with only a short tail like a raindrop. The absence of a belt likely supports the leading theory that the heliosphere is elongated, like a windsock.
+
+The IMAP maps give scientists a closer look at a large structure called the “ribbon.” The ribbon forms through interactions between the solar wind and interstellar magnetic fields that flow around the heliosphere. Like water streaming around a sandbar in a river, these interstellar magnetic fields part around the heliosphere. The ribbon is formed as those parting magnetic fields trap charged particles along a band around the heliosphere. The new higher-resolution maps show this feature is much narrower than previously thought.
