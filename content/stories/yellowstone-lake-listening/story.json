@@ -15,7 +15,7 @@
   "paras": [
     {
       "x": "[[An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents.|A mic placed deep in Yellowstone Lake recorded CO2 bubbles at hot vents.|Deep mic heard CO2 bubbles.]] [[Could this be a clue about how some hydrothermal explosions begin?|Could this clue how some hot explosions start?|Clue to explosion starts?]]",
-      "gs": "A mic deep in the lake heard carbon dioxide bubbles at hot vents. Could that clue how hot explosions start?",
+      "gs": "A mic deep in the lake heard carbon dioxide bubbles at hot vents. Could that clue how some hot explosions start?",
       "zh": "一个放在黄石湖最深处的水下麦克风，录到了地热喷口处二氧化碳气泡的形成。这会是理解某些地热爆炸如何开始的线索吗？",
       "h": "Question + column credit",
       "omitBefore": "the article’s standfirst is kept here as the opening question"
@@ -26,8 +26,8 @@
       "zh": "《黄石破火山口编年史》是黄石火山观测站科学家撰写的每周专栏。本周的文章由美国地质调查局加州火山观测站的研究地质学家詹妮弗·莱维基撰写。"
     },
     {
-      "x": "[[Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water.|Visitors on the shore see cold blue water.|Shore visitors see cold blue.]] Beneath it lies one of Yellowstone’s most [[vigorous hydrothermal areas|very active hot-water areas|very active hot areas|vigorous]] , with [[more than 250 vents mapped on the lake floor|over 250 vents found on the lake floor|over 250 floor vents]], mostly in [[the northern basin and West Thumb, both inside the Yellowstone Caldera|the north basin and West Thumb, both inside the caldera|north basin and West Thumb in caldera|caldera]]. [[These vents release not just hot water but gas|These vents let out hot water and gas|Vents let out hot gas]], and scientists have found that the gas can be heard . [[Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.|Listening can clue us how some lake-floor explosions may start.|Listening clues explosion starts.]]",
-      "gs": "Visitors see cold blue water. Below lie over 250 hot vents in the caldera. The vents give off hot water and gas you can hear. Listening may clue how blasts start.",
+      "x": "[[Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water.|Visitors on the shore see cold blue water.|Shore visitors see cold blue.]] Beneath it lies one of Yellowstone’s most [[vigorous hydrothermal areas|very active hot-water areas|very active hot areas|vigorous]] , with [[more than 250 vents mapped on the lake floor|over 250 vents found on the lake floor|over 250 floor vents]], mostly in [[the northern basin and West Thumb, both inside the Yellowstone Caldera|the north basin and West Thumb, both inside the caldera|north basin and West Thumb in caldera|caldera]]. [[These vents release not just hot water but gas|These vents let out hot water and gas|Vents let out hot gas]], and scientists have found that the gas can be heard . [[Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.|Listening can clue us how some lake-floor explosions may start.|Listening may clue how lake-floor explosions start.]]",
+      "gs": "Visitors see cold blue water. Below lie over 250 hot vents in the caldera. The vents give off hot water and gas you can hear. Listening may clue how some lake-floor blasts start.",
       "zh": "站在湖边的游客看到的似乎是冰冷的蓝水。水下却躺着黄石最活跃的地热区之一，湖底绘有250多个喷口，大多在北盆地和西拇指，都在黄石破火山口内。这些喷口不仅释放热水，还释放气体，科学家发现这些气体可以被听见。倾听这些声音，或许能为湖底某些地热爆炸如何开始提供线索。",
       "h": "The hidden hot lake",
       "dp": {
@@ -44,8 +44,8 @@
       "h": "Deep Hole heat"
     },
     {
-      "x": "The vents are [[fed mostly by steam boiling off deeper hydrothermal water|mostly fed by steam from deeper hot water|fed by deep steam]] . The steam carries [[carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)|carbon dioxide gas and hydrogen sulfide gas|CO2 gas]]. [[As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved.|As steam rises into cold mud at the bottom it turns back to water, but much CO2 stays mixed in.|Steam condenses; CO2 stays mixed.]] [[The resulting fluids are saturated with CO 2 .|The water that forms is full of dissolved CO2 — it can hold no more.|Water full of CO2.]] [[Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure.|Like a sealed soda bottle, they fizz at once if pressure drops a little.|Sealed soda: fizz on pressure drop.]] [[Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.|Formed bubbles are surely CO2. Steam bubbles vanish fast in cold water.|Bubbles are CO2, not steam.]]",
-      "gs": "Steam from deep hot water carries gases up. In cold mud it turns to water, but carbon dioxide stays mixed in. The water is full of gas, like sealed soda ready to fizz. Formed bubbles must be carbon dioxide, not steam.",
+      "x": "The vents are [[fed mostly by steam boiling off deeper hydrothermal water|mostly fed by steam from deeper hot water|fed by deep steam]] . The steam carries [[carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)|carbon dioxide gas and hydrogen sulfide gas|CO2 gas]]. [[As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved.|As steam rises into cold mud at the bottom it turns back to water, but much CO2 stays mixed in.|Steam turns to water but CO2 stays mixed in.]] [[The resulting fluids are saturated with CO 2 .|The water that forms is full of dissolved CO2 — it can hold no more.|Water full of CO2.]] [[Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure.|Like a sealed soda bottle, they fizz at once if pressure drops a little.|Sealed soda: fizz on pressure drop.]] [[Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.|Formed bubbles are almost surely CO2. Steam bubbles vanish fast in cold water.|Bubbles are CO2, not steam.]]",
+      "gs": "Steam from deep hot water carries gases up. In cold mud it turns to water, but carbon dioxide stays mixed in. The water is full of gas, like sealed soda ready to fizz. Formed bubbles are almost certainly carbon dioxide, not steam.",
       "zh": "这些喷口主要由从更深处地热水沸腾出的蒸汽供水。蒸汽携带二氧化碳和硫化氢气体。蒸汽升到冰冷的湖底沉积物中时凝结成水，但大部分二氧化碳仍溶解其中。由此形成的流体中二氧化碳饱和。它们像一瓶未开的汽水，只要压力稍降就会冒泡。形成的任何气泡几乎肯定是二氧化碳，因为蒸汽气泡在冷水中会迅速凝结。",
       "h": "Soda-bottle water",
       "dp": {
@@ -59,7 +59,7 @@
       "views": "soda-view"
     },
     {
-      "x": "[[Gas bubbles make sound.|Gas bubbles make sound.|Bubbles make sound.]] [[As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell.|Each new bubble rings like a tiny bell.|Bubble rings like tiny bell.]] [[Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes|Underwater mics listen for gas leaks in volcano lakes|Mics listen for lake gas|hydrophone]], [[so HD-YLAKE researchers tried the approach in Yellowstone Lake.|so lake researchers tried it in Yellowstone Lake.|so they tried it here.]]",
+      "x": "[[Gas bubbles make sound.|Gas bubbles make sounds you can hear.|Gas bubbles make sounds.]] [[As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell.|Each new bubble rings like a tiny bell.|Each bubble rings like a tiny bell.]] [[Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes|Underwater mics listen for gas leaks in volcano lakes|Underwater mics listen for gas in lakes|hydrophone]], [[so HD-YLAKE researchers tried the approach in Yellowstone Lake.|so lake researchers tried it in Yellowstone Lake.|so they tried it here.]]",
       "gs": "Bubbles ring as they form, like tiny bells. Underwater mics already listen for gas in volcano lakes. The team tried that here.",
       "zh": "气体气泡会发出声音。气泡形成时，会以由其大小决定的音高短暂鸣响，像一口小钟。水下麦克风（水听器）已用于追踪火山湖中泄漏的气体，因此HD-YLAKE研究人员在黄石湖尝试了同样的方法。",
       "h": "Listening for bubbles",
@@ -67,7 +67,7 @@
     },
     {
       "x": "[[One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight.|One August evening the team set a hydrophone on the Deep Hole floor, 115 m down and 100 m from the vents, and listened all night for 13 hours.|August night: mic down 115 m.|hydrophone]] For about three hours that evening, [[it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor.|it heard 66 clear pings from CO2 bubbles near the floor.|66 bubble pings heard.]] [[The bubbles were roughly 3 to 7 cm (1 to 3 in) across.|The bubbles were about 3 to 7 cm wide.|Bubbles 3–7 cm wide.]] [[Then the activity stopped as suddenly as it began.|Then it stopped as suddenly as it started.|Then sudden stop.]]",
-      "gs": "One night the team left a mic 115 m down for 13 hours. In three hours it heard 66 bubble pings. Bubbles were 3 to 7 cm wide. Then all stopped.",
+      "gs": "One August evening the team left a mic 115 m down for 13 hours. For about three hours that evening it heard 66 bubble pings, then all stopped. Bubbles were 3 to 7 cm wide.",
       "zh": "一个八月的傍晚，团队把一个水听器放在深洞湖底约115米深处，离主喷口区约100米，录了13个小时。当晚约三个小时里，它捕捉到66声清晰的“叮”声，来自湖底附近形成的二氧化碳气泡。气泡直径约3到7厘米。活动像开始时一样突然停止了。",
       "h": "One night of pings",
       "dp": {
@@ -77,8 +77,8 @@
       }
     },
     {
-      "x": "[[More telling was what came just before the bubbles.|More important was what happened just before the bubbles.|Before bubbles: clue.]] [[More than 70% of the pings were preceded, within about a second, by a very small pressure pulse|Over 70% of pings came within a second of a tiny pressure pulse|70% after tiny pulse|pulse]], [[likely caused by turbulence in hot fluid rising through the sediments.|likely stirred up by hot fluid pushing through the mud.|likely mud-stirred pulse.]] [[The bubbles tended to form just as pressure was dropping fastest.|Bubbles formed at fastest drop.|Bubbles at fastest drop.]] [[Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle.|Tiny brief pressure drops pulled CO2 out of the water, like opening soda.|Tiny drops pull CO2 out.]] [[This works only if the fluid already holds microscopic bubbles to act as seeds.|This needs tiny bubbles already in the fluid to start it.|Needs tiny seed bubbles.|seed]] [[The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .|The study, by Caudron, Vandemeulebrouck and Sohn, came out in 2022.|2022 study by three scientists.]]",
-      "gs": "Most pings came just after a tiny pressure pulse. Bubbles formed as pressure fell fastest. Tiny drops pulled gas out, like opening soda. That needs tiny seed bubbles. A 2022 study showed this.",
+      "x": "[[More telling was what came just before the bubbles.|More important was what happened just before the bubbles.|What came before matters more.]] [[More than 70% of the pings were preceded, within about a second, by a very small pressure pulse|Over 70% of pings came within a second of a tiny pressure pulse|Most pings followed a tiny pulse|pulse]], [[likely caused by turbulence in hot fluid rising through the sediments.|likely stirred up by hot fluid pushing through the mud.|It was likely stirred by hot fluid.]] [[The bubbles tended to form just as pressure was dropping fastest.|Bubbles formed at fastest drop.|Bubbles formed at the fastest drop.]] [[Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle.|Tiny brief pressure drops pulled CO2 out of the water, like opening soda.|Tiny drops pull CO2 out.]] [[This works only if the fluid already holds microscopic bubbles to act as seeds.|This needs tiny bubbles already in the fluid to start it.|This needs tiny seed bubbles in the water.|seed]] [[The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .|The study, by Caudron, Vandemeulebrouck and Sohn, came out in 2022.|A 2022 study by three scientists showed this.]]",
+      "gs": "Most pings came just after a tiny pressure pulse. Bubbles formed as pressure fell fastest. Tiny drops pulled gas out, like opening soda. That needs tiny seed bubbles. A 2022 study by Caudron, Vandemeulebrouck and Sohn showed this.",
       "zh": "更值得注意的是气泡出现之前的情况。70%以上的“叮”声，都在一秒左右内紧跟在一个很小的压力脉冲之后，这很可能是热流体在沉积物中上升时的湍流造成的。气泡往往在压力下降最快时形成。极短暂的微小压降就足以把二氧化碳从溶液中拽出来，就像打开汽水瓶一样。这只有在流体中已含有微小的气泡种子时才成立。该研究由科朗坦·科德龙、让·范德梅勒布鲁克和罗布·索恩完成，2022年发表于《通讯地球与环境》。",
       "h": "What came before the pings",
       "dp": {
@@ -105,7 +105,7 @@
     },
     {
       "x": "[[The lake’s giant craters formed differently.|The giant craters formed in another way.|Giant craters: different way.]] [[Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , possibly after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft).|Mary Bay, 2.5 km wide, formed about 13,000 years ago, perhaps when quake and tsunami cut the outlet and lake fell 14 m.|Mary Bay 13,000 years ago.]] [[Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome.|Elliott’s Crater formed 8,000 years ago, likely when a quake burst a gas-filled dome.|Elliott’s from quake-burst dome.]] [[In both, hot liquid water flashed to steam, a far more energetic process than gas expansion.|In both, hot water flashed to steam — far stronger than gas expanding.|Hot water flashed to steam.]]",
-      "gs": "Giant craters formed differently. Mary Bay formed 13,000 years ago after a quake and tsunami. Elliott’s formed 8,000 years ago when a quake burst a gas dome. Hot water flashed to steam in both.",
+      "gs": "Giant craters formed differently. Mary Bay (2.5 km wide) formed about 13,000 years ago. It may have formed after a quake and tsunami cut the outlet, dropping the lake 14 m. Elliott’s formed 8,000 years ago when a quake burst a gas dome. Hot water flashed to steam in both.",
       "zh": "湖中巨型火山口的形成方式不同。玛丽湾宽约2.5公里（1.5英里），约13,000年前形成，可能源于地震和海啸侵蚀了湖的出口，使水位下降约14米（46英尺）。埃利奥特火山口约8,000年前形成，人们认为它是由地震震裂一个充满气体的圆顶触发的。两者中，热水都闪蒸成蒸汽，这比气体膨胀猛烈得多。",
       "h": "Giant craters, different way"
     },
@@ -122,7 +122,7 @@
     },
     {
       "x": "[[The Deep Hole experiment lasted only one night.|The Deep Hole test lasted just one night.|One-night test.]] [[Still, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface.|Still, it proved a hydrophone can hear gas leaving the water as pressure shifts far below.|Hydrophone hears gas freed below.|hydrophone]] [[Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves .|Longer listening could show how often bursts come and if quakes, lake levels or wind waves stir them.|Longer lists: how often, what stirs?]] [[Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline.|With land gas stations at Mud Volcano listening all the time, lake recordings could show how the system breathes, above and below water.|With land stations: full breathing picture.]]",
-      "gs": "The test lasted one night. Still, it proved listening works. Longer listening could show how often bursts come. With land stations, we could hear the whole system breathe.",
+      "gs": "The test lasted one night. Still, it showed a hydrophone can hear gas leaving the water as pressure shifts far below the surface. Longer listening could show how often bursts come. With land stations, we could hear the whole system breathe.",
       "zh": "深洞实验只持续了一晚。尽管如此，它证明水听器能探测到湖面深处因压力变化而从溶液中逸出的气体。更长时间的记录可以揭示这些爆发多久发生一次，以及它们是否响应地震、水位变化或风浪。与陆地上泥火山持续运行的气体站配合，这类记录有助于显示黄石地热系统在水面上下如何“呼吸”。",
       "h": "One night proved listening",
       "xr": "stillshowed"
@@ -195,7 +195,7 @@
       "rar": "rare",
       "def": "About very hot water heated underground by rock or magma.",
       "zh": "地热的",
-      "ex": "hydrothermal vents forming at the lake floor",
+      "ex": "CO2 bubbles forming at hydrothermal vents",
       "parts": "hydro (water) + thermal (heat) = hot water underground",
       "ladder": [
         "hot underground water",
@@ -563,7 +563,7 @@
         ],
         [
           "Tiny drops free gas; a bigger sudden drop could explode",
-          "tiny|drop|earthquake|could|explosion"
+          "(tiny|small).{0,25}(drop|change).{0,80}(could|far more)"
         ]
       ],
       "model": "At 115 m the hydrophone heard 66 bubble pings in three hours, then sudden stop. Over 70% followed a tiny pressure pulse within a second, as pressure fell fastest. Tiny drops freed gas like opening soda — so a larger sudden drop could release far more."
@@ -606,7 +606,7 @@
           "longer|breath|mud volcano|waterline|recordings"
         ]
       ],
-      "model": "Pits and mud cores record small explosions over 6,500 years, the newest about 1860. Giant Mary Bay and Elliott’s craters formed when hot water flashed to steam after earthquakes. There is no sign a big blast is coming, but longer listening could show how the system breathes."
+      "model": "Pits and mud cores record small explosions over 6,500 years, the newest about 1860. Giant Mary Bay (2.5 km wide) may have formed when quake and tsunami cut the outlet 13,000 years ago; Elliott’s likely when a quake burst a gas dome. No big blast is coming, but longer listening could show how the system breathes."
     }
   ],
   "struct": {
@@ -1102,7 +1102,7 @@
         ],
         "intro": "One August evening. The hydrophone sits on the Deep Hole floor at 115 m, listening through the night while bubbles ping above it.",
         "quest": "Sort what the pings prove from what is still only a worry.",
-        "clue": "Pings followed tiny pressure pulses within a second. That proves small drops free gas. A big explosion is still only a could.",
+        "clue": "Timing is the clue: what came just before each ping?",
         "talk": [
           [
             "guide",
@@ -1164,9 +1164,9 @@
     "reviewedAt": "2026-12-15"
   },
   "review": {
-    "pass": 0,
-    "by": "BRID-6",
+    "pass": 2,
+    "by": "BRID-8",
     "at": "2026-12-15",
-    "findingsClosed": 0
+    "findingsClosed": 11
   }
 }
