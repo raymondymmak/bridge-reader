@@ -10,6 +10,7 @@
     "schema": { "const": "bridge-reader.story/1" },
     "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "minLength": 1 },
     "band": { "enum": ["A", "B", "C"] },
+    "bandBasis": { "enum": ["original", "plain"], "default": "original", "description": "Which layer the band grades (V6). 'original': Original FK in band range. 'plain' (news): Plain FK in band range, Gist >=2 below Plain, Original unconstrained except 14>=FK>=Plain. Absent = 'original'." },
     "text": {
       "type": "object",
       "additionalProperties": false,

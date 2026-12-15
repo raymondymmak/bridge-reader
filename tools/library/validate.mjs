@@ -202,21 +202,43 @@ export function validateStory(story, sourceText, ctx = {}) {
     if (p.gs) collect(p.gs, `paras[${i}].gs`, p);
   });
 
-  // V6 band and levels
+  // V6 band and levels. bandBasis (default "original"): with "original"
+  // (classics) the Original FK sits in the band range and Plain/Gist below
+  // it. With "plain" (news — originals almost never read at grade 3-4) the
+  // Plain FK sits in the band range, Gist is ≥2 below Plain, and the
+  // Original is unconstrained except FK ≤14 and FK ≥ Plain: the band names
+  // the reader the easy layers were validated for, and the story card
+  // prints all three grades.
   const grades = storyGrades(story);
   const band = BANDS[story.band];
+  const bandBasis = story.bandBasis === undefined ? "original" : story.bandBasis;
+  if (bandBasis !== "original" && bandBasis !== "plain")
+    err("V6", "bandBasis", `unknown bandBasis "${story.bandBasis}" (want "original" or "plain")`);
   if (band) {
-    const inRange = (label, v, [lo, hi]) => {
-      if (v < lo - TOL || v > hi + TOL)
-        err("V6", `band.${story.band}.${label}`, `${label} FK ${v.toFixed(1)} outside ${lo}–${hi} (±${TOL}) for band ${story.band}`);
-    };
-    inRange("original", grades.o.grade, band.o);
-    inRange("plain", grades.p.grade, band.p);
     const gUsed = grades.gPara.words >= 10 ? grades.gPara : grades.gInline;
-    inRange("gist", gUsed.grade, band.g);
     if (grades.o.words > band.words) err("V6", "band", `original word count ${grades.o.words} > ${band.words} for band ${story.band}`);
-    if (grades.o.grade - gUsed.grade < 2.5) err("V6", "band.gist", `gist (${gUsed.grade.toFixed(1)}) is not ≥2.5 grades below original (${grades.o.grade.toFixed(1)})`);
-    if (grades.o.grade - grades.p.grade < 1.5) err("V6", "band.plain", `plain (${grades.p.grade.toFixed(1)}) is not ≥1.5 grades below original (${grades.o.grade.toFixed(1)})`);
+    if (bandBasis === "plain") {
+      const inRangeP = (label, v, [lo, hi]) => {
+        if (v < lo - TOL || v > hi + TOL)
+          err("V6", `band.${story.band}.${label}`, `${label} FK ${v.toFixed(1)} outside ${lo}–${hi} (±${TOL}) for band ${story.band} (bandBasis plain grades the Plain layer)`);
+      };
+      inRangeP("plain", grades.p.grade, band.p);
+      // Gist has no absolute band range in plain mode (spec: only ≥2 below
+      // Plain) — a very simple gist is fine for the band's reader.
+      if (grades.p.grade - gUsed.grade < 2.0) err("V6", "band.gist", `gist (${gUsed.grade.toFixed(1)}) is not ≥2.0 grades below plain (${grades.p.grade.toFixed(1)})`);
+      if (grades.o.grade > 14) err("V6", "band.original", `original FK ${grades.o.grade.toFixed(1)} > 14 (bandBasis plain cap)`);
+      if (grades.o.grade < grades.p.grade) err("V6", "band.original", `original FK ${grades.o.grade.toFixed(1)} below plain FK ${grades.p.grade.toFixed(1)} (bandBasis plain requires Original ≥ Plain)`);
+    } else {
+      const inRange = (label, v, [lo, hi]) => {
+        if (v < lo - TOL || v > hi + TOL)
+          err("V6", `band.${story.band}.${label}`, `${label} FK ${v.toFixed(1)} outside ${lo}–${hi} (±${TOL}) for band ${story.band}`);
+      };
+      inRange("original", grades.o.grade, band.o);
+      inRange("plain", grades.p.grade, band.p);
+      inRange("gist", gUsed.grade, band.g);
+      if (grades.o.grade - gUsed.grade < 2.5) err("V6", "band.gist", `gist (${gUsed.grade.toFixed(1)}) is not ≥2.5 grades below original (${grades.o.grade.toFixed(1)})`);
+      if (grades.o.grade - grades.p.grade < 1.5) err("V6", "band.plain", `plain (${grades.p.grade.toFixed(1)}) is not ≥1.5 grades below original (${grades.o.grade.toFixed(1)})`);
+    }
   } else if (story.band) {
     err("V6", "band", `unknown band "${story.band}"`);
   }
@@ -498,6 +520,7 @@ export function buildManifest(stories) {
     const g = storyGrades(story);
     return {
       id: story.id, title: safeParseTxt(story.text?.title || "", "o"), band: story.band,
+      bandBasis: story.bandBasis === "plain" ? "plain" : "original",
       genre: story.text?.genre, words: g.o.words,
       fk: { o: +g.o.grade.toFixed(2), p: +g.p.grade.toFixed(2), g: +g.gPara.grade.toFixed(2) },
       cards: Object.keys(story.cards || {}).length, secs: (story.secs || {}).length,

@@ -103,6 +103,7 @@ const EMBEDDED_SCHEMA = {
     schema: { const: "bridge-reader.story/1" },
     id: { type: "string", pattern: "^[a-z0-9][a-z0-9-]*$", minLength: 1 },
     band: { enum: ["A", "B", "C"] },
+    bandBasis: { enum: ["original", "plain"], default: "original" },
     text: {
       type: "object", additionalProperties: false,
       required: ["genre", "short", "gcol", "src", "title", "titleZh", "by", "note"],
