@@ -5,7 +5,13 @@
   "main": "index.js",
   "scripts": {
     "demo-check": "node tools/demo-check.mjs",
-    "demo-check:headed": "node tools/demo-check.mjs --headed"
+    "demo-check:headed": "node tools/demo-check.mjs --headed",
+    "library:validate": "node tools/library/validate.mjs",
+    "library:build": "node tools/library/build.mjs",
+    "library:scaffold": "node tools/library/scaffold.mjs",
+    "library:grade": "node tools/library/grade.mjs",
+    "library:check": "node tools/library/check.mjs",
+    "library:parity": "node tools/library/parity.mjs"
   },
   "repository": {
     "type": "git",
