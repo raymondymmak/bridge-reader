@@ -20,7 +20,7 @@ const BANDS = {
   C: { o: [9.0, 12.5], p: [6.0, 8.0], g: [3.5, 5.5], words: 1400 },
 };
 const TOL = 0.8;
-const ACCEPTED_LICENSE = ["public-domain-us", "public-domain-worldwide", "cc0", "cc-by-4.0", "cc-by-sa-4.0"];
+const ACCEPTED_LICENSE = ["public-domain-us", "public-domain-us-gov", "public-domain-worldwide", "cc0", "cc-by-4.0", "cc-by-sa-4.0"];
 const isX = (p) => p && typeof p.x === "string" && p.x.length > 0;
 const xIndexes = (story) => (story.paras || []).map((p, i) => (isX(p) ? i : -1)).filter((i) => i >= 0);
 const wordCount = (s) => wordsOf(s).length;
@@ -202,21 +202,43 @@ export function validateStory(story, sourceText, ctx = {}) {
     if (p.gs) collect(p.gs, `paras[${i}].gs`, p);
   });
 
-  // V6 band and levels
+  // V6 band and levels. bandBasis (default "original"): with "original"
+  // (classics) the Original FK sits in the band range and Plain/Gist below
+  // it. With "plain" (news — originals almost never read at grade 3-4) the
+  // Plain FK sits in the band range, Gist is ≥2 below Plain, and the
+  // Original is unconstrained except FK ≤14 and FK ≥ Plain: the band names
+  // the reader the easy layers were validated for, and the story card
+  // prints all three grades.
   const grades = storyGrades(story);
   const band = BANDS[story.band];
+  const bandBasis = story.bandBasis === undefined ? "original" : story.bandBasis;
+  if (bandBasis !== "original" && bandBasis !== "plain")
+    err("V6", "bandBasis", `unknown bandBasis "${story.bandBasis}" (want "original" or "plain")`);
   if (band) {
-    const inRange = (label, v, [lo, hi]) => {
-      if (v < lo - TOL || v > hi + TOL)
-        err("V6", `band.${story.band}.${label}`, `${label} FK ${v.toFixed(1)} outside ${lo}–${hi} (±${TOL}) for band ${story.band}`);
-    };
-    inRange("original", grades.o.grade, band.o);
-    inRange("plain", grades.p.grade, band.p);
     const gUsed = grades.gPara.words >= 10 ? grades.gPara : grades.gInline;
-    inRange("gist", gUsed.grade, band.g);
     if (grades.o.words > band.words) err("V6", "band", `original word count ${grades.o.words} > ${band.words} for band ${story.band}`);
-    if (grades.o.grade - gUsed.grade < 2.5) err("V6", "band.gist", `gist (${gUsed.grade.toFixed(1)}) is not ≥2.5 grades below original (${grades.o.grade.toFixed(1)})`);
-    if (grades.o.grade - grades.p.grade < 1.5) err("V6", "band.plain", `plain (${grades.p.grade.toFixed(1)}) is not ≥1.5 grades below original (${grades.o.grade.toFixed(1)})`);
+    if (bandBasis === "plain") {
+      const inRangeP = (label, v, [lo, hi]) => {
+        if (v < lo - TOL || v > hi + TOL)
+          err("V6", `band.${story.band}.${label}`, `${label} FK ${v.toFixed(1)} outside ${lo}–${hi} (±${TOL}) for band ${story.band} (bandBasis plain grades the Plain layer)`);
+      };
+      inRangeP("plain", grades.p.grade, band.p);
+      // Gist has no absolute band range in plain mode (spec: only ≥2 below
+      // Plain) — a very simple gist is fine for the band's reader.
+      if (grades.p.grade - gUsed.grade < 2.0) err("V6", "band.gist", `gist (${gUsed.grade.toFixed(1)}) is not ≥2.0 grades below plain (${grades.p.grade.toFixed(1)})`);
+      if (grades.o.grade > 14) err("V6", "band.original", `original FK ${grades.o.grade.toFixed(1)} > 14 (bandBasis plain cap)`);
+      if (grades.o.grade < grades.p.grade) err("V6", "band.original", `original FK ${grades.o.grade.toFixed(1)} below plain FK ${grades.p.grade.toFixed(1)} (bandBasis plain requires Original ≥ Plain)`);
+    } else {
+      const inRange = (label, v, [lo, hi]) => {
+        if (v < lo - TOL || v > hi + TOL)
+          err("V6", `band.${story.band}.${label}`, `${label} FK ${v.toFixed(1)} outside ${lo}–${hi} (±${TOL}) for band ${story.band}`);
+      };
+      inRange("original", grades.o.grade, band.o);
+      inRange("plain", grades.p.grade, band.p);
+      inRange("gist", gUsed.grade, band.g);
+      if (grades.o.grade - gUsed.grade < 2.5) err("V6", "band.gist", `gist (${gUsed.grade.toFixed(1)}) is not ≥2.5 grades below original (${grades.o.grade.toFixed(1)})`);
+      if (grades.o.grade - grades.p.grade < 1.5) err("V6", "band.plain", `plain (${grades.p.grade.toFixed(1)}) is not ≥1.5 grades below original (${grades.o.grade.toFixed(1)})`);
+    }
   } else if (story.band) {
     err("V6", "band", `unknown band "${story.band}"`);
   }
@@ -396,6 +418,17 @@ export function validateStory(story, sourceText, ctx = {}) {
     if (typeof year === "number" && lic.basis && !String(lic.basis).includes(String(year)))
       warn("V14", "license.basis", `basis does not mention published year ${year} (provenance.md must agree)`);
   }
+  if (lic.status === "public-domain-us-gov") {
+    // Statute-made public domain (17 U.S.C. §105): no publication-year gate
+    // — that is the point of the separate status. Instead the basis must
+    // evidence the statute/agency; a vague basis is an error, never a pass.
+    // (No phrase exemption on public-domain-us: this status exists so the
+    // old gate stays exact.)
+    if (!lic.basis || !/17\s*U\.?S\.?C\.?\s*§?\s*105|federal (agency|government)|government work/i.test(String(lic.basis)))
+      err("V14", "license.basis", "public-domain-us-gov requires basis evidencing 17 U.S.C. §105 / a federal agency or government work", "cite the statute and agency, e.g. 'U.S. federal government work under 17 U.S.C. §105'");
+    // shareAlike === false already enforced by the generic check above
+    // (expectShare is false for every non-cc-by-sa status).
+  }
   if (lic.status === "public-domain-worldwide") {
     const dy = src.authorDeathYear;
     if (typeof dy !== "number" || dy > 1956) err("V14", "source.authorDeathYear", `public-domain-worldwide needs authorDeathYear ≤1956 (≥70 years ago), got ${dy}`);
@@ -498,6 +531,7 @@ export function buildManifest(stories) {
     const g = storyGrades(story);
     return {
       id: story.id, title: safeParseTxt(story.text?.title || "", "o"), band: story.band,
+      bandBasis: story.bandBasis === "plain" ? "plain" : "original",
       genre: story.text?.genre, words: g.o.words,
       fk: { o: +g.o.grade.toFixed(2), p: +g.p.grade.toFixed(2), g: +g.gPara.grade.toFixed(2) },
       cards: Object.keys(story.cards || {}).length, secs: (story.secs || {}).length,
