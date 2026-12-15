@@ -5,26 +5,30 @@ and terms, and the attribution line to keep with the text. It is generated
 from the story license blocks by the library build step (`npm run library:build`);
 do not hand-edit the generated copy.
 
-## the-bat-and-the-weasels (Band A)
+All three pilot sources below are US government works (public domain in the
+United States). No CC BY-SA, CC BY-NC, or CC BY-ND material is used in this
+pilot, so no share-alike obligation applies.
 
-- **Source:** "The Bat and the Weasels; The Dog and the Sow; The Fox and the Crow" from *Æsop's Fables: A New Translation* by Aesop, translated by V. S. Vernon Jones, William Heinemann / Doubleday, Page & Co., 1912.
-- **Status:** `public-domain-us` — no copyright obligations; keep the attribution line below.
-- **Basis:** First published in 1912 in London and New York, before the 1929 US public-domain line.
-- **URL:** https://www.gutenberg.org/ebooks/11339
-- **Attribution:** Aesop, trans. V. S. Vernon Jones (1912), Project Gutenberg #11339
+## december-skywatching-2026 (intended Band A — see FK note in provenance.md)
 
-## silverspot-crow-school (Band B)
+- **Source:** "What's Up: December 2026 Skywatching Tips from NASA" (body transcript), NASA Science / Jet Propulsion Laboratory, 1 December 2026.
+- **Status:** US government work, public domain — no copyright obligations; keep the attribution line below.
+- **Basis:** NASA is a US federal agency and this article is a NASA-authored work first published on 1 December 2026.
+- **URL:** https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/
+- **Attribution:** NASA Science / Jet Propulsion Laboratory, “What's Up: December 2026 Skywatching Tips from NASA” (1 Dec 2026)
 
-- **Source:** "Silverspot, the Story of a Crow" (excerpt) from *Wild Animals I Have Known* by Ernest Thompson Seton, Charles Scribner's Sons, 1898.
-- **Status:** `public-domain-us` — no copyright obligations; keep the attribution line below.
-- **Basis:** First published in the United States in 1898, before the 1929 US public-domain line.
-- **URL:** https://www.gutenberg.org/ebooks/3031
-- **Attribution:** Ernest Thompson Seton, *Wild Animals I Have Known* (1898), Project Gutenberg #3031
+## yellowstone-lake-listening (Band B)
 
-## franklin-arrives-in-philadelphia (Band C)
+- **Source:** “Listening to the gassy floor of Yellowstone Lake,” US Geological Survey, Yellowstone Volcano Observatory (Caldera Chronicles, Jennifer Lewicki), 7 December 2026.
+- **Status:** US government work, public domain — no copyright obligations; keep the attribution line below.
+- **Basis:** Written by a USGS federal scientist and first published by the USGS on 7 December 2026.
+- **URL:** https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake
+- **Attribution:** US Geological Survey, Yellowstone Volcano Observatory, “Listening to the gassy floor of Yellowstone Lake” (7 Dec 2026)
 
-- **Source:** *The Autobiography of Benjamin Franklin* by Benjamin Franklin, edited by Charles William Eliot, P. F. Collier & Son, 1909.
-- **Status:** `public-domain-us` — no copyright obligations; keep the attribution line below.
-- **Basis:** Written 1771–1790; the cited edition was published in New York in 1909, before the 1929 US public-domain line.
-- **URL:** https://www.gutenberg.org/ebooks/148
-- **Attribution:** Benjamin Franklin, *The Autobiography of Benjamin Franklin*, ed. Charles William Eliot (1909), Project Gutenberg #148
+## imap-solar-system-edge (Band C)
+
+- **Source:** “NASA's IMAP Reveals New Structures at Solar System's Edge,” NASA Science, 8 December 2026.
+- **Status:** US government work, public domain — no copyright obligations; keep the attribution line below.
+- **Basis:** NASA is a US federal agency and this article is a NASA-authored work first published on 8 December 2026.
+- **URL:** https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/
+- **Attribution:** NASA Science, “NASA's IMAP Reveals New Structures at Solar System's Edge” (8 Dec 2026)

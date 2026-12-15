@@ -1,0 +1,25 @@
+An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents. Could this be a clue about how some hydrothermal explosions begin?
+
+Yellowstone Caldera Chronicles is a weekly column written by scientists and collaborators of the Yellowstone Volcano Observatory. This week's contribution is from Jennifer Lewicki, Research Geologist with the USGS California Volcano Observatory.
+
+Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water. Beneath it lies one of Yellowstone’s most vigorous hydrothermal areas , with more than 250 vents mapped on the lake floor, mostly in the northern basin and West Thumb, both inside the Yellowstone Caldera. These vents release not just hot water but gas, and scientists have found that the gas can be heard . Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.
+
+The most energetic vents lie in the Deep Hole, just east of Stevenson Island. At about 120 m (400 ft), it is the deepest part of the lake. In 2016–2018, the Hydrothermal Dynamics of Yellowstone Lake (HD-YLAKE) project explored the area with a remotely operated vehicle. The hottest vent measured 174 °C (345 °F), the hottest yet found in any lake in the world. The water doesn’t boil because the weight of the lake above raises the boiling point to about 180 °C (356 °F).
+
+The vents are fed mostly by steam boiling off deeper hydrothermal water . The steam carries carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S). As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved. The resulting fluids are saturated with CO 2 . Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure. Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.
+
+Gas bubbles make sound. As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell. Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes, so HD-YLAKE researchers tried the approach in Yellowstone Lake.
+
+One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight. For about three hours that evening, it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor. The bubbles were roughly 3 to 7 cm (1 to 3 in) across. Then the activity stopped as suddenly as it began.
+
+More telling was what came just before the bubbles. More than 70% of the pings were preceded, within about a second, by a very small pressure pulse, likely caused by turbulence in hot fluid rising through the sediments. The bubbles tended to form just as pressure was dropping fastest. Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle. This works only if the fluid already holds microscopic bubbles to act as seeds. The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .
+
+The bubbles carried very little gas. Most of the CO 2 leaving the Deep Hole stays dissolved and mixes quietly into the lake. But the bubbles show that these fluids need only a slight nudge to release their gas. If tiny changes in pressure can release CO 2 , a larger, sudden drop, such as from an earthquake, could release far more and produce a hydrothermal explosion .
+
+The lake floor suggests this has happened. The Deep Hole sits among dozens of crater-like pits, and nearby sediment cores hold debris from several small explosions over the past 6,500 years, the youngest from about 1860. These were probably driven by sudden expansion of steam and gas.
+
+The lake’s giant craters formed differently. Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , possibly after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft). Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome. In both, hot liquid water flashed to steam, a far more energetic process than gas expansion.
+
+There is no sign that a large explosion is coming in Yellowstone Lake. Such events are rare, none have ever been observed, and they are unrelated to volcanic eruptions. Smaller hydrothermal explosions happen in Yellowstone every few years, however, as the July 2024 explosion at Biscuit Basin reminded us.
+
+The Deep Hole experiment lasted only one night. Still, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface. Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves . Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline.
