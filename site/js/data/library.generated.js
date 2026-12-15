@@ -10,8 +10,8 @@ export const MANIFEST = [
     "words": 329,
     "fk": {
       "o": 6.97,
-      "p": 4.77,
-      "g": 2.64
+      "p": 4.8,
+      "g": 3
     },
     "cards": 13,
     "secs": 3,
@@ -26,7 +26,7 @@ export const MANIFEST = [
     "words": 1048,
     "fk": {
       "o": 12.07,
-      "p": 7.73,
+      "p": 7.75,
       "g": 6.13
     },
     "cards": 18,
@@ -42,8 +42,8 @@ export const MANIFEST = [
     "words": 865,
     "fk": {
       "o": 8.37,
-      "p": 5.13,
-      "g": 2.02
+      "p": 5.16,
+      "g": 2.68
     },
     "cards": 21,
     "secs": 4,
@@ -74,7 +74,7 @@ export const STORIES = [
         "zh": "12月3日，NASA的欧罗巴快船在前往木星冰月欧罗巴的旅途中返回地球。它借用地球引力改变航线，获得飞往木星所需的速度。",
         "dp": {
           "q": "Why does a ship going to Jupiter stop at Earth at all?",
-          "a": "Earth's gravity swings it around and speeds it up, saving fuel for the long trip to Jupiter."
+          "a": "Earth's gravity swings it around and speeds it up for the long trip to Jupiter."
         }
       },
       {
@@ -101,7 +101,7 @@ export const STORIES = [
       },
       {
         "h": "The shortest day, the Winter Triangle",
-        "x": "On December 21st, [[the winter solstice arrives|the first day of winter comes|winter begins|solstice]]. [[For the Northern Hemisphere, it's the shortest day and longest night of the year|North of Earth's middle, it is the shortest day and longest night|North gets the shortest day and longest night|hemisphere]]. [[In the Southern Hemisphere, it's the opposite|South of the equator, it is the other way round|Down south, the opposite happens|hemisphere]]. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
+        "x": "On December 21st, [[the winter solstice arrives|the shortest day of winter comes|winter begins|solstice]]. [[For the Northern Hemisphere, it's the shortest day and longest night of the year|North of Earth's middle, it is the shortest day and longest night|North gets the shortest day and longest night|hemisphere]]. [[In the Southern Hemisphere, it's the opposite|South of the equator, it is the other way round|Down south, the opposite happens|hemisphere]]. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
         "gs": "December 21st is the winter solstice. Up north it is the shortest day. Down south it flips. Long nights help you find the Winter Triangle: Sirius, Betelgeuse and Procyon.",
         "zh": "12月21日冬至到来。对北半球来说，这是一年中白天最短、夜晚最长的一天。南半球正好相反。12月漫长的夜晚是观赏冬季大三角的好时候，它由三颗明亮的星组成：天狼星、参宿四和南河三。",
         "dp": {
@@ -117,8 +117,8 @@ export const STORIES = [
       },
       {
         "h": "A supermoon to end the month",
-        "x": "December has one more [[skywatching treat, a supermoon|treat for sky watchers, a supermoon|sky treat, a supermoon]]. The Moon [[reaches full phase on December 23rd|is full on December 23rd|turns full on December 23rd|phase]]. [[A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth|A supermoon is a full Moon near the closest point of its path around Earth|A supermoon is a very close full Moon|supermoon]]. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
-        "gs": "December has one more treat: a supermoon. The Moon is full on December 23rd, near its closest path point. It looks a bit bigger and brighter. But you will hardly tell.",
+        "x": "December has one more [[skywatching treat, a supermoon|treat for sky watchers, a supermoon|sky treat, a supermoon]]. The Moon [[reaches full phase on December 23rd|is full on December 23rd|turns full on December 23rd|phase]]. [[A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth|A supermoon is a full Moon near the closest point of its path around Earth|a full Moon near its closest point|supermoon]]. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
+        "gs": "December has one more treat: a supermoon. The Moon is full on December 23rd, near its closest path point. It can look a little bigger and brighter than an average full Moon, but the difference is subtle.",
         "zh": "12月还有一个观星惊喜——超级月亮。月亮12月23日满月。超级月亮发生在满月接近其绕地球轨道最近点时。它看起来可能比平均满月稍大、稍亮，但差别很细微。"
       }
     ],
@@ -238,7 +238,7 @@ export const STORIES = [
         "parts": "Sol (sun) + sist (stand): the sun seems to stand still at its farthest point.",
         "ladder": [
           "shortest day",
-          "first day of winter",
+          "shortest winter day",
           "solstice day",
           "winter solstice"
         ]
@@ -441,7 +441,7 @@ export const STORIES = [
             "supermoon|december 23rd"
           ]
         ],
-        "model": "December 21st brings the winter solstice, the north's shortest day. Long nights reveal the Winter Triangle: follow Orion's Belt down to Sirius, add Betelgeuse and Procyon. A supermoon follows on December 23rd, slightly bigger and brighter."
+        "model": "December 21st brings the winter solstice, the north's shortest day and the south's longest. Long nights reveal the Winter Triangle: follow Orion's Belt down to Sirius, add Betelgeuse and Procyon. A supermoon follows on December 23rd, slightly bigger and brighter."
       }
     ],
     "struct": {
@@ -604,9 +604,9 @@ export const STORIES = [
       "3": [
         "Most showers come from comet dust.",
         "Geminid dust comes from a rock like an asteroid.",
-        "Tonight the thin Moon sets early. The sky stays dark.",
-        "Leave city lights. Let your eyes adjust for half an hour. Then look up.",
-        "For the best view, get away from city lights and look up."
+        "This year the thin Moon sets early, so skies stay dark and viewing is ideal.",
+        "Get away from city lights.",
+        "Let your eyes adjust for half an hour, then look up."
       ],
       "4": [
         "December 21st is the winter solstice.",
@@ -662,7 +662,7 @@ export const STORIES = [
       ]
     },
     "world": {
-      "style": "fable",
+      "style": "explainer",
       "map": "December night sky",
       "cast": {
         "guide": {
@@ -686,7 +686,7 @@ export const STORIES = [
           ],
           "intro": "A NASA ship is swinging past Earth on December 3rd, stealing speed from Earth's gravity on its way to Jupiter.",
           "quest": "Read the Clipper part and find why the swing-by helps.",
-          "clue": "Gravity is Earth's pull. The ship flies close, turns, and leaves faster than it came.",
+          "clue": "Watch what Earth's pull does to the ship.",
           "talk": [
             [
               "guide",
@@ -709,7 +709,7 @@ export const STORIES = [
           ],
           "intro": "On the night of December 13th to 14th, bright meteors streak across the whole sky in one of the year's best showers.",
           "quest": "Read the Geminids part and find when to look and where the dust comes from.",
-          "clue": "Peaks overnight Dec 13–14. The dust is asteroid rock, not comet dust. Dark sky, half an hour of waiting.",
+          "clue": "Find the peak night and the odd dust source.",
           "talk": [
             [
               "guide",
@@ -732,7 +732,7 @@ export const STORIES = [
           ],
           "intro": "December 21st flips day and night, long nights show the Winter Triangle, and a supermoon closes the month on the 23rd.",
           "quest": "Read the last part and find the triangle's three stars and the supermoon date.",
-          "clue": "Orion's Belt leads down to Sirius. Betelgeuse and Procyon finish it. Full Moon on the 23rd is closest.",
+          "clue": "Belt leads down to the brightest star.",
           "talk": [
             [
               "guide",
@@ -750,9 +750,9 @@ export const STORIES = [
       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
       "publisher": "NASA",
       "edition": "What's Up: December 2026 Skywatching Tips, 1 December 2026",
-      "authorDeathYear": 9999,
       "published": 2026,
-      "excerptNote": "seven body paragraphs whole and in order, from Europa Clipper through the supermoon; headline, standfirst and sign-off cut; no words inside cut"
+      "excerptNote": "seven body paragraphs whole and in order, from Europa Clipper through the supermoon; headline, standfirst and sign-off cut; no words inside cut",
+      "authorDeathYear": 0
     },
     "license": {
       "status": "public-domain-us-gov",
@@ -763,10 +763,10 @@ export const STORIES = [
       "reviewedAt": "2026-12-15"
     },
     "review": {
-      "pass": 0,
-      "by": "BRID-5",
+      "pass": 2,
+      "by": "BRID-8",
       "at": "2026-12-15",
-      "findingsClosed": 0
+      "findingsClosed": 9
     }
   },
   {
@@ -865,20 +865,20 @@ export const STORIES = [
       },
       {
         "h": "Spinning vortices scallop the edge",
-        "x": "[[Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle|It may form as the Sun wakes up in its 11-year cycle|As the Sun wakes in its cycle]]. [[During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere|Fast and slow Sun wind curls into spins that wave the bubble’s edge|Spinning wind waves the edge]].",
+        "x": "[[Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle|It may form as the Sun swings from quiet to busy|As the Sun goes low to high in activity]]. [[During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere|Fast and slow Sun wind curls into spins that wave the bubble’s edge|Spinning wind waves the edge]].",
         "gs": "The filament may form as the Sun moves from quiet to active in its 11-year cycle. Fast and slow solar wind streams collide and curl into spinning vortices that make the bubble’s edge wavy.",
         "zh": "科学家认为，丝状物在太阳 11 年周期从低活动向高活动转变时形成。在此期间，来自太阳不同区域的快速与慢速太阳风发生大规模相互作用，形成向外卷曲的涡旋，使太阳风层边缘呈扇贝状。"
       },
       {
         "h": "First proof of a vortex",
         "x": "The filament provides the first evidence of such a vortex at the edge of the ((heliosphere|heliosphere)). Since these vortices move over time, scientists will continue to track the filament’s position to help confirm its origin.",
-        "gs": "The filament is the first proof of such a vortex at the edge. Vortices move, so scientists will track the filament to confirm where it came from.",
+        "gs": "The filament is the first evidence of such a vortex at the edge. Scientists will track it to confirm its origin.",
         "zh": "丝状物提供了太阳风层边缘存在这种涡旋的首个证据。由于这些涡旋随时间移动，科学家将继续追踪丝状物的位置，以帮助确认其起源。"
       },
       {
         "h": "A shielding edge",
         "x": "[[The boundary of the heliosphere is an important shield against cosmic rays coming from across the galaxy, and these findings show this region is complex|The edge shields us from cosmic rays, and new data show it is complex|The edge shields us; new data show it is complex]].",
-        "gs": "The bubble’s edge shields us from cosmic rays from across the galaxy. The new findings show this shield region is more complex than we thought.",
+        "gs": "The bubble’s edge shields us from cosmic rays from across the galaxy. The new findings show this shield region is complex.",
         "zh": "太阳风层边界是对抗来自银河各处宇宙射线的关键屏障，这些发现表明该区域十分复杂。"
       },
       {
@@ -897,7 +897,7 @@ export const STORIES = [
         "h": "Four lobes in the tail",
         "x": "[[In 2013, data from IBEX showed the tail region contained distinct populations of ENA particles that showed up on the heliosphere maps as four lobes|In 2013 IBEX saw groups of ENAs in the tail, shown as four lobes|IBEX saw four tail lobes in 2013]]. [[The lobes are created by fast and slow streams of solar wind, and their orientations are an important indicator of the direction of interstellar magnetic fields|Fast and slow Sun-wind streams make the lobes; their tilt points to the star fields|Fast and slow streams make the lobes]].",
         "gs": "In 2013 IBEX data showed the tail held four lobes of ENA particles. Fast and slow wind streams make the lobes. Their directions point to the fields between stars.",
-        "zh": "2013 年，IBEX 数据显示尾部区域包含不同的 ENA 粒子群，在太阳风层图上表现为四个 lobes（瓣）。这些瓣由快速和慢速太阳风流形成，其取向是星际磁场方向的重要指示。"
+        "zh": "2013 年，IBEX 数据显示尾部区域包含不同的 ENA 粒子群，在太阳风层图上表现为四个瓣（lobes）。这些瓣由快速和慢速太阳风流形成，其取向是星际磁场方向的重要指示。"
       },
       {
         "h": "Something new between the lobes",
@@ -921,7 +921,7 @@ export const STORIES = [
         "h": "Glasses on",
         "x": "“[[It is like we finally put our glasses on and can see our heliosphere at high energies in much greater detail|Like putting glasses on to see the bubble in sharp detail|Like glasses on, sharp detail]],” Gkioulidou said.",
         "gs": "Gkioulidou compares the new data to putting glasses on: we can now see the heliosphere at high energies in far greater detail.",
-        "zh": "“这就像我们终于戴上眼镜，能以高得多的细节看清太阳风层，”基乌利杜说。"
+        "zh": "“这就像我们终于戴上眼镜，能以高许多的能量、清晰得多的细节看清太阳风层，”基乌利杜说。"
       },
       {
         "h": "Round raindrop or long windsock?",
@@ -981,9 +981,9 @@ export const STORIES = [
         "parts": "Wind here is a flow, not air. The Sun’s wind is a thin stream of particles rushing outward.",
         "ladder": [
           "particles blowing off the Sun",
-          "the Sun’s stream of particles",
+          "stream of particles from the Sun",
           "solar wind",
-          "solar wind"
+          "solar wind (physics)"
         ]
       },
       "Lagrange-point": {
@@ -1011,7 +1011,7 @@ export const STORIES = [
         "parts": "Inter- means between, stellar means stars. Interstellar space is the space between stars.",
         "ladder": [
           "gas clouds between stars",
-          "interstellar clouds",
+          "clouds between stars",
           "interstellar clouds",
           "interstellar clouds (astronomy)"
         ]
@@ -1026,9 +1026,9 @@ export const STORIES = [
         "parts": "inter- (between) + stellar (stars): the deep space between one star system and the next.",
         "ladder": [
           "space between the stars",
+          "deep space between stars",
           "interstellar space",
-          "interstellar space",
-          "interstellar space"
+          "interstellar space (astronomy)"
         ]
       },
       "resolution": {
@@ -1056,9 +1056,9 @@ export const STORIES = [
         "parts": "Un- + veil: to remove the veil. To unveil is to show what was covered.",
         "ladder": [
           "showing for the first time",
-          "revealing",
+          "revealing something hidden",
           "unveiling",
-          "unveiling"
+          "unveiling (news word)"
         ]
       },
       "scalloped": {
@@ -1071,7 +1071,7 @@ export const STORIES = [
         "parts": "A scallop is a seashell with a fluted, wavy rim. Scalloped means edged with such waves.",
         "ladder": [
           "wavy-edged",
-          "scalloped",
+          "edged like a seashell",
           "scalloped",
           "scalloped (edge)"
         ]
@@ -1086,9 +1086,9 @@ export const STORIES = [
         "parts": "Precedent means an earlier example. Unprecedented means no earlier example exists.",
         "ladder": [
           "never done before",
+          "never reached before",
           "unprecedented",
-          "unprecedented",
-          "unprecedented"
+          "unprecedented (formal)"
         ]
       },
       "physical-process": {
@@ -1101,9 +1101,9 @@ export const STORIES = [
         "parts": "Physical means about the material world. A process is a sequence of events doing something.",
         "ladder": [
           "a way nature works",
+          "a natural process",
           "physical process",
-          "physical process",
-          "physical process"
+          "physical process (science)"
         ]
       },
       "tail": {
@@ -1146,7 +1146,7 @@ export const STORIES = [
         "parts": "Bound + -ary: a bound is a limit line. The boundary is the line that bounds one region from another.",
         "ladder": [
           "the edge",
-          "boundary",
+          "where two regions meet",
           "boundary",
           "boundary"
         ]
@@ -1161,7 +1161,7 @@ export const STORIES = [
         "parts": "Sense means to feel or detect. Sensitivity is how well an instrument senses faint signals.",
         "ladder": [
           "how faint a signal it can catch",
-          "sensitivity",
+          "how well it detects faint signals",
           "sensitivity",
           "sensitivity (instrument)"
         ]
@@ -1191,9 +1191,9 @@ export const STORIES = [
         "parts": "Trans- means across. To transition is to cross from one state into the next.",
         "ladder": [
           "changes over",
+          "moves from one state to another",
           "transitions",
-          "transitions",
-          "transitions"
+          "transitions (science)"
         ]
       },
       "spherical": {
@@ -1206,8 +1206,8 @@ export const STORIES = [
         "parts": "Sphere + -ical: shaped like a sphere, a ball.",
         "ladder": [
           "round like a ball",
-          "spherical",
-          "spherical",
+          "ball-shaped",
+          "spherical (math)",
           "spherical"
         ]
       }
@@ -1230,7 +1230,7 @@ export const STORIES = [
       },
       "Lagrange-point": {
         "h": "Parking at Lagrange point 1",
-        "p": "At Lagrange point 1, the gravity of Earth and Sun balances so a spacecraft can hold station with little fuel. L1 sits a million miles from Earth toward the Sun — a perfect perch to chart the heliosphere in every direction.",
+        "p": "At Lagrange point 1, the gravity of Earth and Sun balances so a spacecraft can hold station with little fuel. L1 sits a million miles from Earth toward the Sun — a steady perch a million miles toward the Sun.",
         "q": "Lagrange point 1 spacecraft million miles Earth Sun explained"
       },
       "solar-wind": {
@@ -1312,7 +1312,7 @@ export const STORIES = [
             "15 times|100 times|sensitivity"
           ]
         ],
-        "model": "From Lagrange point 1 a million miles toward the Sun, IMAP collects ENAs that travel in straight lines, with 15 times the energy range and 100 times the sensitivity, doing in six months what IBEX could not do in twenty years."
+        "model": "From Lagrange point 1 a million miles toward the Sun, IMAP collects ENAs that travel in straight lines, with 15 times the energy range and up to 100 times the sensitivity and resolution, doing in six months what IBEX could not do in twenty years."
       },
       {
         "id": "i3",
@@ -1350,18 +1350,18 @@ export const STORIES = [
           ],
           [
             "belt does not exist",
-            "belt"
+            "belt.{0,30}(does not exist|vanish|separate|absent|no belt)"
           ],
           [
             "narrower ribbon",
-            "ribbon|narrower"
+            "ribbon.{0,30}narrower|narrower.{0,20}ribbon"
           ],
           [
             "cosmic-ray shield",
             "cosmic ray|shield"
           ]
         ],
-        "model": "The filament proves a vortex scalloping the edge, the belt vanishes into separate structures so the long windsock shape wins, and the ribbon proves much narrower, all refining the cosmic-ray shield."
+        "model": "The filament gives first evidence of a vortex scalloping the edge; the belt vanishes into separate structures, favoring the long windsock shape; maps show the ribbon much narrower, refining the cosmic-ray shield."
       }
     ],
     "struct": {
@@ -1615,95 +1615,95 @@ export const STORIES = [
     "role": {
       "0": [
         "hook",
-        "Paragraph job: hook in part 1 of the IMAP story."
+        "Headline finding: six months of IMAP reveal new structures in the bubble’s shape."
       ],
       "1": [
-        "claim",
-        "Paragraph job: claim in part 1 of the IMAP story."
+        "expert",
+        "Westlake quote: best view ever, continents become mountains."
       ],
       "2": [
         "finding",
-        "Paragraph job: finding in part 1 of the IMAP story."
+        "Filament unveiled, tail sharpened, our home pinpointed at two converging clouds."
       ],
       "3": [
         "expert",
-        "Paragraph job: expert in part 1 of the IMAP story."
+        "Gkioulidou: each structure is a different process; far galaxies seen, own edge unknown until now."
       ],
       "4": [
         "background",
-        "Paragraph job: background in part 2 of the IMAP story."
+        "Where IMAP parks: Lagrange point 1, a million miles toward the Sun; IBEX legacy."
       ],
       "5": [
         "evidence",
-        "Paragraph job: evidence in part 2 of the IMAP story."
+        "McComas: six months beat nearly two decades — and he leads both missions."
       ],
       "6": [
         "background",
-        "Paragraph job: background in part 2 of the IMAP story."
+        "Meeting note: findings presented in San Francisco, Dec. 7–8, 2026."
       ],
       "7": [
         "definition",
-        "Paragraph job: definition in part 2 of the IMAP story."
+        "How ENAs form: charged wind particles pick up electrons at the edge and fly home neutral."
       ],
       "8": [
         "method",
-        "Paragraph job: method in part 2 of the IMAP story."
+        "Why straight flight matters: ENAs trace back to their birthplace, charged particles cannot."
       ],
       "9": [
         "finding",
-        "Paragraph job: finding in part 2 of the IMAP story."
+        "15× energy range, up to 100× sensitivity; some ENAs come from between stars."
       ],
       "10": [
         "finding",
-        "Paragraph job: finding in part 3 of the IMAP story."
+        "New maps reveal the never-seen filament; predicted, but too blurry before."
       ],
       "11": [
         "reason",
-        "Paragraph job: reason in part 3 of the IMAP story."
+        "Cause hypothesis: fast/slow streams curl into vortices as the Sun swings low-to-high."
       ],
       "12": [
         "evidence",
-        "Paragraph job: evidence in part 3 of the IMAP story."
+        "First evidence — not proof — of a vortex; tracking to confirm origin."
       ],
       "13": [
         "claim",
-        "Paragraph job: claim in part 3 of the IMAP story."
+        "The edge is an important cosmic-ray shield, and the region is complex."
       ],
       "14": [
         "expert",
-        "Paragraph job: expert in part 3 of the IMAP story."
+        "Zirnstein: findings may show how the region filters cosmic rays."
       ],
       "15": [
         "background",
-        "Paragraph job: background in part 3 of the IMAP story."
+        "Windsock physics: star winds press the bubble into a trailing tail."
       ],
       "16": [
         "finding",
-        "Paragraph job: finding in part 3 of the IMAP story."
+        "2013 IBEX: four tail lobes from fast/slow streams; directions are field indicators."
       ],
       "17": [
         "finding",
-        "Paragraph job: finding in part 3 of the IMAP story."
+        "New mid-tail structure between the lobes; cause not yet clear."
       ],
       "18": [
         "expert",
-        "Paragraph job: expert in part 3 of the IMAP story."
+        "Allegrini: bouncing between observations and models to refine the picture."
       ],
       "19": [
         "finding",
-        "Paragraph job: finding in part 3 of the IMAP story."
+        "The belt disproved: Cassini band dissolves into separate unseen structures."
       ],
       "20": [
         "expert",
-        "Paragraph job: expert in part 3 of the IMAP story."
+        "Gkioulidou: glasses on — the bubble at high energies in far greater detail."
       ],
       "21": [
         "conclusion",
-        "Paragraph job: conclusion in part 3 of the IMAP story."
+        "Shape verdict: no belt favors the long windsock over the round raindrop."
       ],
       "22": [
         "definition",
-        "Paragraph job: definition in part 3 of the IMAP story."
+        "The ribbon: fields part like water round a sandbar, trap particles; now narrower."
       ]
     },
     "gsent": {
@@ -1877,7 +1877,7 @@ export const STORIES = [
           ],
           "intro": "Six months of IMAP data show a wispy filament at the edge and pinpoint our home where two star-clouds meet.",
           "quest": "Read the opening findings and quote what the filament suggests.",
-          "clue": "The filament suggests the edges are scalloped and change over time.",
+          "clue": "Look for what a wispy new feature suggests about the edge — shape and movement.",
           "talk": [
             [
               "guide",
@@ -1901,7 +1901,7 @@ export const STORIES = [
           ],
           "intro": "IMAP parks a million miles toward the Sun and catches straight-flying ENAs that IBEX could only blur.",
           "quest": "Read how ENAs are made and why straight flight matters.",
-          "clue": "ENAs fly straight, so scientists trace them home to map the boundary.",
+          "clue": "Some messengers fly straight while charged particles bend — find why that matters.",
           "talk": [
             [
               "guide",
@@ -1925,7 +1925,7 @@ export const STORIES = [
           ],
           "intro": "A vortex scallops the edge, the phantom belt vanishes, and the ribbon narrows — the windsock shape wins.",
           "quest": "Read the filament, belt and ribbon sections and judge the bubble’s shape.",
-          "clue": "No belt means no round raindrop: the leading windsock theory is supported.",
+          "clue": "A phantom band disappears — find which bubble shape that supports.",
           "talk": [
             [
               "guide",
@@ -1965,6 +1965,12 @@ export const STORIES = [
       "shareAlike": false,
       "reviewedBy": "BRID-7",
       "reviewedAt": "2026-12-15"
+    },
+    "review": {
+      "pass": 2,
+      "by": "BRID-8",
+      "at": "2026-12-15",
+      "findingsClosed": 12
     }
   },
   {
@@ -1984,7 +1990,7 @@ export const STORIES = [
     "paras": [
       {
         "x": "[[An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents.|A mic placed deep in Yellowstone Lake recorded CO2 bubbles at hot vents.|Deep mic heard CO2 bubbles.]] [[Could this be a clue about how some hydrothermal explosions begin?|Could this clue how some hot explosions start?|Clue to explosion starts?]]",
-        "gs": "A mic deep in the lake heard carbon dioxide bubbles at hot vents. Could that clue how hot explosions start?",
+        "gs": "A mic deep in the lake heard carbon dioxide bubbles at hot vents. Could that clue how some hot explosions start?",
         "zh": "一个放在黄石湖最深处的水下麦克风，录到了地热喷口处二氧化碳气泡的形成。这会是理解某些地热爆炸如何开始的线索吗？",
         "h": "Question + column credit",
         "omitBefore": "the article’s standfirst is kept here as the opening question"
@@ -1995,8 +2001,8 @@ export const STORIES = [
         "zh": "《黄石破火山口编年史》是黄石火山观测站科学家撰写的每周专栏。本周的文章由美国地质调查局加州火山观测站的研究地质学家詹妮弗·莱维基撰写。"
       },
       {
-        "x": "[[Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water.|Visitors on the shore see cold blue water.|Shore visitors see cold blue.]] Beneath it lies one of Yellowstone’s most [[vigorous hydrothermal areas|very active hot-water areas|very active hot areas|vigorous]] , with [[more than 250 vents mapped on the lake floor|over 250 vents found on the lake floor|over 250 floor vents]], mostly in [[the northern basin and West Thumb, both inside the Yellowstone Caldera|the north basin and West Thumb, both inside the caldera|north basin and West Thumb in caldera|caldera]]. [[These vents release not just hot water but gas|These vents let out hot water and gas|Vents let out hot gas]], and scientists have found that the gas can be heard . [[Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.|Listening can clue us how some lake-floor explosions may start.|Listening clues explosion starts.]]",
-        "gs": "Visitors see cold blue water. Below lie over 250 hot vents in the caldera. The vents give off hot water and gas you can hear. Listening may clue how blasts start.",
+        "x": "[[Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water.|Visitors on the shore see cold blue water.|Shore visitors see cold blue.]] Beneath it lies one of Yellowstone’s most [[vigorous hydrothermal areas|very active hot-water areas|very active hot areas|vigorous]] , with [[more than 250 vents mapped on the lake floor|over 250 vents found on the lake floor|over 250 floor vents]], mostly in [[the northern basin and West Thumb, both inside the Yellowstone Caldera|the north basin and West Thumb, both inside the caldera|north basin and West Thumb in caldera|caldera]]. [[These vents release not just hot water but gas|These vents let out hot water and gas|Vents let out hot gas]], and scientists have found that the gas can be heard . [[Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.|Listening can clue us how some lake-floor explosions may start.|Listening may clue how lake-floor explosions start.]]",
+        "gs": "Visitors see cold blue water. Below lie over 250 hot vents in the caldera. The vents give off hot water and gas you can hear. Listening may clue how some lake-floor blasts start.",
         "zh": "站在湖边的游客看到的似乎是冰冷的蓝水。水下却躺着黄石最活跃的地热区之一，湖底绘有250多个喷口，大多在北盆地和西拇指，都在黄石破火山口内。这些喷口不仅释放热水，还释放气体，科学家发现这些气体可以被听见。倾听这些声音，或许能为湖底某些地热爆炸如何开始提供线索。",
         "h": "The hidden hot lake",
         "dp": {
@@ -2013,8 +2019,8 @@ export const STORIES = [
         "h": "Deep Hole heat"
       },
       {
-        "x": "The vents are [[fed mostly by steam boiling off deeper hydrothermal water|mostly fed by steam from deeper hot water|fed by deep steam]] . The steam carries [[carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)|carbon dioxide gas and hydrogen sulfide gas|CO2 gas]]. [[As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved.|As steam rises into cold mud at the bottom it turns back to water, but much CO2 stays mixed in.|Steam condenses; CO2 stays mixed.]] [[The resulting fluids are saturated with CO 2 .|The water that forms is full of dissolved CO2 — it can hold no more.|Water full of CO2.]] [[Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure.|Like a sealed soda bottle, they fizz at once if pressure drops a little.|Sealed soda: fizz on pressure drop.]] [[Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.|Formed bubbles are surely CO2. Steam bubbles vanish fast in cold water.|Bubbles are CO2, not steam.]]",
-        "gs": "Steam from deep hot water carries gases up. In cold mud it turns to water, but carbon dioxide stays mixed in. The water is full of gas, like sealed soda ready to fizz. Formed bubbles must be carbon dioxide, not steam.",
+        "x": "The vents are [[fed mostly by steam boiling off deeper hydrothermal water|mostly fed by steam from deeper hot water|fed by deep steam]] . The steam carries [[carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)|carbon dioxide gas and hydrogen sulfide gas|CO2 gas]]. [[As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved.|As steam rises into cold mud at the bottom it turns back to water, but much CO2 stays mixed in.|Steam turns to water but CO2 stays mixed in.]] [[The resulting fluids are saturated with CO 2 .|The water that forms is full of dissolved CO2 — it can hold no more.|Water full of CO2.]] [[Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure.|Like a sealed soda bottle, they fizz at once if pressure drops a little.|Sealed soda: fizz on pressure drop.]] [[Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.|Formed bubbles are almost surely CO2. Steam bubbles vanish fast in cold water.|Bubbles are CO2, not steam.]]",
+        "gs": "Steam from deep hot water carries gases up. In cold mud it turns to water, but carbon dioxide stays mixed in. The water is full of gas, like sealed soda ready to fizz. Formed bubbles are almost certainly carbon dioxide, not steam.",
         "zh": "这些喷口主要由从更深处地热水沸腾出的蒸汽供水。蒸汽携带二氧化碳和硫化氢气体。蒸汽升到冰冷的湖底沉积物中时凝结成水，但大部分二氧化碳仍溶解其中。由此形成的流体中二氧化碳饱和。它们像一瓶未开的汽水，只要压力稍降就会冒泡。形成的任何气泡几乎肯定是二氧化碳，因为蒸汽气泡在冷水中会迅速凝结。",
         "h": "Soda-bottle water",
         "dp": {
@@ -2028,7 +2034,7 @@ export const STORIES = [
         "views": "soda-view"
       },
       {
-        "x": "[[Gas bubbles make sound.|Gas bubbles make sound.|Bubbles make sound.]] [[As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell.|Each new bubble rings like a tiny bell.|Bubble rings like tiny bell.]] [[Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes|Underwater mics listen for gas leaks in volcano lakes|Mics listen for lake gas|hydrophone]], [[so HD-YLAKE researchers tried the approach in Yellowstone Lake.|so lake researchers tried it in Yellowstone Lake.|so they tried it here.]]",
+        "x": "[[Gas bubbles make sound.|Gas bubbles make sounds you can hear.|Gas bubbles make sounds.]] [[As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell.|Each new bubble rings like a tiny bell.|Each bubble rings like a tiny bell.]] [[Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes|Underwater mics listen for gas leaks in volcano lakes|Underwater mics listen for gas in lakes|hydrophone]], [[so HD-YLAKE researchers tried the approach in Yellowstone Lake.|so lake researchers tried it in Yellowstone Lake.|so they tried it here.]]",
         "gs": "Bubbles ring as they form, like tiny bells. Underwater mics already listen for gas in volcano lakes. The team tried that here.",
         "zh": "气体气泡会发出声音。气泡形成时，会以由其大小决定的音高短暂鸣响，像一口小钟。水下麦克风（水听器）已用于追踪火山湖中泄漏的气体，因此HD-YLAKE研究人员在黄石湖尝试了同样的方法。",
         "h": "Listening for bubbles",
@@ -2036,7 +2042,7 @@ export const STORIES = [
       },
       {
         "x": "[[One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight.|One August evening the team set a hydrophone on the Deep Hole floor, 115 m down and 100 m from the vents, and listened all night for 13 hours.|August night: mic down 115 m.|hydrophone]] For about three hours that evening, [[it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor.|it heard 66 clear pings from CO2 bubbles near the floor.|66 bubble pings heard.]] [[The bubbles were roughly 3 to 7 cm (1 to 3 in) across.|The bubbles were about 3 to 7 cm wide.|Bubbles 3–7 cm wide.]] [[Then the activity stopped as suddenly as it began.|Then it stopped as suddenly as it started.|Then sudden stop.]]",
-        "gs": "One night the team left a mic 115 m down for 13 hours. In three hours it heard 66 bubble pings. Bubbles were 3 to 7 cm wide. Then all stopped.",
+        "gs": "One August evening the team left a mic 115 m down for 13 hours. For about three hours that evening it heard 66 bubble pings, then all stopped. Bubbles were 3 to 7 cm wide.",
         "zh": "一个八月的傍晚，团队把一个水听器放在深洞湖底约115米深处，离主喷口区约100米，录了13个小时。当晚约三个小时里，它捕捉到66声清晰的“叮”声，来自湖底附近形成的二氧化碳气泡。气泡直径约3到7厘米。活动像开始时一样突然停止了。",
         "h": "One night of pings",
         "dp": {
@@ -2046,8 +2052,8 @@ export const STORIES = [
         }
       },
       {
-        "x": "[[More telling was what came just before the bubbles.|More important was what happened just before the bubbles.|Before bubbles: clue.]] [[More than 70% of the pings were preceded, within about a second, by a very small pressure pulse|Over 70% of pings came within a second of a tiny pressure pulse|70% after tiny pulse|pulse]], [[likely caused by turbulence in hot fluid rising through the sediments.|likely stirred up by hot fluid pushing through the mud.|likely mud-stirred pulse.]] [[The bubbles tended to form just as pressure was dropping fastest.|Bubbles formed at fastest drop.|Bubbles at fastest drop.]] [[Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle.|Tiny brief pressure drops pulled CO2 out of the water, like opening soda.|Tiny drops pull CO2 out.]] [[This works only if the fluid already holds microscopic bubbles to act as seeds.|This needs tiny bubbles already in the fluid to start it.|Needs tiny seed bubbles.|seed]] [[The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .|The study, by Caudron, Vandemeulebrouck and Sohn, came out in 2022.|2022 study by three scientists.]]",
-        "gs": "Most pings came just after a tiny pressure pulse. Bubbles formed as pressure fell fastest. Tiny drops pulled gas out, like opening soda. That needs tiny seed bubbles. A 2022 study showed this.",
+        "x": "[[More telling was what came just before the bubbles.|More important was what happened just before the bubbles.|What came before matters more.]] [[More than 70% of the pings were preceded, within about a second, by a very small pressure pulse|Over 70% of pings came within a second of a tiny pressure pulse|Most pings followed a tiny pulse|pulse]], [[likely caused by turbulence in hot fluid rising through the sediments.|likely stirred up by hot fluid pushing through the mud.|It was likely stirred by hot fluid.]] [[The bubbles tended to form just as pressure was dropping fastest.|Bubbles formed at fastest drop.|Bubbles formed at the fastest drop.]] [[Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle.|Tiny brief pressure drops pulled CO2 out of the water, like opening soda.|Tiny drops pull CO2 out.]] [[This works only if the fluid already holds microscopic bubbles to act as seeds.|This needs tiny bubbles already in the fluid to start it.|This needs tiny seed bubbles in the water.|seed]] [[The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .|The study, by Caudron, Vandemeulebrouck and Sohn, came out in 2022.|A 2022 study by three scientists showed this.]]",
+        "gs": "Most pings came just after a tiny pressure pulse. Bubbles formed as pressure fell fastest. Tiny drops pulled gas out, like opening soda. That needs tiny seed bubbles. A 2022 study by Caudron, Vandemeulebrouck and Sohn showed this.",
         "zh": "更值得注意的是气泡出现之前的情况。70%以上的“叮”声，都在一秒左右内紧跟在一个很小的压力脉冲之后，这很可能是热流体在沉积物中上升时的湍流造成的。气泡往往在压力下降最快时形成。极短暂的微小压降就足以把二氧化碳从溶液中拽出来，就像打开汽水瓶一样。这只有在流体中已含有微小的气泡种子时才成立。该研究由科朗坦·科德龙、让·范德梅勒布鲁克和罗布·索恩完成，2022年发表于《通讯地球与环境》。",
         "h": "What came before the pings",
         "dp": {
@@ -2074,7 +2080,7 @@ export const STORIES = [
       },
       {
         "x": "[[The lake’s giant craters formed differently.|The giant craters formed in another way.|Giant craters: different way.]] [[Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , possibly after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft).|Mary Bay, 2.5 km wide, formed about 13,000 years ago, perhaps when quake and tsunami cut the outlet and lake fell 14 m.|Mary Bay 13,000 years ago.]] [[Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome.|Elliott’s Crater formed 8,000 years ago, likely when a quake burst a gas-filled dome.|Elliott’s from quake-burst dome.]] [[In both, hot liquid water flashed to steam, a far more energetic process than gas expansion.|In both, hot water flashed to steam — far stronger than gas expanding.|Hot water flashed to steam.]]",
-        "gs": "Giant craters formed differently. Mary Bay formed 13,000 years ago after a quake and tsunami. Elliott’s formed 8,000 years ago when a quake burst a gas dome. Hot water flashed to steam in both.",
+        "gs": "Giant craters formed differently. Mary Bay (2.5 km wide) formed about 13,000 years ago. It may have formed after a quake and tsunami cut the outlet, dropping the lake 14 m. Elliott’s formed 8,000 years ago when a quake burst a gas dome. Hot water flashed to steam in both.",
         "zh": "湖中巨型火山口的形成方式不同。玛丽湾宽约2.5公里（1.5英里），约13,000年前形成，可能源于地震和海啸侵蚀了湖的出口，使水位下降约14米（46英尺）。埃利奥特火山口约8,000年前形成，人们认为它是由地震震裂一个充满气体的圆顶触发的。两者中，热水都闪蒸成蒸汽，这比气体膨胀猛烈得多。",
         "h": "Giant craters, different way"
       },
@@ -2091,7 +2097,7 @@ export const STORIES = [
       },
       {
         "x": "[[The Deep Hole experiment lasted only one night.|The Deep Hole test lasted just one night.|One-night test.]] [[Still, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface.|Still, it proved a hydrophone can hear gas leaving the water as pressure shifts far below.|Hydrophone hears gas freed below.|hydrophone]] [[Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves .|Longer listening could show how often bursts come and if quakes, lake levels or wind waves stir them.|Longer lists: how often, what stirs?]] [[Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline.|With land gas stations at Mud Volcano listening all the time, lake recordings could show how the system breathes, above and below water.|With land stations: full breathing picture.]]",
-        "gs": "The test lasted one night. Still, it proved listening works. Longer listening could show how often bursts come. With land stations, we could hear the whole system breathe.",
+        "gs": "The test lasted one night. Still, it showed a hydrophone can hear gas leaving the water as pressure shifts far below the surface. Longer listening could show how often bursts come. With land stations, we could hear the whole system breathe.",
         "zh": "深洞实验只持续了一晚。尽管如此，它证明水听器能探测到湖面深处因压力变化而从溶液中逸出的气体。更长时间的记录可以揭示这些爆发多久发生一次，以及它们是否响应地震、水位变化或风浪。与陆地上泥火山持续运行的气体站配合，这类记录有助于显示黄石地热系统在水面上下如何“呼吸”。",
         "h": "One night proved listening",
         "xr": "stillshowed"
@@ -2164,7 +2170,7 @@ export const STORIES = [
         "rar": "rare",
         "def": "About very hot water heated underground by rock or magma.",
         "zh": "地热的",
-        "ex": "hydrothermal vents forming at the lake floor",
+        "ex": "CO2 bubbles forming at hydrothermal vents",
         "parts": "hydro (water) + thermal (heat) = hot water underground",
         "ladder": [
           "hot underground water",
@@ -2532,7 +2538,7 @@ export const STORIES = [
           ],
           [
             "Tiny drops free gas; a bigger sudden drop could explode",
-            "tiny|drop|earthquake|could|explosion"
+            "(tiny|small).{0,25}(drop|change).{0,80}(could|far more)"
           ]
         ],
         "model": "At 115 m the hydrophone heard 66 bubble pings in three hours, then sudden stop. Over 70% followed a tiny pressure pulse within a second, as pressure fell fastest. Tiny drops freed gas like opening soda — so a larger sudden drop could release far more."
@@ -2575,7 +2581,7 @@ export const STORIES = [
             "longer|breath|mud volcano|waterline|recordings"
           ]
         ],
-        "model": "Pits and mud cores record small explosions over 6,500 years, the newest about 1860. Giant Mary Bay and Elliott’s craters formed when hot water flashed to steam after earthquakes. There is no sign a big blast is coming, but longer listening could show how the system breathes."
+        "model": "Pits and mud cores record small explosions over 6,500 years, the newest about 1860. Giant Mary Bay (2.5 km wide) may have formed when quake and tsunami cut the outlet 13,000 years ago; Elliott’s likely when a quake burst a gas dome. No big blast is coming, but longer listening could show how the system breathes."
       }
     ],
     "struct": {
@@ -3071,7 +3077,7 @@ export const STORIES = [
           ],
           "intro": "One August evening. The hydrophone sits on the Deep Hole floor at 115 m, listening through the night while bubbles ping above it.",
           "quest": "Sort what the pings prove from what is still only a worry.",
-          "clue": "Pings followed tiny pressure pulses within a second. That proves small drops free gas. A big explosion is still only a could.",
+          "clue": "Timing is the clue: what came just before each ping?",
           "talk": [
             [
               "guide",
@@ -3133,10 +3139,10 @@ export const STORIES = [
       "reviewedAt": "2026-12-15"
     },
     "review": {
-      "pass": 0,
-      "by": "BRID-6",
+      "pass": 2,
+      "by": "BRID-8",
       "at": "2026-12-15",
-      "findingsClosed": 0
+      "findingsClosed": 11
     }
   }
 ];
