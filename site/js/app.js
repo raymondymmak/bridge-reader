@@ -4,6 +4,7 @@ import { parse, strip, txt, cardsOf, walkAll } from "./data/markup.js";
 import { syl, wordsOf, fk, gradeLabel } from "./data/metrics.js";
 import { STORIES } from "./data/library.generated.js";
 import { applyStory } from "./data/library.js";
+import { mountWorld } from "./world/engine.js";
 const {
   V,
   person,
@@ -302,7 +303,7 @@ const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 /* strip moved to data/markup.js (txt depends on it) */
 
-const S={step:0, zh:false, texts:["nyt"], layer:null, page:false, flip:new Set(), seen:{}, met:{}, mem:store.get("mem",{}), review:null, xopen:null, lensY:null, sheet:null, sheetStats:{knew:0,total:0}};
+const S={step:0, zh:false, texts:["nyt"], layer:null, page:false, flip:new Set(), seen:{}, met:{}, mem:store.get("mem",{}), review:null, xopen:null, lensY:null, sheet:null, sheetStats:{knew:0,total:0}, genPart:null};
 
 /* ---------- parsing the markup (implementation in data/markup.js) ---------- */
 STORIES.forEach(story=>applyStory(story,{TEXTS,CARDS,BG,SEC,ROLE,STRUCT,GSENT,XRAY,VIEWS,TITLE_ZH,GIST,DEEP}));
@@ -430,7 +431,7 @@ function startHTML(){
   const card=id=>{const T=TEXTS[id],st=STATS[id];return `<div class="tcard"><span class="genre" style="border-color:var(${T.gcol})">${esc(T.genre)}</span>
     <h3>${esc(txt(T.titleN,"o"))}</h3><span class="src">${esc(T.by)} · ${esc(T.src)}</span>
     <span class="src">${st.o.words} words · about ${Math.max(1,Math.round(st.o.words/180))} min · ${gradeLabel(st.o.grade)} · ${esc(T.note)}</span>
-    <div class="row2"><button class="btn primary" data-read="${id}">Read this</button></div></div>`};
+    <div class="row2"><button class="btn primary" data-read="${id}">Read this</button>${wlStory(id)?`<button class="btn" data-wlopen="${id}">🗺 Enter its world</button>`:""}</div></div>`};
   const r=(k,f)=>`<tr><td>${k}</td>${LIB.map(id=>`<td class="n">${f(STATS[id])}</td>`).join("")}</tr>`;
   return `${due.length?`<div class="warm"><span><b>Warm-up:</b> ${due.length} word${due.length>1?"s":""} from last time ${due.length>1?"are":"is"} ready to review.</span><button class="btn primary" data-warm>Review now</button></div>`:""}
     <span class="eyebrow">Library · thirteen pieces of grown-up writing</span>
@@ -2381,4 +2382,77 @@ worldEl.addEventListener("click",e=>{const t=e.target,q=s=>t.closest&&t.closest(
   if(q("[data-wmclose]")||t.id==="wmodal")setTimeout(()=>{if(GAME.tutApply)GAME.tutApply()},0)});
 window.__duo={DUO,DS,CQT,ROLES,showCast};
 if(!worldEl.hidden)drawWorld();
+})();
+
+/* ---------- generic story-world engine hook (pilot integration) ----------
+   Library stories with a `world` block get a generic-engine world, mounted
+   embedded in #wlHost (the bespoke NYT world above keeps #world untouched).
+   host.openPart scopes the real reader to one SEC part via S.genPart +
+   .scx (same hiding mechanism as applyScene); finishing the part (Done /
+   Back) returns to the engine and calls markRead(). */
+const WLHOST=document.createElement("div");WLHOST.id="wlHost";WLHOST.hidden=true;document.body.appendChild(WLHOST);
+const WLAPIS={};
+function wlStory(id){return STORIES.find(s=>s.id===id&&s.world&&Array.isArray(s.world.places)&&s.world.places.length)}
+function wlApplyPart(){
+  const on=!!(S.genPart&&S.step===READ&&!S.pv&&S.texts.length===1&&S.texts[0]===S.genPart.id);
+  document.body.classList.toggle("inscene",on||!!S.scene);
+  if(!on)return;
+  const keep=new Set(S.genPart.paras),art=document.querySelector(`#screen .art[data-text="${S.genPart.id}"]`);if(!art)return;
+  let pending=[],last=-1;
+  Array.from(art.children).forEach(el=>{
+    const pw=el.getAttribute("data-pw");
+    if(pw){const i=+pw.slice(S.genPart.id.length);pending.forEach(p=>{if(!keep.has(i))p.classList.add("scx")});pending=[];if(!keep.has(i))el.classList.add("scx");last=i;return}
+    if(el.classList.contains("secend")){if(!keep.has(last))el.classList.add("scx");return}
+    if(el.classList.contains("sband")||el.classList.contains("sec-h")||el.classList.contains("kicker")||el.classList.contains("omit")){pending.push(el);return}
+    el.classList.add("scx");
+  });
+  const end=document.createElement("div");end.className="sceneend";
+  end.innerHTML=`<p>Finished this part?</p><button class="btn primary" data-wldone>✓ Done reading · back to the world</button>`;
+  art.appendChild(end);
+  requestAnimationFrame(()=>{if(typeof refreshMarks==="function")refreshMarks()});
+}
+function wlFinishPart(){
+  const gp=S.genPart;if(!gp)return;
+  S.genPart=null;document.body.classList.remove("inscene");
+  const api=WLAPIS[gp.id];
+  if(api){WLHOST.hidden=false;api.open("place",gp.place);api.markRead(gp.place);WLHOST.scrollIntoView({block:"start"})}
+}
+function wlHostFor(story){
+  return {
+    store, toast,
+    openCard:id=>showCard(id),
+    openBg:id=>showBg(id),
+    openPart(paras){
+      const sec=(story.secs||[]).find(s=>JSON.stringify(s.paras)===JSON.stringify(paras));
+      const place=(story.world.places||[]).findIndex(p=>sec&&p.sec===sec.id);
+      S.genPart={id:story.id,paras:paras.slice(),place:place>=0?place:0};
+      S.scene=null;S.page=false;S.layer=null;S.pv=false;
+      startReading([story.id]);scrollTo({top:0});
+    },
+    onExit(){S.step=0;S.genPart=null;WLHOST.hidden=true;render();scrollTo({top:0})},
+    onProblems(list){console.warn(`[world] ${story.id}:`,list)},
+  };
+}
+function openGenWorld(id){
+  const story=wlStory(id);if(!story)return;
+  WLHOST.hidden=false;
+  if(!WLAPIS[id]){
+    WLHOST.innerHTML="";
+    WLAPIS[id]=mountWorld(story,{host:wlHostFor(story),root:WLHOST});
+  }
+  WLAPIS[id].open("map");
+  WLHOST.scrollIntoView({block:"start"});
+}
+(function(){
+  const _r=render;render=function(){_r();wlApplyPart()};
+  const _n=navState;navState=function(){_n();if(S.genPart&&S.step===READ&&!S.pv){$("#back").textContent="◂ Back to the world";$("#back").disabled=false;$("#next").textContent="✓ Done · back to the world"}};
+  $("#nav").addEventListener("click",e=>{
+    if(!S.genPart||S.step!==READ||S.pv)return;
+    const b=e.target.closest("#back"),n=e.target.closest("#next");if(!b&&!n)return;
+    e.stopImmediatePropagation();e.preventDefault();wlFinishPart();
+  },true);
+  $("#screen").addEventListener("click",e=>{
+    if(e.target.closest("[data-wlopen]")){openGenWorld(e.target.closest("[data-wlopen]").dataset.wlopen);return}
+    if(e.target.closest("[data-wldone]")){wlFinishPart()}
+  });
 })();
