@@ -1,47 +1,50 @@
 [
   {
-    "id": "franklin-arrives-in-philadelphia",
-    "title": "Franklin Arrives in Philadelphia",
-    "band": "C",
-    "genre": "Autobiography",
-    "words": 1393,
-    "fk": {
-      "o": 11.91,
-      "p": 7.8,
-      "g": 5.54
-    },
-    "cards": 16,
-    "secs": 3,
-    "license": "public-domain-us"
-  },
-  {
-    "id": "silverspot-crow-school",
-    "title": "Silverspot, the Story of a Crow",
-    "band": "B",
-    "genre": "Nature story",
-    "words": 840,
-    "fk": {
-      "o": 7.63,
-      "p": 6.09,
-      "g": 3.66
-    },
-    "cards": 43,
-    "secs": 4,
-    "license": "public-domain-us"
-  },
-  {
-    "id": "the-bat-and-the-weasels",
-    "title": "The Bat and the Weasels, the Dog and the Sow, and the Fox and the Crow",
+    "id": "december-skywatching-2026",
+    "title": "December Skywatching 2026: the Europa Clipper flyby, the Geminids, the solstice, and a supermoon",
     "band": "A",
-    "genre": "Fable",
-    "words": 332,
+    "bandBasis": "original",
+    "genre": "News brief",
+    "words": 329,
     "fk": {
-      "o": 5.64,
-      "p": 2.71,
-      "g": 2.9
+      "o": 6.97,
+      "p": 4.77,
+      "g": 2.64
     },
-    "cards": 12,
+    "cards": 13,
     "secs": 3,
-    "license": "public-domain-us"
+    "license": "public-domain-us-gov"
+  },
+  {
+    "id": "imap-solar-system-edge",
+    "title": "NASA’s IMAP Reveals New Structures at the Solar System’s Edge",
+    "band": "C",
+    "bandBasis": "original",
+    "genre": "Science news",
+    "words": 1048,
+    "fk": {
+      "o": 12.07,
+      "p": 7.73,
+      "g": 6.13
+    },
+    "cards": 18,
+    "secs": 3,
+    "license": "public-domain-us-gov"
+  },
+  {
+    "id": "yellowstone-lake-listening",
+    "title": "Listening to the Gassy Floor of Yellowstone Lake",
+    "band": "B",
+    "bandBasis": "original",
+    "genre": "Science news",
+    "words": 865,
+    "fk": {
+      "o": 8.37,
+      "p": 5.13,
+      "g": 2.02
+    },
+    "cards": 21,
+    "secs": 4,
+    "license": "public-domain-us-gov"
   }
 ]

@@ -2,924 +2,1939 @@
    Never hand-edit. Run `npm run library:build` (drift check: `library:build -- --check`). */
 export const MANIFEST = [
   {
-    "id": "franklin-arrives-in-philadelphia",
-    "title": "Franklin Arrives in Philadelphia",
-    "band": "C",
-    "genre": "Autobiography",
-    "words": 1393,
-    "fk": {
-      "o": 11.91,
-      "p": 7.8,
-      "g": 5.54
-    },
-    "cards": 16,
-    "secs": 3,
-    "license": "public-domain-us"
-  },
-  {
-    "id": "silverspot-crow-school",
-    "title": "Silverspot, the Story of a Crow",
-    "band": "B",
-    "genre": "Nature story",
-    "words": 840,
-    "fk": {
-      "o": 7.63,
-      "p": 6.09,
-      "g": 3.66
-    },
-    "cards": 43,
-    "secs": 4,
-    "license": "public-domain-us"
-  },
-  {
-    "id": "the-bat-and-the-weasels",
-    "title": "The Bat and the Weasels, the Dog and the Sow, and the Fox and the Crow",
+    "id": "december-skywatching-2026",
+    "title": "December Skywatching 2026: the Europa Clipper flyby, the Geminids, the solstice, and a supermoon",
     "band": "A",
-    "genre": "Fable",
-    "words": 332,
+    "bandBasis": "original",
+    "genre": "News brief",
+    "words": 329,
     "fk": {
-      "o": 5.64,
-      "p": 2.71,
-      "g": 2.9
+      "o": 6.97,
+      "p": 4.77,
+      "g": 2.64
     },
-    "cards": 12,
+    "cards": 13,
     "secs": 3,
-    "license": "public-domain-us"
+    "license": "public-domain-us-gov"
+  },
+  {
+    "id": "imap-solar-system-edge",
+    "title": "NASA’s IMAP Reveals New Structures at the Solar System’s Edge",
+    "band": "C",
+    "bandBasis": "original",
+    "genre": "Science news",
+    "words": 1048,
+    "fk": {
+      "o": 12.07,
+      "p": 7.73,
+      "g": 6.13
+    },
+    "cards": 18,
+    "secs": 3,
+    "license": "public-domain-us-gov"
+  },
+  {
+    "id": "yellowstone-lake-listening",
+    "title": "Listening to the Gassy Floor of Yellowstone Lake",
+    "band": "B",
+    "bandBasis": "original",
+    "genre": "Science news",
+    "words": 865,
+    "fk": {
+      "o": 8.37,
+      "p": 5.13,
+      "g": 2.02
+    },
+    "cards": 21,
+    "secs": 4,
+    "license": "public-domain-us-gov"
   }
 ];
 export const STORIES = [
   {
     "schema": "bridge-reader.story/1",
-    "id": "franklin-arrives-in-philadelphia",
-    "band": "C",
+    "id": "december-skywatching-2026",
+    "band": "A",
     "text": {
-      "genre": "Autobiography",
-      "short": "Franklin",
-      "gcol": "--old",
-      "src": "The Autobiography of Benjamin Franklin · Eliot edition (1909) · Project Gutenberg #148",
-      "title": "[[Franklin Arrives in Philadelphia|Franklin gets to Philadelphia|Franklin comes to Philadelphia]]",
-      "titleZh": "富兰克林抵达费城",
-      "by": "Benjamin Franklin",
-      "note": "Exact excerpt from the 1909 Eliot edition (Project Gutenberg #148): Franklin’s first entry into Philadelphia. Original spelling kept; the Plain layer carries the weight."
+      "genre": "News brief",
+      "short": "Skywatching",
+      "gcol": "--accent",
+      "src": "NASA \"What's Up: December 2026 Skywatching Tips\" · 1 Dec 2026",
+      "title": "December Skywatching 2026: the [[Europa Clipper|NASA ship|NASA ship to Jupiter|europa]] flyby, the [[Geminids|December meteors|December meteors|geminids]], the solstice, and a supermoon",
+      "titleZh": "2026年12月观星：欧罗巴快船飞掠、双子座流星雨、冬至与超级月亮",
+      "by": "NASA",
+      "note": "Seven short paragraphs, whole and in order. Nothing inside them is cut."
     },
     "paras": [
       {
-        "h": "Franklin steps off the boat",
-        "x": "[[I have been the|I have told]] {{more particular|particular-detail}} [[in this description of my journey, and shall be so of my first entry into that city, that you may in your mind compare such unlikely beginnings with the figure I have since made there|my journey carefully, and now my first entry into that city. So you can compare my messy start with the man I became|this part carefully so you can compare my messy start with the man I became]]. I was in my [[working dress|work clothes|work clothes]], my best [[cloaths|clothes|clothes|working-cloaths]] being to come round by sea. I was dirty from my journey; my pockets were stuff'd out with shirts and stockings, and I knew [[no soul|nobody|nobody]] nor where to look for [[lodging|a place to stay|a bed|lodging]]. I was [[fatigued|exhausted|very tired]] with travelling, rowing, and want of rest, I was very hungry; and my whole [[stock of cash|money|money]] consisted of a ((Dutch dollar|colonial-money)), and about a shilling in copper. The latter I gave the people of the boat for my [[passage|boat fare|fare|boat-passage]], who at first refus'd it, on account of my rowing; but I insisted on their taking it. A man being sometimes more [[generous|ready to give|ready to give]] when he has but a little money than when he has plenty, perhaps thro' fear of being thought to have but little.",
-        "gs": "Franklin tells this part carefully so you can compare his messy start with the important man he later became. He wore his work clothes; his best clothes were still coming by sea. He was dirty and tired from travelling and rowing. He was very hungry and had almost no money: one Dutch dollar and a shilling in copper. He paid the boat people with the copper for his ride. They refused it at first because he had rowed, but he made them take it. Franklin guessed that a man with little money sometimes gives more freely, perhaps from fear of seeming poor.",
-        "zh": "我对这次旅程的描写十分详细，对我第一次进入那座城市的描写也要如此。这样，你就能在心里把那样的开头，与我后来在那里的地位相比。我穿着工作服；我最好的衣服要随船绕道运来。我一路风尘仆仆，口袋里塞满衬衫和袜子，我既不认识任何人，也不知道去哪里找住处。我走路、划船、缺少休息，累得精疲力竭，肚子非常饿；我全部的现钱只是一个荷兰元和大约一先令的铜钱。我把后者给了船上的人作船费，他们起初因我划了船而拒绝收，我坚持让他们收下。一个人有时在钱少时比钱多时更大方，或许是怕被人认为钱少。",
-        "kicker": "Philadelphia, 1723 — Franklin arrives with almost nothing",
-        "omitBefore": "The book’s opening and the canal-boat journey north are cut; this excerpt starts as Franklin nears Philadelphia.",
-        "views": "franklin-148",
-        "xr": "frank-about-contrast"
-      },
-      {
-        "h": "Three rolls for three pennies",
-        "x": "Then I walked up the street, gazing about till near the ((market-house|old-philadelphia)) I met a boy with bread. I had made many a meal on bread, and, inquiring where he got it, I went immediately to the [[baker's|bread shop|bread shop]] he directed me to, in Second-street, and ask'd for [[bisket|hard dry bread|hard bread that keeps|bisket-roll]], intending such as we had in Boston; but they, it seems, were not made in Philadelphia. Then I asked for a [[three-penny loaf|loaf costing three pennies|bread for three pennies|three-penny-loaf]], and was told they had none such. [[So not considering or knowing the difference of money, and the greater cheapness nor the names of his bread, I made him give me three-penny worth of any sort|So, not knowing the money or the bread names, I asked for three pennies' worth of any bread|I did not know the money or bread names, so I asked for three pennies' worth of any bread]]. He gave me, accordingly, three great puffy rolls. I was [[surpriz'd|surprised|surprised]] at the quantity, but took it, and, [[having no room in my pockets, walk'd off with a roll under each arm, and eating the other|pockets full, I carried one under each arm and ate one|one under each arm, ate one]]. Thus I went up Market-street as far as Fourth-street, passing by the door of Mr. Read, my future wife's father; when she, standing at the door, saw me, and thought I made, as I certainly did, a most [[awkward|clumsy and silly|clumsy]], ridiculous appearance. Then I turned and went down Chestnut-street and part of Walnut-street, eating my roll all the way, [[and, coming round, found myself again at Market-street wharf, near the boat I came in, to which I went for a draught of the river water; and, being filled with one of my rolls, gave the other two to a woman and her child that came down the river in the boat with us, and were waiting to go farther|and came back to the wharf near my boat. I drank river water there. Full from one roll, I gave the other two to a woman and child from our boat, waiting to go farther|and came back to the wharf, drank river water, and gave my last two rolls to a woman and child from the boat]].",
-        "gs": "Franklin walked up the street looking for food. A boy with bread showed him where to buy it. He asked for the hard bread he knew from Boston, but Philadelphia did not make it. He asked for a loaf costing three pennies and was told there was none. So he asked for three pennies’ worth of any bread. The baker gave him three big puffy rolls. With no room in his pockets, he carried one under each arm and ate the third. He passed Mr. Read’s door, where his future wife saw him and thought he looked awkward and silly. He walked down Chestnut Street and Walnut Street, still eating, came back to the wharf, drank river water, and gave his last two rolls to a woman and child from the boat.",
-        "zh": "于是我沿街走去，东张西望，直到靠近市场房时遇见一个拿着面包的男孩。我常吃面包，我问他在哪里买的，便立刻去了他指给我的、二街的面包铺，要买我们波士顿那样的烤饼（bisket），但那里的人说费城不做这种面包。然后我又要一个三便士面包，他们说没有。我不懂钱的差别，也不知道面包的价钱和名称，于是让他给我三便士的任何面包。他照样给了我三个大大的松软面包卷。我惊讶于数量，但还是拿了；口袋没地方放，我就把每个胳膊下夹一个，边走边吃另一个。这样我沿市场大街走到第四街，路过里德先生的门口；这时他女儿、我未来的妻子站在门口，看见了我，觉得我——确实是——样子最笨拙、最可笑。然后我转身走下栗子街和部分核桃街，一路吃着面包卷，绕回来又到了市场街码头，靠近我乘船来的地方，我到那里喝河水；吃饱一个面包卷后，我把另外两个给了和我们同船顺河而下、正在等着继续前行的一个妇人和孩子。",
+        "h": "A ship swings by Earth",
+        "omitBefore": "the page headline, standfirst, and sign-off were cut",
+        "x": "On December 3rd, NASA's {{Europa Clipper|europa}} [[makes a return visit to Earth on its journey to Jupiter's icy moon, Europa|comes back to Earth on its trip to icy Europa, a moon of Jupiter|flies back past Earth to Europa, a moon of Jupiter|europa]]. [[It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter|It uses Earth's pull to turn and gain the speed it needs for the long trip to Jupiter|Earth's pull swings it round faster for the long trip|gravity]].",
+        "gs": "On December 3rd, a NASA ship swings by Earth. It is going to Europa, a moon of Jupiter. Earth's pull turns the ship and speeds it up.",
+        "zh": "12月3日，NASA的欧罗巴快船在前往木星冰月欧罗巴的旅途中返回地球。它借用地球引力改变航线，获得飞往木星所需的速度。",
         "dp": {
-          "q": "Why does Franklin tell us he looked ridiculous on his first walk?",
-          "a": "He wants the contrast clear: the dirty, hungry boy eating a roll in the street became the famous man he later was. The embarrassing start makes the later rise believable."
+          "q": "Why does a ship going to Jupiter stop at Earth at all?",
+          "a": "Earth's gravity swings it around and speeds it up, saving fuel for the long trip to Jupiter."
         }
       },
       {
-        "h": "Asleep in the Quakers’ meeting-house",
-        "x": "Thus refreshed, I walked again up the street, which by this time had many [[clean-dressed|neatly dressed|neatly dressed]] people in it, who were all walking the same way. I joined them, and thereby was led into the great [[meeting-house|hall for worship|hall|meeting-house]] of the ((Quakers|quakers)) near the market. I sat down among them, and, after looking round awhile and hearing nothing said, [[being very drowsy thro' labor and want of rest the preceding night, I fell fast asleep|so sleepy from work and no rest that I fell fast asleep|so sleepy I fell fast asleep]], and continued so till the meeting broke up, when one was kind enough to rouse me. This was, therefore, the first house I was in, or slept in, in Philadelphia.",
-        "gs": "Feeling better, Franklin walked up the street again among many clean-dressed people walking the same way. He joined them and was led into the Quakers’ great meeting house near the market. He sat down, looked round, and heard nothing said. Very sleepy from work and a night without rest, he fell fast asleep. He slept until the meeting ended and someone kindly woke him. That was the first house he slept in in Philadelphia.",
-        "zh": "这样振作以后，我又沿街走上去，这时街上已有许多穿戴整齐的人，全部朝同一个方向走。我加入他们，就这样被带进了市场附近贵格会的大聚会堂。我坐下，环顾四周，什么也没听见；由于前一夜劳累又没休息，我很困，就睡着了，一直睡到聚会散会，一位好心人把我叫醒。这就是我在费城进的、也是睡的第一个房子。"
+        "x": "{{Europa Clipper|europa}} [[is scheduled to arrive at Jupiter in 2030|will get to Jupiter in 2030|reaches Jupiter in 2030]]. [[Check out NASA's Eyes on the Solar System to preview this event or follow along in real time|Try NASA's Eyes on the Solar System to see the trip first, or follow it live|watch it on NASA's Eyes screen, ahead or live|preview]].",
+        "gs": "It will reach Jupiter in 2030. You can watch the trip on NASA's Eyes on the Solar System, ahead of time or live.",
+        "zh": "欧罗巴快船计划于2030年抵达木星。可以在NASA的“太阳系之眼”上预先观看这一事件，或实时跟随。",
+        "views": "eyes"
       },
       {
-        "h": "A stranger asks for a bed",
-        "x": "Walking down again toward the river, and, looking in the faces of people, I met a young Quaker man, whose [[countenance|face|face]] I lik'd, and, [[accosting him|speaking to him|speaking to him]], requested he would tell me where a stranger could get ((lodging|arrival-lodging)). We were then near the sign of the Three Mariners. \"Here,\" says he, \"is one place that [[entertains strangers|takes travellers in|takes travellers in]], but it is not a [[reputable house|good house|good house|reputable-house]]; if thee wilt walk with me, I'll show thee a better.\" He brought me to the Crooked Billet in Water-street. Here I got a dinner; and, while I was eating it, several [[sly questions|tricky questions|tricky questions]] were asked me, as it seemed to be suspected from my youth and appearance, that I might be some [[runaway|runaway servant|runaway|runaway]].",
-        "gs": "Franklin walked toward the river looking at people’s faces and met a young Quaker whose face he liked. He asked where a stranger could sleep. Near the Three Mariners sign, the young man said that inn was not respectable and offered to show him a better one. He brought Franklin to the Crooked Billet in Water Street. There Franklin ate dinner while people asked sly questions. They seemed to suspect from his youth and look that he might be a runaway.",
-        "zh": "我又朝河边走去，看着人们的脸，遇见一个年轻的贵格会男人，我喜欢他的面容，便上前问他，陌生人可以在哪里住。我们当时在三水手招牌附近。“这里，”他说，“有一处招待陌生人的地方，但不是体面的房子；你若愿跟我来，我带你去更好的。”他把我带到水街的弯钩旅店（Crooked Billet）。我在那里吃了一顿饭；吃饭时有人狡猾地问了我几个问题，似乎从我的年纪和相貌上怀疑我是个逃跑的仆人。",
+        "h": "The Geminid meteor shower",
+        "x": "Next up, one of the best meteor showers of the year. [[The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the sky|The Geminids shine brightest overnight from December 13th to 14th. Bright meteors cross the sky|The shower peaks the night of December 13th to 14th|geminids]]. [[The meteors appear to radiate from the constellation Gemini, but you don't have to look straight at Gemini to see them|The meteors look like they spread out from Gemini, but you do not have to look right at Gemini to see them|Meteors seem to spread from Gemini, but you need not stare at Gemini|radiate]]. Just find a wide view of the sky.",
+        "gs": "Next up is a top meteor shower. The Geminids peak on the night of December 13th to 14th. Bright meteors cross the sky. Meteors seem to spread out from Gemini. You do not need to stare at Gemini. Just find wide sky.",
+        "zh": "接下来是全年最佳的流星雨之一。双子座流星雨在12月13日夜到14日夜达到高峰，天空各处都有明亮的流星。流星看起来从双子座辐射而出，但你不必直视双子座才能看到它们。只要找一片开阔的天空就好。",
         "dp": {
-          "q": "Why do the people at the inn ask Franklin sly questions?",
-          "a": "They suspect a young stranger who arrives dirty and alone might be a servant who ran away from his master. Franklin notices how his youth and look shape what strangers assume."
+          "q": "If the meteors spread out from Gemini, why not look right at Gemini?",
+          "a": "Meteors streak all over the sky. A wide view catches more of them than staring at one spot."
         }
       },
       {
-        "h": "Sleep, then a printer’s shop",
-        "x": "[[After dinner, my sleepiness return'd, and being shown to a bed, I lay down without undressing, and slept till six in the evening, was call'd to supper, went to bed again very early, and slept soundly till next morning|After dinner I felt sleepy again. Shown to a bed, I lay down still dressed. I slept till six, ate supper, went to bed early, and slept soundly till morning|After dinner I slept until six, ate supper, went to bed early, and slept until morning]]. Then I made myself as tidy as I could, and went to Andrew Bradford the printer's. I found in the shop the old man his father, whom I had seen at New York, and who, travelling on horseback, had got to Philadelphia before me. He introduc'd me to his son, who receiv'd me [[civilly|kindly|kindly]], gave me a breakfast, but told me he did not at present want a [[hand|worker|worker]], [[being lately suppli'd with one; but there was another printer in town, lately set up, one Keimer, who, perhaps, might employ me; if not, I should be welcome to lodge at his house, and he would give me a little work to do now and then till fuller business should offer|he had just hired one. But Keimer, a new printer in town, might employ me. If not, I could lodge at Bradford's and do odd jobs till fuller work came|He had just hired one, but Keimer might hire me, or I could lodge at Bradford's and do odd jobs]].",
-        "gs": "After dinner Franklin felt sleepy again. He lay down without undressing and slept until six in the evening. He was called to supper, went to bed early again, and slept soundly until morning. Then he tidied himself and went to Andrew Bradford the printer’s shop. He found the old father there, the man he had seen in New York, who had arrived on horseback before him. The son gave Franklin breakfast but said he had just hired a worker and needed no one now. Another new printer, Keimer, might employ him. If not, Franklin could lodge at Bradford’s and do odd jobs until fuller work came.",
-        "zh": "饭后，我又困了，被领到床边，没脱衣服躺下，睡到傍晚六点，被叫去吃晚饭，又很早就睡，睡到第二天早上。然后我尽可能收拾整齐，去找印刷商安德鲁·布拉德福德。在店里我见到他的老父亲，我在纽约见过他，他骑马赶路，已经先于我到了费城。他把我介绍给儿子，儿子待我客气，给了我早饭，却说他现在不需要人，因为刚雇了一个；但城里还有一个新开张的印刷商，名叫凯默，也许会雇我；即使不雇，我也可以住在他家，他会时不时给我一点工作做，直到有更饱和的活儿。"
+        "x": "Most meteor showers come from [[comet debris|comet dust|comet dust|debris]]. [[The Geminids are different|Those meteors are not like that|Geminids are different]]. Their tiny bits of debris come from [[an asteroid-like object|a rock like an asteroid|a rock like an asteroid|asteroid]]. [[This year, the crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting Geminids meteors|This year the thin Moon sets early, so the sky stays dark and the view is great for those meteors|This year the thin Moon sets early, leaving dark skies, ideal for Geminids]]. ((For the best view, get away from city lights, give your eyes around a half an hour to adjust to the dark, and look up.|bestviewbg))",
+        "gs": "Most showers come from comet dust. Geminid dust comes from a rock like an asteroid. This year the thin Moon sets early. The sky stays dark and the view is ideal. Get away from city lights. Let your eyes rest in the dark for half an hour. Then look up.",
+        "zh": "大多数流星雨来自彗星碎片。双子座流星雨不同。它的细小碎片来自一颗类似小行星的天体。今年残月早早落下，天空更暗，是观测双子座流星的理想条件。想看得最好，要远离城市灯光，让眼睛适应黑暗约半小时，然后抬头看。",
+        "views": "bestviewbg"
       },
       {
-        "h": "Two printers meet",
-        "x": "The old gentleman said he would go with me to the new printer; and when we found him, \"Neighbor,\" says Bradford, \"I have brought to see you a young man of your business; perhaps you may want such a one.\" He ask'd me a few questions, put a [[composing stick|tool for setting type|tool for setting type|composing-stick]] in my hand to see how I work'd, and then said he would employ me soon, [[though he had just then nothing for me to do; and, taking old Bradford, whom he had never seen before, to be one of the town's people that had a good will for him, enter'd into a conversation on his present undertaking and prospects|he had no work for me yet. Taking Bradford for a friendly townsman, Keimer talked of his plans|He had no work yet. Taking Bradford for a friend, he talked of his plans]]; [[while Bradford, not discovering that he was the other printer's father, on Keimer's saying he expected soon to get the greatest part of the business into his own hands, drew him on by artful questions, and starting little doubts, to explain all his views, what interests he reli'd on, and in what manner he intended to proceed|But Bradford, hiding who he was, led Keimer on with clever questions till Keimer explained his views, his backers and his way on|Bradford hid who he was and tricked Keimer into explaining his plans]]. I, who stood by and heard all, saw immediately that one of them was a [[crafty old sophister|clever old trickster|clever trickster|sophister]], and the other a mere [[novice|beginner|beginner]]. Bradford left me with Keimer, who was greatly surpris'd when I told him who the old man was.",
-        "gs": "Old Bradford went with Franklin to Keimer and introduced him as a young man of the trade. Keimer tested Franklin with a composing stick and said he would soon employ him, though he had no work just then. Taking Bradford for a friendly townsman, Keimer talked freely about his plans. Bradford hid that he was the other printer’s father and drew Keimer out with clever questions until Keimer explained his views, his backers and his way of proceeding. Franklin saw at once that one was a crafty trickster and the other a mere beginner. Bradford left Franklin with Keimer, who was greatly surprised to learn who the old man was.",
-        "zh": "老先生说要陪我去见新印刷商；当我们见到他时，布拉德福德说：“邻居，我带了一个你们行当的年轻人来见你，也许你正需要这样一个人。”他问了我几个问题，把排字棍放到我手里，看我干活，然后说会雇我，但当时正没什么活给他做；又把从未见过的老布拉德福德当作城里对他有好意的人，跟他谈起自己现在的事业和前景；布拉德福德没有暴露自己是另一个印刷商的父亲，听凯默说他期望很快把大部分生意都揽到自己手里，就用狡猾的问题和一点点质疑引他说出所有想法、他所倚靠的势力，以及打算如何行事。我站在一旁听完一切，立刻看出一个是老练狡猾的诡辩者，另一个不过是个新手。布拉德福德把我留给凯默，我告诉他那老头是谁时，他大吃一惊。",
-        "xr": "frank-stacked"
-      },
-      {
-        "h": "Keimer’s broken press",
-        "x": "[[Keimer's printing-house, I found, consisted of an old shatter'd press, and one small, worn-out font of English which he was then using himself, composing an Elegy on Aquila Rose, before mentioned, an ingenious young man, of excellent character, much respected in the town, clerk of the Assembly, and a pretty poet|Keimer's shop had a broken press and one small worn-out font. He was setting an Elegy for Aquila Rose, a clever young man, clerk of the Assembly and a good poet|Keimer had a broken press and one worn-out set of letters. He was setting a poem for Aquila Rose|font-cases]]. Keimer made verses too, but very [[indifferently|badly|badly]]. He could not be said to write them, [[for his manner was to compose them in the types directly out of his head|he set them straight in type, out of his head|He set words in type straight from thought]]. So there being no copy, but one pair of ((cases|font-cases)), and the Elegy likely to require all the letter, no one could help him. [[I endeavor'd to put his press (which he had not yet us'd, and of which he understood nothing) into order fit to be work'd with; and, promising to come and print off his Elegy as soon as he should have got it ready, I return'd to Bradford's, who gave me a little job to do for the present, and there I lodged and dieted|I fixed his press, never used by him, so it could work. I promised to print the Elegy when ready, then went back to Bradford's for a small job, lodging and food|I fixed his press, promised to print his poem later, and went back to Bradford's for a small job, lodging and food]]. A few days after, Keimer sent for me to print off the Elegy. And now he had got another pair of ((cases|font-cases)), and a [[pamphlet|thin booklet|pamphlet|pamphlet]] to reprint, on which he set me to work.",
-        "gs": "Keimer’s printing house had an old broken press and a small worn-out font. He was using it to set an Elegy for Aquila Rose, a clever young man of good character, clerk of the Assembly and a fair poet. Keimer wrote verses too, but badly. He did not write them on paper; he set them straight into the metal type out of his head. With no written copy, only one pair of cases and the Elegy needing nearly all the letters, nobody could help him. Franklin put the unused press in working order and promised to print the Elegy when ready. He went back to Bradford’s for a small job, lodging and food. A few days later Keimer sent for him to print the Elegy, and now had another pair of cases and a pamphlet to reprint.",
-        "zh": "我发现凯默的印刷所里只有一台破旧的印刷机，和一套小而破旧的英文字体，他当时正用它排印一篇哀歌，悼念上文提到过的阿奎拉·罗斯——一个才智过人的年轻人，品行优良，在城里很受尊敬，是议会的书记员，也写得一手不错的诗。凯默也写诗，但写得很差。不能说他是在写诗，因为他的方式是直接在铅字里凭脑子构思。没有稿子，只有一套字箱（放活字的浅木盘），哀歌又可能需要几乎全部的铅字，所以没人能帮他。我努力把他那台还没用过、他也完全不懂的印刷机修整到能工作的状态，并答应等他准备好就来印哀歌，然后回到布拉德福德那里，他给了我一个目前的小活儿，我还在那里住和吃饭。几天后，凯默派人叫我去印刷那篇哀歌。他这时又弄到一套字箱和一本要重印的小册子，让我干这活。",
+        "h": "The shortest day, the Winter Triangle",
+        "x": "On December 21st, [[the winter solstice arrives|the first day of winter comes|winter begins|solstice]]. [[For the Northern Hemisphere, it's the shortest day and longest night of the year|North of Earth's middle, it is the shortest day and longest night|North gets the shortest day and longest night|hemisphere]]. [[In the Southern Hemisphere, it's the opposite|South of the equator, it is the other way round|Down south, the opposite happens|hemisphere]]. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
+        "gs": "December 21st is the winter solstice. Up north it is the shortest day. Down south it flips. Long nights help you find the Winter Triangle: Sirius, Betelgeuse and Procyon.",
+        "zh": "12月21日冬至到来。对北半球来说，这是一年中白天最短、夜晚最长的一天。南半球正好相反。12月漫长的夜晚是观赏冬季大三角的好时候，它由三颗明亮的星组成：天狼星、参宿四和南河三。",
         "dp": {
-          "q": "Why could nobody help Keimer compose his Elegy?",
-          "a": "Keimer set the poem straight into the metal types with no written copy, and the poem needed nearly all his letters. With one pair of cases, every letter was already locked in the Elegy."
+          "q": "Why is December 21st the shortest day up north but the flip down south?",
+          "a": "Earth tilts as it orbits the Sun. On the solstice the north leans away, so its day is shortest; the south leans toward, so its day is longest."
         }
       },
       {
-        "h": "Two poorly qualified printers",
-        "x": "These two printers I found [[poorly qualified|bad at their jobs|bad at their jobs]] for their business. [[Bradford had not been bred to it, and was very illiterate|never trained, could not read well|never trained, barely read|illiterate]]; and Keimer, tho' something of a scholar, was a mere [[compositor|letter-setter|letter-setter|compositor]], knowing nothing of presswork. He had been one of the French prophets, and could act their [[enthusiastic agitations|excited shouting and shaking|excited shaking]]. At this time he did not profess any particular religion, but something of all on occasion; was very ignorant of the world, and had, as I afterward found, a good deal of the [[knave in his composition|rascal in him|rascal|knave]]. He did not like my lodging at Bradford's while I work'd with him. He had a house, indeed, but without furniture, so he could not lodge me; but he got me a lodging at Mr. Read's, before mentioned, who was the owner of his house; and, my chest and clothes being come by this time, I made rather a more [[respectable appearance|neat look|neat look]] in the eyes of Miss Read than I had done when she first happen'd to see me eating my roll in the street.",
-        "gs": "Franklin found both printers poorly qualified for their trade. Bradford had not been trained to printing and was very illiterate. Keimer, though something of a scholar, was only a letter-setter who knew nothing of presswork. He had been a French Prophet and could act their excited shaking. He had no particular religion then, but a bit of all on occasion. He knew little of the world and, as Franklin later found, had a good deal of the rascal in him. He disliked Franklin lodging at Bradford’s. His own house had no furniture. So he got Franklin lodgings at Mr. Read’s, his landlord. By then Franklin’s chest and clothes had arrived, and he looked far more respectable to Miss Read than when she first saw him eating a roll in the street.",
-        "zh": "我发现这两个印刷商都不胜任他们的业务。布拉德福德从未学过这行，几乎不识字；而凯默虽多少算个学者，不过是个排字工，对印刷机活一窍不通。他曾是法国先知会的一员，能表演他们的狂热骚动。这时他不信奉任何特定宗教，遇事时什么都信一点；他非常不谙世事，而且我后来发现，他的为人里有不少无赖的成分。他不喜欢我一边在他那里工作一边住在布拉德福德家。他确实有房子，但没有家具，所以不能让我住；但他给我在里德先生家找了住处——里德先生就是他房子的房东；这时我的箱子和衣服已经运到了，我在里德小姐眼里显得比她第一次在街上看见我吃面包卷时要有体面得多。"
+        "xr": "follow-stars",
+        "x": "Start by finding Orion's Belt. [[Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky|Follow the three stars down to Sirius. Sirius is the brightest star you can see at night|Sirius, the sky's brightest star, is down the Belt|horizon]]. Then look for [[reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle|red Betelgeuse on Orion's shoulder, with Procyon close by, to finish the triangle|red Betelgeuse, plus nearby Procyon|betelgeuse]].",
+        "gs": "Start with Orion's Belt. Follow its stars down to Sirius, the brightest star. Then look for red Betelgeuse and close Procyon to close the triangle.",
+        "zh": "先找到猎户座的腰带。沿着三颗星向下朝地平线找，就能找到天狼星，它是夜空中最亮的星。然后在猎户座的肩膀上找泛红的参宿四和附近的南河三，补全这个三角形。"
+      },
+      {
+        "h": "A supermoon to end the month",
+        "x": "December has one more [[skywatching treat, a supermoon|treat for sky watchers, a supermoon|sky treat, a supermoon]]. The Moon [[reaches full phase on December 23rd|is full on December 23rd|turns full on December 23rd|phase]]. [[A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth|A supermoon is a full Moon near the closest point of its path around Earth|A supermoon is a very close full Moon|supermoon]]. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
+        "gs": "December has one more treat: a supermoon. The Moon is full on December 23rd, near its closest path point. It looks a bit bigger and brighter. But you will hardly tell.",
+        "zh": "12月还有一个观星惊喜——超级月亮。月亮12月23日满月。超级月亮发生在满月接近其绕地球轨道最近点时。它看起来可能比平均满月稍大、稍亮，但差别很细微。"
       }
     ],
     "cards": {
-      "particular-detail": {
-        "word": "particular",
-        "pos": "adjective",
+      "europa": {
+        "word": "Europa Clipper",
+        "pos": "noun (spacecraft name)",
         "rar": "rare",
-        "def": "Careful and exact about details. Franklin means he will describe his journey in careful detail.",
-        "zh": "详细周到的；讲究细节的",
-        "ex": "I have been the more particular in this description of my journey",
-        "parts": "part + -icular: about the parts. To be particular is to attend to every part.",
+        "def": "NASA's spacecraft. It flies past Earth by gravity, then on to Jupiter's icy moon Europa.",
+        "zh": "欧罗巴快船（NASA航天器）",
+        "ex": "NASA's Europa Clipper makes a return visit to Earth",
+        "parts": "Europa is a moon of Jupiter. The Clipper clip-swings by Earth to gain speed.",
         "ladder": [
-          "very careful about details",
-          "exact and detailed",
-          "detailed account",
-          "particular"
+          "NASA ship",
+          "ship to Jupiter's moon",
+          "probe on a gravity swing",
+          "Europa Clipper"
         ]
       },
-      "working-cloaths": {
-        "word": "cloaths",
-        "pos": "noun plural",
-        "rar": "rare",
-        "def": "Old spelling of clothes. Franklin’s working cloaths were the plain clothes he wore for work and travel.",
-        "zh": "衣服（旧拼写）",
-        "ex": "my best cloaths being to come round by sea",
-        "parts": "Clothes spelled the old way: cloaths. The sound is the same; only the letters changed.",
-        "ladder": [
-          "clothes (old spelling)",
-          "clothes",
-          "attire",
-          "cloaths (archaic spelling)"
-        ]
-      },
-      "lodging": {
-        "word": "lodging",
+      "gravity": {
+        "word": "gravity",
         "pos": "noun",
         "rar": "common",
-        "def": "A place where you sleep and stay, usually for pay.",
-        "zh": "住处；寄宿",
-        "ex": "where a stranger could get lodging",
-        "parts": "lodge = to stay or live somewhere. Lodging is the place you stay.",
+        "def": "The pull that draws things toward Earth, the Moon, and other big bodies in space.",
+        "zh": "引力，重力",
+        "ex": "It's using Earth's gravity to change its course",
+        "parts": "Gravity is Earth's pull. Swinging close to Earth, the ship steals some of that pull for speed.",
         "ladder": [
-          "a place to sleep",
-          "a place to stay, often paid",
-          "accommodation",
-          "lodging"
+          "pull",
+          "Earth's pull",
+          "pull of a planet",
+          "gravity"
         ]
       },
-      "boat-passage": {
-        "word": "passage",
-        "pos": "noun",
+      "preview": {
+        "word": "preview",
+        "pos": "verb",
         "rar": "rare",
-        "def": "Here: the fare you pay to travel on a boat. Franklin paid his passage with copper money.",
-        "zh": "船费；乘船的费用",
-        "ex": "The latter I gave the people of the boat for my passage",
-        "parts": "pass = to go through or travel. Passage money pays for the journey through.",
+        "def": "To see something before it happens, like a trailer before a film.",
+        "zh": "预演，提前看",
+        "ex": "to preview this event or follow along in real time",
+        "parts": "Pre (before) + view (see): you see it before it happens.",
         "ladder": [
-          "money for a boat ride",
-          "fare for travelling by boat",
-          "passage fare",
-          "passage"
+          "see first",
+          "see ahead of time",
+          "watch before it happens",
+          "preview"
         ]
       },
-      "bisket-roll": {
-        "word": "bisket",
-        "pos": "noun",
+      "geminids": {
+        "word": "Geminids",
+        "pos": "noun (meteor shower name)",
         "rar": "rare",
-        "def": "Old spelling of biscuit: hard, dry bread that keeps well. Franklin wanted the Boston kind.",
-        "zh": "硬饼干（旧拼写）",
-        "ex": "ask'd for bisket, intending such as we had in Boston",
-        "parts": "Bisket is biscuit in old spelling. Such bread was baked hard so it would not spoil.",
+        "def": "A meteor shower in mid-December. Tiny bits of rock burn up as bright streaks in the sky.",
+        "zh": "双子座流星雨",
+        "ex": "The Geminids peak overnight between December 13th and 14th",
+        "parts": "The name comes from Gemini, the constellation they seem to spread from.",
         "ladder": [
-          "hard dry bread",
-          "biscuit (old spelling)",
-          "hardtack",
-          "bisket (archaic spelling)"
+          "December meteors",
+          "best meteor shower",
+          "mid-December shower",
+          "Geminids"
         ]
       },
-      "three-penny-loaf": {
-        "word": "three-penny loaf",
-        "pos": "noun",
+      "radiate": {
+        "word": "radiate",
+        "pos": "verb",
         "rar": "rare",
-        "def": "A loaf of bread that costs three pennies. Franklin asked for one but the shop had none.",
-        "zh": "三便士面包",
-        "ex": "Then I asked for a three-penny loaf, and was told they had none such.",
-        "parts": "Three-penny = worth three pennies. A penny was a small coin, and bread was priced by the penny.",
+        "def": "To spread out from one center, like spokes from a wheel hub.",
+        "zh": "辐射，呈放射状",
+        "ex": "The meteors appear to radiate from the constellation Gemini",
+        "parts": "Picture spokes on a wheel: meteors streak out from Gemini like spokes.",
         "ladder": [
-          "bread for three small coins",
-          "three-penny loaf",
-          "a loaf priced at three pennies",
-          "three-penny loaf (period price)"
+          "spread out",
+          "spread from a center",
+          "fly out in all ways",
+          "radiate"
         ]
       },
-      "meeting-house": {
-        "word": "meeting-house",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "The Quakers’ place of worship and meeting. Franklin slept through their quiet meeting on his first day in the city.",
-        "zh": "聚会堂（贵格会礼拜场所）",
-        "ex": "the great meeting-house of the Quakers near the market",
-        "parts": "meeting + house: a house where people meet to worship together.",
-        "ladder": [
-          "the Quakers’ church",
-          "Quaker meeting house",
-          "meeting house",
-          "meeting-house"
-        ]
-      },
-      "reputable-house": {
-        "word": "reputable house",
-        "pos": "noun phrase",
-        "rar": "rare",
-        "def": "A respectable, well-regarded place. The young Quaker steered Franklin from a disreputable inn to a better one.",
-        "zh": "体面的旅店；口碑好的住处",
-        "ex": "it is not a reputable house",
-        "parts": "Repute means a good opinion. Reputable means people think well of it.",
-        "ladder": [
-          "a good, respectable place",
-          "respectable house",
-          "reputable establishment",
-          "reputable house"
-        ]
-      },
-      "runaway": {
-        "word": "runaway",
+      "debris": {
+        "word": "debris",
         "pos": "noun",
         "rar": "common",
-        "def": "A person who has run away. Here the inn people suspect Franklin may be a servant who fled his master.",
-        "zh": "逃跑者；私逃的仆人",
-        "ex": "that I might be some runaway",
-        "parts": "run + away: gone without permission. In 1723 a young runaway might be a servant escaping a master.",
+        "def": "Tiny broken bits and dust left behind by a comet or a rock in space.",
+        "zh": "碎片（天体的）",
+        "ex": "Most meteor showers come from comet debris",
+        "parts": "Comets shed dust as they fly. That dust is the debris we see as meteors.",
         "ladder": [
-          "someone who ran away",
-          "runaway servant",
-          "runaway",
-          "runaway"
+          "dust bits",
+          "space dust",
+          "tiny rock dust",
+          "debris"
         ]
       },
-      "composing-stick": {
-        "word": "composing stick",
+      "asteroid": {
+        "word": "asteroid",
         "pos": "noun",
         "rar": "rare",
-        "def": "A printer’s hand tool that holds metal letters in a line while the compositor sets them.",
-        "zh": "排字棍；排版棒",
-        "ex": "put a composing stick in my hand to see how I work'd",
-        "parts": "Compose means to put together. The stick holds the pieces — the letters — as you compose a line.",
+        "def": "A rocky lump in space, smaller than a planet, circling the Sun.",
+        "zh": "小行星",
+        "ex": "an asteroid-like object",
+        "parts": "Aster (star) + -oid (like): a star-like rock. The Geminid dust comes from one instead of a comet.",
         "ladder": [
-          "a holder for metal letters",
-          "stick for setting letters",
-          "composing stick",
-          "composing stick (printing)"
+          "space rock",
+          "rocky lump in orbit",
+          "small rocky body",
+          "asteroid"
         ]
       },
-      "sophister": {
-        "word": "sophister",
-        "pos": "noun",
-        "rar": "legendary",
-        "def": "An old word Franklin uses for a clever but tricky reasoner — someone who wins by sly questions.",
-        "zh": "诡辩者（旧词，含贬义）",
-        "ex": "one of them was a crafty old sophister, and the other a mere novice",
-        "parts": "A sophist in Greece was a paid teacher of clever arguments. Franklin’s sophister is the sly, trick-question kind.",
-        "ladder": [
-          "a clever trickster",
-          "a sly arguer",
-          "sophist",
-          "sophister (archaic)"
-        ]
-      },
-      "font-cases": {
-        "word": "font",
+      "solstice": {
+        "word": "solstice",
         "pos": "noun",
         "rar": "rare",
-        "def": "In printing: a set of metal letters of one size and style. Keimer had one small worn-out font of English.",
-        "zh": "字体（排印用的一套活字）",
-        "ex": "one small, worn-out font of English",
-        "parts": "A font is one matched casting of letters from a foundry — not a computer font. The sorts live in cases.",
+        "def": "The day the Sun seems farthest north or south, giving the shortest day or longest night.",
+        "zh": "冬至（至日）",
+        "ex": "the winter solstice arrives",
+        "parts": "Sol (sun) + sist (stand): the sun seems to stand still at its farthest point.",
         "ladder": [
-          "a set of metal letters",
-          "printer’s font",
-          "typeface font",
-          "font (type)"
+          "shortest day",
+          "first day of winter",
+          "solstice day",
+          "winter solstice"
         ]
       },
-      "pamphlet": {
-        "word": "pamphlet",
+      "hemisphere": {
+        "word": "hemisphere",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "One half of Earth, split by the equator: the north half or the south half.",
+        "zh": "半球",
+        "ex": "For the Northern Hemisphere, it's the shortest day",
+        "parts": "Hemi (half) + sphere (ball): half of the Earth-ball, north or south of the middle.",
+        "ladder": [
+          "half of Earth",
+          "north or south half",
+          "half-ball of Earth",
+          "hemisphere"
+        ]
+      },
+      "horizon": {
+        "word": "horizon",
         "pos": "noun",
         "rar": "common",
-        "def": "A thin booklet with a paper cover. Jobbing printers like Keimer reprinted such pamphlets for work.",
-        "zh": "小册子",
-        "ex": "a pamphlet to reprint, on which he set me to work",
-        "parts": "A pamphlet is a little book of few pages, stitched or stapled together.",
+        "def": "The line where the sky seems to meet the land or sea, far ahead of you.",
+        "zh": "地平线",
+        "ex": "Follow the three stars down toward the horizon",
+        "parts": "Think of the far edge of a field where sky and land meet.",
         "ladder": [
-          "a thin little book",
-          "thin paper-covered booklet",
-          "pamphlet",
-          "pamphlet"
+          "far edge",
+          "sky meets land",
+          "far sky line",
+          "horizon"
         ]
       },
-      "illiterate": {
-        "word": "illiterate",
-        "pos": "adjective",
+      "betelgeuse": {
+        "word": "Betelgeuse",
+        "pos": "noun (star name)",
         "rar": "rare",
-        "def": "Unable to read or write well. Franklin says Bradford, a working printer, was very illiterate.",
-        "zh": "文盲的；不识字的",
-        "ex": "Bradford had not been bred to it, and was very illiterate",
-        "parts": "il- means not, plus literate, from littera, a letter: not lettered, not able to use letters.",
+        "def": "A big reddish star on Orion's shoulder, one corner of the Winter Triangle.",
+        "zh": "参宿四（猎户座的恒星）",
+        "ex": "look for reddish Betelgeuse in Orion's shoulder",
+        "parts": "Say it: beetle-juice. Its red color is the sign to look for.",
         "ladder": [
-          "can barely read or write",
-          "barely schooled",
-          "illiterate",
-          "illiterate"
+          "red star",
+          "Orion's shoulder star",
+          "red giant star",
+          "Betelgeuse"
         ]
       },
-      "compositor": {
-        "word": "compositor",
+      "phase": {
+        "word": "phase",
         "pos": "noun",
-        "rar": "rare",
-        "def": "A printer who assembles metal letters into words and pages — typesetting — as opposed to working the press.",
-        "zh": "排字工",
-        "ex": "Keimer, tho' something of a scholar, was a mere compositor, knowing nothing of presswork",
-        "parts": "Compose means to put together. The compositor puts single letters together into lines and pages.",
+        "rar": "common",
+        "def": "The shape of the lit part of the Moon we see, from crescent to full.",
+        "zh": "月相",
+        "ex": "The Moon reaches full phase on December 23rd",
+        "parts": "Full phase means the whole face is lit, as on December 23rd.",
         "ladder": [
-          "person who sets letters",
-          "compositor",
-          "typesetter",
-          "compositor"
+          "Moon shape",
+          "lit shape",
+          "stage of the Moon",
+          "phase"
         ]
       },
-      "knave": {
-        "word": "knave",
+      "supermoon": {
+        "word": "supermoon",
         "pos": "noun",
-        "rar": "legendary",
-        "def": "An old word for a dishonest man, a rascal. Franklin says Keimer had a good deal of the knave in him.",
-        "zh": "无赖；恶棍（旧词）",
-        "ex": "had, as I afterward found, a good deal of the knave in his composition",
-        "parts": "Knave once meant just boy or servant, the same root as knight. By Franklin’s time it meant a rogue.",
+        "rar": "common",
+        "def": "A full Moon that comes near the closest part of its path around Earth, so it looks a bit bigger.",
+        "zh": "超级月亮",
+        "ex": "December has one more skywatching treat, a supermoon",
+        "parts": "Super (very near and big) + moon: a very close, big-looking full Moon.",
         "ladder": [
-          "a rascal",
-          "a dishonest man",
-          "knave (archaic)",
-          "knave"
+          "big full Moon",
+          "very close full Moon",
+          "closest full Moon",
+          "supermoon"
         ]
       }
     },
     "bg": {
-      "quakers": {
-        "h": "Who are the Quakers?",
-        "p": "The Quakers were a religious group in Philadelphia who worshipped in near-silence. Franklin, exhausted, fell asleep in their meeting and nobody minded. A young Quaker also helped him find a better lodging than the Three Mariners.",
-        "q": "Quakers meeting house silence history for kids"
+      "bestviewbg": {
+        "h": "Best view tips",
+        "p": "Get away from city lights so the sky is dark. Give your eyes about half an hour to adjust to the dark. Then look up and let your eyes roam the wide sky.",
+        "q": "how to watch a meteor shower for kids"
       },
-      "old-philadelphia": {
-        "h": "Market Street in 1723",
-        "p": "Philadelphia was a busy port town. Market Street ran from the river wharf toward the centre, past the market house, bake shops and houses like Mr. Read’s. New arrivals landed at the wharf with little money and looked for food, work and a bed.",
-        "q": "old Philadelphia Market Street 1723 wharf history"
-      },
-      "colonial-money": {
-        "h": "Pennies, shillings and a Dutch dollar",
-        "p": "Franklin carried one Dutch dollar and about a shilling in copper coins — very little money. Shops priced bread by the penny: a three-penny loaf was cheap, so three pennies’ worth bought three big rolls when he asked for any sort.",
-        "q": "colonial money pennies shillings Dutch dollar explained"
-      },
-      "arrival-lodging": {
-        "h": "Finding a bed as a stranger",
-        "p": "A newcomer with no money and a chest still at sea had to ask strangers where to sleep. Inns took travellers in, but a reputable house mattered: the young Quaker judged the Three Mariners disreputable and walked Franklin to the Crooked Billet instead.",
-        "q": "colonial inns lodging strangers 1723 reputable house"
-      },
-      "font-cases": {
-        "h": "Keimer’s one font and one pair of cases",
-        "p": "In a hand printing shop, letters lived in cases — wooden trays divided into boxes, one box per letter. A font was one matched set of those metal letters. Keimer owned a single small worn-out font and one pair of cases, so his Elegy tied up nearly every letter he had.",
-        "q": "printing cases font type case compositor explained"
+      "eyes": {
+        "h": "NASA's Eyes on the Solar System",
+        "p": "NASA's Eyes is a free screen model of the Solar System. You can preview Europa Clipper's trip, or follow along while it happens in real time.",
+        "q": "NASA Eyes on the Solar System Europa Clipper"
       }
     },
     "secs": [
       {
-        "id": "f1",
-        "t": "A hungry stranger in Philadelphia",
+        "id": "clipper",
+        "t": "Europa Clipper swings by Earth",
         "paras": [
           0,
-          1,
-          2
+          1
         ],
-        "look": "What does Franklin have, and what happens on his first walk?",
+        "look": "Why does a Jupiter ship stop at Earth?",
         "logic": {
-          "q": "Why did the boat people first refuse Franklin’s copper money?",
+          "q": "Why does Europa Clipper visit Earth on December 3rd?",
           "o": [
-            "Because they wanted gold instead",
-            "Because he had rowed, so they would not charge him",
-            "Because his money was counterfeit"
+            "To pick up new parts",
+            "Earth's gravity turns it and gives it speed for Jupiter",
+            "To land on the Moon first"
           ],
           "a": 1,
-          "why": "Franklin says they refused it on account of his rowing; he insisted they take it as his payment for the passage."
+          "why": "The ship uses Earth's gravity to change course and gain speed for the long trip to Jupiter, arriving in 2030."
         },
         "keys": [
           [
-            "paid the fare after rowing",
-            "row|fare|refus"
+            "Europa Clipper returns to Earth on December 3rd",
+            "december 3rd|return visit"
           ],
           [
-            "bread and rolls",
-            "bread|roll"
+            "Earth's gravity gives it speed",
+            "gravity"
           ],
           [
-            "dirty tired hungry start",
-            "dirty|hungry|tired"
+            "it arrives at Jupiter in 2030",
+            "2030"
+          ],
+          [
+            "preview or follow live with NASA's Eyes",
+            "preview|eyes"
           ]
         ],
-        "model": "Dirty, tired and hungry, with almost no money, Franklin paid his boat fare because he insisted, then spent three pennies on three big rolls and was seen looking ridiculous."
+        "model": "Europa Clipper returns to Earth on December 3rd, using Earth's gravity to turn and gain speed for Jupiter. It arrives in 2030; preview or follow it live with NASA's Eyes on the Solar System."
       },
       {
-        "id": "f2",
-        "t": "A bed, then a printer’s shop",
+        "id": "geminids",
+        "t": "The Geminid meteor shower",
         "paras": [
-          3,
-          4
+          2,
+          3
         ],
-        "look": "How does a stranger with no lodging find sleep and breakfast?",
+        "look": "When are the Geminids best, and why are they odd?",
         "logic": {
-          "q": "Why did people at the Crooked Billet ask Franklin sly questions?",
+          "q": "Where does the Geminids' dust come from?",
           "o": [
-            "Because he could not pay for dinner",
-            "Because they suspected, from his youth and look, that he might be a runaway",
-            "Because he asked about the printing trade"
+            "From a comet, like most showers",
+            "From an asteroid-like object",
+            "From the Moon"
           ],
           "a": 1,
-          "why": "Franklin says it seemed to be suspected from his youth and appearance that he might be some runaway."
+          "why": "Most showers are comet debris, but the Geminids' bits come from an asteroid-like object. The thin Moon sets early, leaving dark skies."
         },
         "keys": [
           [
-            "bed and sleep",
-            "lodg|bed|sleep|slept"
+            "the Geminids peak December 13th to 14th",
+            "december 13th"
           ],
           [
-            "suspected runaway",
-            "runaway|suspect"
+            "meteors seem to spread from Gemini but need not be stared at",
+            "radiate|gemini"
           ],
           [
-            "Bradford and breakfast",
-            "Bradford|breakfast"
+            "dust from an asteroid-like object, not a comet",
+            "asteroid"
+          ],
+          [
+            "best view tips: dark sky, half an hour, look up",
+            "half an hour|city lights"
           ]
         ],
-        "model": "A young Quaker led Franklin to the Crooked Billet, where he ate, answered sly questions as a suspected runaway, slept soundly, then met printer Andrew Bradford, who fed him but had no work."
+        "model": "The Geminids peak overnight December 13th to 14th, bright meteors seeming to radiate from Gemini. Most showers are comet debris, but their dust comes from an asteroid-like object; the early-setting crescent Moon leaves darker skies. Get away from city lights and let your eyes adjust half an hour."
       },
       {
-        "id": "f3",
-        "t": "Two printers, one beginner and one trickster",
+        "id": "solstice-supermoon",
+        "t": "Solstice, triangle, and supermoon",
         "paras": [
+          4,
           5,
-          6,
-          7
+          6
         ],
-        "look": "Who understood the Keimer scene better, Bradford or Keimer?",
+        "look": "What December sky treats close the month?",
         "logic": {
-          "q": "Who understood the Keimer conversation better, Bradford or Keimer?",
+          "q": "What makes a supermoon?",
           "o": [
-            "Keimer, because he hid his plans",
-            "Bradford, because he hid that he was the other printer’s father and drew Keimer out",
-            "Neither, because they never spoke"
+            "A full Moon near the closest part of its orbit",
+            "A bigger Moon than usual by far",
+            "The Moon turning red"
           ],
-          "a": 1,
-          "why": "Bradford hid who he was and led Keimer on with artful questions until Keimer explained his views; Franklin saw that one was a crafty sophister and the other a mere novice."
+          "a": 0,
+          "why": "A supermoon is a full Moon near the closest part of its orbit around Earth. It looks slightly bigger and brighter, though the difference is subtle."
         },
         "keys": [
           [
-            "crafty trickster vs beginner",
-            "crafty|trickster|novice|sophister"
+            "winter solstice on December 21st, shortest day up north",
+            "december 21st|solstice"
           ],
           [
-            "the print trade",
-            "print"
+            "the Winter Triangle via Orion's Belt to Sirius",
+            "sirius|orion"
           ],
           [
-            "poorly qualified",
-            "poorly|illiterate|knew nothing"
+            "a supermoon on December 23rd, slightly bigger",
+            "supermoon|december 23rd"
           ]
         ],
-        "model": "Bradford hid who he was and tricked Keimer into explaining his plans, while Franklin saw a crafty trickster facing a mere beginner; both printers, Franklin judged, were poorly qualified for the print trade."
+        "model": "December 21st brings the winter solstice, the north's shortest day. Long nights reveal the Winter Triangle: follow Orion's Belt down to Sirius, add Betelgeuse and Procyon. A supermoon follows on December 23rd, slightly bigger and brighter."
       }
     ],
     "struct": {
       "0": [
         [
-          "Promise",
-          "{I have been the more particular} in this description of my journey, and shall be so of my first entry into that city, {that you may in your mind compare} such unlikely beginnings with the figure I have since made there."
+          "News",
+          "On December 3rd, NASA's Europa Clipper makes a return visit to Earth on its journey to Jupiter's icy moon, Europa."
         ],
         [
-          "Scene — clothes",
-          "I was in my working dress, my best cloaths being to come round by sea."
-        ],
-        [
-          "Scene — poor and dirty",
-          "I was dirty from my journey; my pockets were stuff'd out with shirts and stockings, and I knew no soul nor where to look for lodging."
-        ],
-        [
-          "Scene — almost no money",
-          "I was fatigued with travelling, rowing, and want of rest, I was very hungry; and my whole stock of cash consisted of a Dutch dollar, and about a shilling in copper."
-        ],
-        [
-          "Action — pays the fare",
-          "The latter I gave the people of the boat for my passage, who at first refus'd it, on account of my rowing; but I insisted on their taking it."
-        ],
-        [
-          "Reflection — generosity",
-          "A man being sometimes more generous when he has but a little money than when he has plenty, perhaps thro' fear of being thought to have but little."
+          "How",
+          "It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter."
         ]
       ],
       "1": [
         [
-          "Walk — a boy with bread",
-          "Then I walked up the street, gazing about till near the market-house I met a boy with bread."
+          "Date",
+          "Europa Clipper is scheduled to arrive at Jupiter in 2030."
         ],
         [
-          "Bakery — no bisket",
-          "I had made many a meal on bread, and, inquiring where he got it, I went immediately to the baker's he directed me to, in Second-street, and ask'd for bisket, intending such as we had in Boston; but they, it seems, were not made in Philadelphia."
-        ],
-        [
-          "Bakery — no three-penny loaf",
-          "Then I asked for a three-penny loaf, and was told they had none such."
-        ],
-        [
-          "Money — any sort",
-          "{So} not considering or knowing the difference of money, and the greater cheapness nor the names of his bread, {I made him give me} three-penny worth of any sort."
-        ],
-        [
-          "Three rolls given",
-          "He gave me, accordingly, three great puffy rolls."
-        ],
-        [
-          "Carrying dinner",
-          "I was surpriz'd at the quantity, but took it, and, having no room in my pockets, walk'd off with a roll under each arm, and eating the other."
-        ],
-        [
-          "Past Miss Read’s door",
-          "Thus I went up Market-street as far as Fourth-street, passing by the door of Mr. Read, my future wife's father; when she, standing at the door, saw me, and thought I made, as I certainly did, a most awkward, ridiculous appearance."
-        ],
-        [
-          "Wharf — rolls shared",
-          "Then I turned and went down Chestnut-street and part of Walnut-street, eating my roll all the way, and, coming round, found myself again at Market-street wharf, near the boat I came in, to which I went for a draught of the river water; and, being filled with one of my rolls, gave the other two to a woman and her child that came down the river in the boat with us, and were waiting to go farther."
+          "Watch",
+          "Check out NASA's Eyes on the Solar System to preview this event or follow along in real time."
         ]
       ],
       "2": [
         [
-          "Street fills up",
-          "Thus refreshed, I walked again up the street, which by this time had many clean-dressed people in it, who were all walking the same way."
+          "Teaser",
+          "Next up, one of the best meteor showers of the year."
         ],
         [
-          "Into the meeting-house",
-          "I joined them, and thereby was led into the great meeting-house of the Quakers near the market."
+          "Peak",
+          "The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the sky."
         ],
         [
-          "Falls asleep",
-          "I sat down among them, and, after looking round awhile and hearing nothing said, being very drowsy thro' labor and want of rest the preceding night, I fell fast asleep, and continued so till the meeting broke up, when one was kind enough to rouse me."
+          "Where to look",
+          "The meteors appear to radiate from the constellation Gemini, but you don't have to look straight at Gemini to see them."
         ],
         [
-          "First house in Philadelphia",
-          "{This was, therefore,} the first house I was in, or slept in, in Philadelphia."
+          "Tip",
+          "Just find a wide view of the sky."
         ]
       ],
       "3": [
         [
-          "Asks a Quaker for lodging",
-          "Walking down again toward the river, and, looking in the faces of people, I met a young Quaker man, whose countenance I lik'd, and, accosting him, requested he would tell me where a stranger could get lodging."
+          "Usual source",
+          "Most meteor showers come from comet debris."
         ],
         [
-          "At the Three Mariners",
-          "We were then near the sign of the Three Mariners."
+          "Odd one out",
+          "The Geminids are different."
         ],
         [
-          "Guided to a better house",
-          "\"Here,\" says he, \"is one place that entertains strangers, but it is not a reputable house; if thee wilt walk with me, I'll show thee a better.\" He brought me to the Crooked Billet in Water-street."
+          "Real source",
+          "Their tiny bits of debris come from an asteroid-like object."
         ],
         [
-          "Sly questions at dinner",
-          "Here I got a dinner; and, while I was eating it, several sly questions were asked me, as it seemed to be suspected from my youth and appearance, that I might be some runaway."
+          "Perfect night",
+          "This year, the crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting Geminids meteors."
+        ],
+        [
+          "Best view",
+          "For the best view, get away from city lights, give your eyes around a half an hour to adjust to the dark, and look up."
         ]
       ],
       "4": [
         [
-          "Sleep — bed, supper, morning",
-          "After dinner, my sleepiness return'd, and being shown to a bed, I lay down without undressing, and slept till six in the evening, was call'd to supper, went to bed again very early, and slept soundly till next morning."
+          "Date",
+          "On December 21st, the winter solstice arrives."
         ],
         [
-          "To Bradford’s shop",
-          "Then I made myself as tidy as I could, and went to Andrew Bradford the printer's."
+          "North",
+          "For the Northern Hemisphere, it's the shortest day and longest night of the year."
         ],
         [
-          "The old father there",
-          "I found in the shop the old man his father, whom I had seen at New York, and who, travelling on horseback, had got to Philadelphia before me."
+          "South",
+          "In the Southern Hemisphere, it's the opposite."
         ],
         [
-          "No work, but lodging offered",
-          "He introduc'd me to his son, who receiv'd me civilly, gave me a breakfast, but told me he did not at present want a hand, being lately suppli'd with one; but there was another printer in town, lately set up, one Keimer, who, perhaps, might employ me; if not, I should be welcome to lodge at his house, and he would give me a little work to do now and then till fuller business should offer."
+          "Treat",
+          "December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon."
         ]
       ],
       "5": [
         [
-          "To Keimer’s — a test",
-          "The old gentleman said he would go with me to the new printer; and when we found him, \"Neighbor,\" says Bradford, \"I have brought to see you a young man of your business; perhaps you may want such a one.\" He ask'd me a few questions, put a composing stick in my hand to see how I work'd, and then said he would employ me soon, though he had just then nothing for me to do; and, taking old Bradford, whom he had never seen before, to be one of the town's people that had a good will for him, enter'd into a conversation on his present undertaking and prospects; while Bradford, not discovering that he was the other printer's father, on Keimer's saying he expected soon to get the greatest part of the business into his own hands, drew him on by artful questions, and starting little doubts, to explain all his views, what interests he reli'd on, and in what manner he intended to proceed."
+          "Start",
+          "Start by finding Orion's Belt."
         ],
         [
-          "Crafty sophister, mere novice",
-          "I, who stood by and heard all, saw immediately that {one of them was a crafty old sophister}, and {the other a mere novice}."
+          "Follow",
+          "Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky."
         ],
         [
-          "Left with Keimer",
-          "Bradford left me with Keimer, who was greatly surpris'd when I told him who the old man was."
+          "Finish",
+          "Then look for reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle."
         ]
       ],
       "6": [
         [
-          "One broken press, one font",
-          "Keimer's printing-house, I found, consisted of an old shatter'd press, and one small, worn-out font of English which he was then using himself, composing an Elegy on Aquila Rose, before mentioned, an ingenious young man, of excellent character, much respected in the town, clerk of the Assembly, and a pretty poet."
+          "Teaser",
+          "December has one more skywatching treat, a supermoon."
         ],
         [
-          "Bad verses",
-          "Keimer made verses too, but very indifferently."
+          "Date",
+          "The Moon reaches full phase on December 23rd."
         ],
         [
-          "Set in type from his head",
-          "He could not be said to write them, for his manner was to compose them in the types directly out of his head."
+          "What",
+          "A supermoon happens {when} a full Moon occurs near the closest part of its orbit around Earth."
         ],
         [
-          "Nobody can help",
-          "So there being no copy, but one pair of cases, and the Elegy likely to require all the letter, no one could help him."
+          "How much",
+          "It can look a little bigger and brighter than the average full Moon, though the difference is subtle."
+        ]
+      ]
+    },
+    "role": {
+      "0": [
+        "story",
+        "Europa Clipper swings by Earth for gravity speed"
+      ],
+      "1": [
+        "predict",
+        "arrival in 2030; preview or follow live"
+      ],
+      "2": [
+        "story",
+        "best meteor shower peaks Dec 13–14"
+      ],
+      "3": [
+        "reason",
+        "asteroid dust, dark skies, best-view tips"
+      ],
+      "4": [
+        "background",
+        "solstice flips day length north vs south"
+      ],
+      "5": [
+        "method",
+        "find the triangle via Orion's Belt to Sirius"
+      ],
+      "6": [
+        "ending",
+        "supermoon closes the month, barely bigger"
+      ]
+    },
+    "gsent": {
+      "0": [
+        "On December 3rd, a NASA ship swings by Earth. It is going to Europa, a moon of Jupiter.",
+        "Earth's pull turns the ship and speeds it up."
+      ],
+      "1": [
+        "It will reach Jupiter in 2030.",
+        "You can watch the trip on NASA's Eyes on the Solar System, ahead of time or live."
+      ],
+      "2": [
+        "Soon comes a top meteor shower.",
+        "The Geminids peak on the night of December 13th to 14th. Bright meteors cross the sky.",
+        "They seem to spread out from Gemini. You do not need to stare at Gemini.",
+        "Just find wide sky."
+      ],
+      "3": [
+        "Most showers come from comet dust.",
+        "Geminid dust comes from a rock like an asteroid.",
+        "Tonight the thin Moon sets early. The sky stays dark.",
+        "Leave city lights. Let your eyes adjust for half an hour. Then look up.",
+        "For the best view, get away from city lights and look up."
+      ],
+      "4": [
+        "December 21st is the winter solstice.",
+        "Up north it is the shortest day and the longest night.",
+        "Down south it flips.",
+        "Long nights help you find the Winter Triangle: Sirius, Betelgeuse and Procyon."
+      ],
+      "5": [
+        "Find Orion's Belt first.",
+        "Follow its stars down to Sirius, the brightest star.",
+        "Add red Betelgeuse and close Procyon to close the triangle."
+      ],
+      "6": [
+        "December has one more treat: a supermoon.",
+        "The Moon is full on December 23rd, near its closest path point.",
+        "It looks a bit bigger and brighter than usual.",
+        "But you will hardly tell."
+      ]
+    },
+    "xray": {
+      "follow-stars": {
+        "name": "Follow the line down to…",
+        "chunks": [
+          [
+            "Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky. ",
+            "follow + find",
+            2
+          ],
+          [
+            "Then look for reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle.",
+            "find + finish",
+            5
+          ]
+        ],
+        "pattern": "Follow ___ down to ___. Then look for ___ to complete ___.",
+        "tip": "Sky guides work like treasure maps: start at a bright landmark, follow a line, and add one star at a time until the shape is done.",
+        "try": "Follow the three stars down to find the brightest star, then look for a red one to finish.",
+        "check": "\\bfollow\\b.+\\bto find\\b"
+      }
+    },
+    "views": {
+      "eyes": [
+        [
+          "Picture",
+          "bg:eyes"
+        ]
+      ],
+      "bestviewbg": [
+        [
+          "Picture",
+          "bg:bestviewbg"
+        ]
+      ]
+    },
+    "world": {
+      "style": "fable",
+      "map": "December night sky",
+      "cast": {
+        "guide": {
+          "name": "Nova",
+          "role": "Sky guide"
+        },
+        "critic": {
+          "name": "Quinn",
+          "role": "Question asker"
+        }
+      },
+      "places": [
+        {
+          "sec": "clipper",
+          "name": "Europa Clipper's Swing-by",
+          "icon": "🚀",
+          "pin": [
+            180,
+            320,
+            "l"
+          ],
+          "intro": "A NASA ship is swinging past Earth on December 3rd, stealing speed from Earth's gravity on its way to Jupiter.",
+          "quest": "Read the Clipper part and find why the swing-by helps.",
+          "clue": "Gravity is Earth's pull. The ship flies close, turns, and leaves faster than it came.",
+          "talk": [
+            [
+              "guide",
+              "Welcome to December's sky! First stop: a ship stealing Earth's speed."
+            ],
+            [
+              "critic",
+              "Who says so? NASA does. How can Earth's pull speed a ship up?"
+            ]
+          ]
+        },
+        {
+          "sec": "geminids",
+          "name": "Geminid Meteor Night",
+          "icon": "☄️",
+          "pin": [
+            500,
+            170,
+            "c"
+          ],
+          "intro": "On the night of December 13th to 14th, bright meteors streak across the whole sky in one of the year's best showers.",
+          "quest": "Read the Geminids part and find when to look and where the dust comes from.",
+          "clue": "Peaks overnight Dec 13–14. The dust is asteroid rock, not comet dust. Dark sky, half an hour of waiting.",
+          "talk": [
+            [
+              "guide",
+              "Meteors tonight! Find wide, dark sky and give your eyes time."
+            ],
+            [
+              "critic",
+              "Who is missing? City lights. What else could ruin the view?"
+            ]
+          ]
+        },
+        {
+          "sec": "solstice-supermoon",
+          "name": "Solstice & Supermoon",
+          "icon": "🌙",
+          "pin": [
+            820,
+            360,
+            "r"
+          ],
+          "intro": "December 21st flips day and night, long nights show the Winter Triangle, and a supermoon closes the month on the 23rd.",
+          "quest": "Read the last part and find the triangle's three stars and the supermoon date.",
+          "clue": "Orion's Belt leads down to Sirius. Betelgeuse and Procyon finish it. Full Moon on the 23rd is closest.",
+          "talk": [
+            [
+              "guide",
+              "Shortest day, longest night — then a supermoon to finish. Follow Orion's Belt down!"
+            ],
+            [
+              "critic",
+              "Is it true everywhere? Down south the solstice flips. Check the map side."
+            ]
+          ]
+        }
+      ]
+    },
+    "source": {
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "publisher": "NASA",
+      "edition": "What's Up: December 2026 Skywatching Tips, 1 December 2026",
+      "authorDeathYear": 9999,
+      "published": 2026,
+      "excerptNote": "seven body paragraphs whole and in order, from Europa Clipper through the supermoon; headline, standfirst and sign-off cut; no words inside cut"
+    },
+    "license": {
+      "status": "public-domain-us-gov",
+      "basis": "This is a US government work: NASA is a US federal agency and this article is NASA-authored, first published 1 December 2026, so it is public domain in the United States under 17 U.S.C. 105 (works of the US federal government are not copyrighted).",
+      "attribution": "NASA, What's Up: December 2026 Skywatching Tips (1 December 2026), https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "shareAlike": false,
+      "reviewedBy": "BRID-5",
+      "reviewedAt": "2026-12-15"
+    },
+    "review": {
+      "pass": 0,
+      "by": "BRID-5",
+      "at": "2026-12-15",
+      "findingsClosed": 0
+    }
+  },
+  {
+    "schema": "bridge-reader.story/1",
+    "id": "imap-solar-system-edge",
+    "band": "C",
+    "text": {
+      "genre": "Science news",
+      "short": "NASA IMAP",
+      "gcol": "--l1",
+      "src": "NASA Science · 8 December 2026 · NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "title": "NASA’s IMAP Reveals New Structures at the [[Solar System’s Edge|where our system ends|system edge]]",
+      "titleZh": "NASA 的 IMAP 探测器揭示太阳系边缘的新结构",
+      "by": "NASA",
+      "note": "US-government public-domain release (8 Dec 2026). Two video placeholders inside the original page were cut, along with everything after the ribbon section; paragraphs kept whole and in order."
+    },
+    "paras": [
+      {
+        "h": "Six months in: a new map of the bubble",
+        "x": "[[Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos.|Six months of IMAP data show new parts of the Sun’s bubble. The bubble shields us from harmful rays and particles|In six months IMAP found new parts of the Sun’s big bubble. The bubble shields us from harmful rays]]",
+        "gs": "In six months, NASA’s IMAP probe found new parts of the Sun’s giant bubble, the heliosphere, and fine details of its shape. The bubble shields our solar system from harmful radiation and particles from deep space.",
+        "zh": "NASA 的 IMAP（星际绘图与加速探测器）任务头六个月的结果揭示了太阳风层（heliosphere）形状的新结构和新细节——太阳吹出的巨大、袜形泡泡，它保护我们的太阳系免受破坏 DNA 的辐射和弥漫宇宙的粒子伤害。",
+        "kicker": "NASA · 8 December 2026 · IMAP’s first six months",
+        "omitBefore": "Two video placeholders in the original page were cut, as were the paragraphs after the ribbon section (ribbon geometry onward) and all page boilerplate.",
+        "views": "imap-nasa"
+      },
+      {
+        "h": "Like seeing continents become mountains",
+        "x": "[[“The IMAP mission is giving us a better view of our heliosphere and home in the universe than ever before,” said Joe Westlake, director of NASA’s Heliophysics Division at the agency’s headquarters in Washington.|“IMAP shows our bubble and home better than ever,” said Joe Westlake, head of NASA’s Sun team in Washington|IMAP shows our bubble better than ever, says Westlake]] “[[The step-up in resolution IMAP provides is like seeing mountain ranges and rivers where before we could only see continents.”|Its sharper view is like seeing hills and rivers where we saw only continents|Like hills and rivers where we saw continents]]",
+        "gs": "Joe Westlake of NASA says IMAP gives us the best view yet of our heliosphere and our home in the universe. He compares the gain to seeing mountain ranges and rivers where before we could only see whole continents.",
+        "zh": "“IMAP 任务让我们比以往任何时候都更清楚地看到太阳风层和我们在宇宙中的家园，”NASA 总部 heliophysics（日球物理）部负责人乔·韦斯特莱克说。“IMAP 提供的分辨率提升，就像以前只能看到大陆，现在能看到山脉和河流。”",
+        "xr": "imap-contrast"
+      },
+      {
+        "h": "A wispy filament and two meeting clouds",
+        "x": "The [[high-resolution|very sharp|very sharp]] data is [[unveiling|revealing for the first time|showing new]] structures like a wispy feature called the “filament,” which suggests the edges of the ((heliosphere|heliosphere)) are [[scalloped|wavy like a shell edge|wavy]] and change over time. [[It is also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere|It also sharpens known features, like the tail and the fields round the bubble|It sharpens the tail and star fields too]]. [[The results additionally pinpoint our location in the local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge|They also pinpoint our home, very precisely, where two star clouds meet|They pinpoint our home where two star clouds meet]].",
+        "gs": "The sharp new data reveal a wispy new feature called the filament. It suggests the bubble’s edge is wavy and changes over time. The data also sharpen the tail and the magnetic fields between the stars around the bubble. And they pinpoint our home where two clouds of gas between stars meet.",
+        "zh": "高分辨率数据正在揭示诸如一缕状特征“丝状物”（filament）之类的结构，这表明太阳风层的边缘如扇贝般呈波纹状并随时间变化。它还在锐化先前已识别结构细节，让我们了解太阳风层尾部及环绕它的星际磁场。结果还以空前的精度指出我们在本地恒星邻域的位置，显示我们正处在两团星际云汇合之处。",
+        "dp": {
+          "q": "What two things does the filament suggest about the bubble’s edges?",
+          "a": "It suggests the edges are scalloped — wavy — and that they change over time. A single wispy structure in the new sharp data points to a moving, uneven boundary, not a smooth fixed shell."
+        }
+      },
+      {
+        "h": "Why each structure matters",
+        "x": "“[[These structures are important because each one of them represents a different physical process taking place in the outer heliosphere|Each structure shows a different way nature works at the edge|Each shows a different process at the edge]],” said Matina Gkioulidou, IMAP project scientist at Johns Hopkins Applied Physics Laboratory. “[[We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like|We have seen far galaxies, but we did not know our own edge|We saw far galaxies, not our edge]]. We’re finally getting a clearer picture.”",
+        "gs": "Matina Gkioulidou, the IMAP project scientist, says each new structure shows a different physical process at the bubble’s outer edge. We have seen far galaxies, but we did not know what the edge of our own solar system looked like. Now we are finally getting a clearer picture.",
+        "zh": "“这些结构之所以重要，是因为每一个都代表发生在太阳风层外层的一种不同物理过程，”约翰斯·霍普金斯应用物理实验室的 IMAP 项目科学家玛蒂娜·基乌利杜说。“我们见过几十亿光年外的星系，却不知道我们自己太阳系外缘是什么样。我们终于能看得更清楚了。”"
+      },
+      {
+        "h": "Where IMAP parks: Lagrange point 1",
+        "x": "Launched in 2025, IMAP charts the ((heliosphere|heliosphere)) from its location at [[Lagrange point 1|a parking spot in space where gravity holds steady|a steady spot in space|Lagrange-point]], a million miles from Earth toward the Sun. [[The mission builds on the legacy of NASA’s IBEX (Interstellar Boundary Explorer), which first mapped the heliosphere in 2009|It builds on IBEX, which first mapped the bubble in 2009|It builds on IBEX, the first mapper]].",
+        "gs": "IMAP launched in 2025. It maps the heliosphere from Lagrange point 1, a fixed spot a million miles from Earth toward the Sun. It builds on IBEX, which first mapped the heliosphere in 2009.",
+        "zh": "IMAP 于 2025 年发射，从拉格朗日点 1（Lagrange point 1）——朝太阳方向、距地球一百万英里处——测绘太阳风层。该任务延续了 NASA 的 IBEX（星际边界探测器）的遗产，后者于 2009 年首次绘制了太阳风层地图。"
+      },
+      {
+        "h": "Six months beats twenty years",
+        "x": "“[[The step-up in the quality of the observations is so great that even with six months of data from IMAP, we can already answer questions that nearly two decades of IBEX data couldn’t|Six months of IMAP already answer questions that twenty years of IBEX could not|Six months of IMAP beats twenty years of IBEX]],” said David McComas, IMAP [[principal investigator|lead scientist|lead scientist]] at Princeton University. McComas is also the [[principal investigator|lead scientist|lead scientist]] of the IBEX mission.",
+        "gs": "David McComas, who leads both IMAP and IBEX, says six months of IMAP data already answer questions that nearly twenty years of IBEX data could not.",
+        "zh": "“观测质量的提升如此之大，以至于仅凭 IMAP 六个月的数据，我们已经能回答近二十年 IBEX 数据未能回答的问题，”普林斯顿大学的 IMAP 首席科学家大卫·麦科马斯说。麦科马斯也是 IBEX 任务的首席科学家。"
+      },
+      {
+        "h": "Presented in San Francisco",
+        "x": "The new findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on Dec. 7 and 8.",
+        "gs": "Scientists presented the new IMAP findings at the American Geophysical Union’s 2026 meeting in San Francisco on December 7 and 8.",
+        "zh": "IMAP 的新发现于 2026 年 12 月 7 日和 8 日在旧金山举行的美国地球物理联盟 2026 年年会上多个分会场进行了报告。"
+      },
+      {
+        "h": "How ENAs are made",
+        "x": "The IMAP mission charts the ((heliosphere|heliosphere)) with instruments that collect [[energetic neutral atoms|fast uncharged atoms|fast atoms, no charge|ena]], or ENAs. [[Many ENAs originate as positively charged particles in the solar wind — the material constantly expelled by the Sun in powerful gusts|Many start charged, in Sun wind blown out in gusts|Many start charged in Sun wind, blown out in gusts]]. After racing across the solar system, some of these particles pick up electrons at the edge of the ((heliosphere|heliosphere)). [[In this interaction, those positively charged particles become neutral, creating energetic neutral atoms|Then they lose their charge and become ENAs|Charge lost, they become ENAs]]. Some newly formed ENAs then travel back toward the Sun.",
+        "gs": "IMAP measures fast, uncharged atoms called ENAs. Many start as charged particles in the solar wind, the stream blowing off the Sun. At the bubble’s edge they pick up electrons, lose their charge, and become ENAs. Some then fly back toward the Sun.",
+        "zh": "IMAP 任务用收集高能中性原子（energetic neutral atoms，简称 ENA）的仪器测绘太阳风层。许多 ENA 起源于太阳风中带正电的粒子——太阳以强劲阵风不断喷出的物质。穿越太阳系后，其中一些粒子在太阳风层边缘获得电子。在这一相互作用中，那些带正电粒子变为中性，形成高能中性原子。一些新形成的 ENA 随后朝太阳飞回。",
+        "xr": "imap-ena-chain"
+      },
+      {
+        "h": "Straight-line messengers",
+        "x": "[[Charged particles are forced to follow magnetic field lines, but ENAs travel in straight lines, unaffected by the twisting, turbulent magnetic fields that permeate space and shape the boundary of the heliosphere|Charged particles follow field lines. ENAs fly straight, past the twisting fields that shape the edge|Charged particles follow the field lines. ENAs fly straight through, so they point back home]]. This means scientists can track where these atomic messengers came from to map the ((heliosphere|heliosphere))’s [[boundary|edge|edge]] and study distant regions of space.",
+        "gs": "Charged particles must follow magnetic field lines. ENAs fly straight, untouched by twisting fields. So scientists can trace where each ENA came from and map the bubble’s edge.",
+        "zh": "带电粒子被迫沿磁场线运动，但 ENA 沿直线飞行，不受弥漫空间并塑造太阳风层边界的扭曲、湍流磁场影响。这意味着科学家可以追踪这些原子信使的来源，以绘制太阳风层边界并研究遥远的空间区域。",
+        "dp": {
+          "q": "Why do straight-flying ENAs reveal the boundary better than charged particles?",
+          "a": "Charged particles bend along magnetic field lines, losing their origin. ENAs, once neutral, fly straight, so each one points back to where it formed — tracing those lines maps the edge."
+        }
+      },
+      {
+        "h": "Fifteen times wider, a hundred times sharper",
+        "x": "With advanced instrumentation, IMAP is providing much clearer observations of ENAs than before. [[The instruments measure ENAs spanning an energy range 15 times larger than before and up to 100 times higher sensitivity and resolution|They cover 15 times the energy range, with up to 100 times the sharpness|They cover 15 times the range, 100 times sharper]]. This expanded look revealed that some ENAs originate from particles in ((interstellar space|interstellar-clouds)), not the Sun.",
+        "gs": "IMAP sees ENAs much more clearly than before. Its tools cover 15 times the energy range and reach up to 100 times the sensitivity and sharpness. The wider view showed some ENAs come from particles between stars, not from the Sun.",
+        "zh": "凭借先进仪器，IMAP 对 ENA 的观测比以往清晰得多。仪器测量的 ENA 能量范围比以前大 15 倍，灵敏度和分辨率最高达 100 倍。这种扩展视野揭示，有些 ENA 源自星际空间粒子，而非太阳。"
+      },
+      {
+        "h": "The filament appears",
+        "x": "The new ENA maps revealed a never-before-seen wispy structure in the ((heliosphere|heliosphere)) called the filament. This structure was predicted by scientists, but earlier instruments couldn’t [[resolve|see clearly|see]] it.",
+        "gs": "The new maps revealed a wispy feature never seen before: the filament. Scientists had predicted it, but older tools were too blurry to show it.",
+        "zh": "新的 ENA 图像揭示了太阳风层中一个从未见过的缕状结构，称为“丝状物”。科学家曾预测它会存在，但早期仪器无法分辨它。"
+      },
+      {
+        "h": "Spinning vortices scallop the edge",
+        "x": "[[Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle|It may form as the Sun wakes up in its 11-year cycle|As the Sun wakes in its cycle]]. [[During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere|Fast and slow Sun wind curls into spins that wave the bubble’s edge|Spinning wind waves the edge]].",
+        "gs": "The filament may form as the Sun moves from quiet to active in its 11-year cycle. Fast and slow solar wind streams collide and curl into spinning vortices that make the bubble’s edge wavy.",
+        "zh": "科学家认为，丝状物在太阳 11 年周期从低活动向高活动转变时形成。在此期间，来自太阳不同区域的快速与慢速太阳风发生大规模相互作用，形成向外卷曲的涡旋，使太阳风层边缘呈扇贝状。"
+      },
+      {
+        "h": "First proof of a vortex",
+        "x": "The filament provides the first evidence of such a vortex at the edge of the ((heliosphere|heliosphere)). Since these vortices move over time, scientists will continue to track the filament’s position to help confirm its origin.",
+        "gs": "The filament is the first proof of such a vortex at the edge. Vortices move, so scientists will track the filament to confirm where it came from.",
+        "zh": "丝状物提供了太阳风层边缘存在这种涡旋的首个证据。由于这些涡旋随时间移动，科学家将继续追踪丝状物的位置，以帮助确认其起源。"
+      },
+      {
+        "h": "A shielding edge",
+        "x": "[[The boundary of the heliosphere is an important shield against cosmic rays coming from across the galaxy, and these findings show this region is complex|The edge shields us from cosmic rays, and new data show it is complex|The edge shields us; new data show it is complex]].",
+        "gs": "The bubble’s edge shields us from cosmic rays from across the galaxy. The new findings show this shield region is more complex than we thought.",
+        "zh": "太阳风层边界是对抗来自银河各处宇宙射线的关键屏障，这些发现表明该区域十分复杂。"
+      },
+      {
+        "h": "Filtering cosmic rays",
+        "x": "“[[These findings could help us better understand how this region of space filters away cosmic rays|may show how rays are filtered|They may show how rays are filtered]],” said Eric Zirnstein, IMAP scientist at the University of Alabama in Huntsville.",
+        "gs": "Eric Zirnstein says the findings may help us understand how this region filters cosmic rays.",
+        "zh": "“这些发现可能帮助我们更好地理解这一空间区域如何滤除宇宙射线，”亨茨维尔阿拉巴马大学的 IMAP 科学家埃里克·齐恩斯坦说。"
+      },
+      {
+        "h": "A windsock with a tail",
+        "x": "As the Sun travels through space, interstellar winds and magnetic fields press against the ((heliosphere|heliosphere)), much like wind pushes on a windsock. As a result, the ((heliosphere|heliosphere)) has a tail extending behind it.",
+        "gs": "As the Sun moves through space, winds and fields between stars push on the bubble, like wind on a windsock. So the bubble trails a long tail behind.",
+        "zh": "当太阳穿行于空间，星际风和磁场挤压太阳风层，就像风吹动风袜一样。结果，太阳风层在身后拖出一条尾巴。"
+      },
+      {
+        "h": "Four lobes in the tail",
+        "x": "[[In 2013, data from IBEX showed the tail region contained distinct populations of ENA particles that showed up on the heliosphere maps as four lobes|In 2013 IBEX saw groups of ENAs in the tail, shown as four lobes|IBEX saw four tail lobes in 2013]]. [[The lobes are created by fast and slow streams of solar wind, and their orientations are an important indicator of the direction of interstellar magnetic fields|Fast and slow Sun-wind streams make the lobes; their tilt points to the star fields|Fast and slow streams make the lobes]].",
+        "gs": "In 2013 IBEX data showed the tail held four lobes of ENA particles. Fast and slow wind streams make the lobes. Their directions point to the fields between stars.",
+        "zh": "2013 年，IBEX 数据显示尾部区域包含不同的 ENA 粒子群，在太阳风层图上表现为四个 lobes（瓣）。这些瓣由快速和慢速太阳风流形成，其取向是星际磁场方向的重要指示。"
+      },
+      {
+        "h": "Something new between the lobes",
+        "x": "[[The IMAP data now shows a new structure in the central region of the tail between the lobes, though its cause is not yet clear|IMAP shows a new thing mid-tail, between the lobes; cause unknown|New mid-tail structure, cause unknown]].",
+        "gs": "IMAP now shows a new structure in the middle of the tail, between the lobes. Nobody knows its cause yet.",
+        "zh": "IMAP 数据如今在尾部中央瓣之间的区域显示出一个新结构，但其成因尚不清楚。"
+      },
+      {
+        "h": "Data against models",
+        "x": "“[[We’re now going back and forth between the observations and models to help us refine our understanding of what’s going on here|We bounce data and models to sharpen the picture|Data and models, back and forth]],” said Frederic Allegrini, IMAP scientist at the Southwest Research Institute.",
+        "gs": "Frederic Allegrini says scientists now bounce between the data and computer models to refine their picture of the tail.",
+        "zh": "“我们现在在观测和模型之间来回比对，以完善对这里正在发生什么的理解，”西南研究院的 IMAP 科学家弗雷德里克·阿莱格里尼说。"
+      },
+      {
+        "h": "The belt that never was",
+        "x": "Data from IMAP also shows that a previously identified structure does not exist. [[Known as the “belt,” this structure appeared as a wide band in maps from NASA’s Cassini mission but was absent from IBEX observations|Cassini maps showed the belt as a wide band; IBEX never saw it|Cassini saw a wide band; IBEX saw nothing]]. [[The new IMAP data revealed that the belt actually is a collection of distinct heliospheric structures that couldn’t previously be seen|IMAP shows the belt is really separate structures we could not see before|IMAP shows separate structures, not a belt]].",
+        "gs": "IMAP shows a known structure, the belt, does not exist. Cassini maps showed it as a wide band, but IBEX never saw it. IMAP reveals it is really several separate structures that older tools could not tell apart.",
+        "zh": "IMAP 数据还显示，一个先前已知的结构实际上不存在。这个名为“腰带”（belt）的结构在 NASA 卡西尼号任务的图像中表现为一条宽带，但在 IBEX 观测中缺席。新的 IMAP 数据揭示，“腰带”实际上是一些此前无法看见的、彼此独立的日球层结构集合。"
+      },
+      {
+        "h": "Glasses on",
+        "x": "“[[It is like we finally put our glasses on and can see our heliosphere at high energies in much greater detail|Like putting glasses on to see the bubble in sharp detail|Like glasses on, sharp detail]],” Gkioulidou said.",
+        "gs": "Gkioulidou compares the new data to putting glasses on: we can now see the heliosphere at high energies in far greater detail.",
+        "zh": "“这就像我们终于戴上眼镜，能以高得多的细节看清太阳风层，”基乌利杜说。"
+      },
+      {
+        "h": "Round raindrop or long windsock?",
+        "x": "These findings also inform scientists’ understanding of the ((heliosphere|heliosphere))’s shape. Previously, some scientists thought the belt indicated the ((heliosphere|heliosphere)) was largely [[spherical|round like a ball|ball-shaped]], with only a short tail like a raindrop. [[The absence of a belt likely supports the leading theory that the heliosphere is elongated, like a windsock|With no belt, the long windsock shape is likely right|No belt, so long windsock shape wins]].",
+        "gs": "The findings also tell us the bubble’s shape. The belt once suggested a round bubble with a short tail, like a raindrop. With no belt, the leading idea wins: the bubble is long and stretched, like a windsock.",
+        "zh": "这些发现也帮助科学家理解太阳风层的形状。先前，一些科学家认为“腰带”表明太阳风层基本是球形的，只有一条像雨滴那样短的尾巴。“腰带”的不存在很可能支持主导理论：太阳风层是拉长了的，像一只风袜。",
+        "dp": {
+          "q": "How does the missing belt change the bubble’s shape?",
+          "a": "The belt once suggested a round, raindrop-like bubble with a short tail. IMAP shows the belt is really separate structures, so the leading theory stands: a long, windsock-shaped bubble trailing behind the Sun."
+        }
+      },
+      {
+        "h": "The ribbon, narrower than thought",
+        "x": "The IMAP maps give scientists a closer look at a large structure called the “ribbon.” [[The ribbon forms through interactions between the solar wind and interstellar magnetic fields that flow around the heliosphere|It forms where the Sun’s wind meets star fields round the bubble|Wind meets star fields round the bubble]]. [[Like water streaming around a sandbar in a river, these interstellar magnetic fields part around the heliosphere|Like water round a sandbar, star fields split round the bubble|The fields between stars split around the bubble, like water around a sandbar]]. [[The ribbon is formed as those parting magnetic fields trap charged particles along a band around the heliosphere|Parting fields trap charged particles in a band round the bubble|Fields trap particles in a band]]. The new higher-resolution maps show this feature is much narrower than previously thought.",
+        "gs": "The ribbon is a large curved band around the bubble. It forms where solar wind meets the fields between stars, which split around the bubble like water around a sandbar and trap charged particles. New maps show the ribbon is much narrower than we thought.",
+        "zh": "IMAP 图像让科学家近距离观察一个称为“丝带”（ribbon）的大型结构。丝带通过太阳风与环绕太阳风层的星际磁场相互作用形成。像水流绕过河中沙洲一样，这些星际磁场在太阳风层周围分开。丝带由那些分开的磁场沿太阳风层周围一条带子困住带电粒子而形成。新的高分辨率图像表明，这一特征比先前认为的要窄得多。"
+      }
+    ],
+    "cards": {
+      "explainer-heliosphere": {
+        "word": "heliosphere",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "The giant bubble the Sun blows around the solar system. Its edge shields us from harmful radiation and particles from deep space.",
+        "zh": "太阳风层（太阳吹出的保护泡）",
+        "ex": "the giant, windsock-shaped bubble created by the Sun",
+        "parts": "helio- = Sun, from Greek helios. The heliosphere is the Sun’s sphere of influence — a bubble of solar wind.",
+        "ladder": [
+          "the Sun’s protective bubble",
+          "the Sun’s bubble of wind",
+          "heliosphere",
+          "heliosphere (space physics)"
+        ]
+      },
+      "ena": {
+        "word": "energetic neutral atoms",
+        "pos": "noun plural",
+        "rar": "rare",
+        "def": "Fast atoms with no electric charge (ENAs). They fly straight from the bubble’s edge, so IMAP uses them as messengers to map it.",
+        "zh": "高能中性原子（ENA）",
+        "ex": "instruments that collect energetic neutral atoms, or ENAs",
+        "parts": "Neutral means no charge. These atoms carry energy but no electric charge, so fields cannot bend them.",
+        "ladder": [
+          "fast uncharged atoms",
+          "energetic neutral atoms",
+          "ENAs (high-energy neutral atoms)",
+          "energetic neutral atoms (ENA)"
+        ]
+      },
+      "solar-wind": {
+        "word": "solar wind",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "The stream of charged particles the Sun constantly blows off into space in powerful gusts.",
+        "zh": "太阳风",
+        "ex": "the material constantly expelled by the Sun in powerful gusts",
+        "parts": "Wind here is a flow, not air. The Sun’s wind is a thin stream of particles rushing outward.",
+        "ladder": [
+          "particles blowing off the Sun",
+          "the Sun’s stream of particles",
+          "solar wind",
+          "solar wind"
+        ]
+      },
+      "Lagrange-point": {
+        "word": "Lagrange point 1",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "A spot in space where gravity balances so a spacecraft can hold position. IMAP parks at L1, a million miles from Earth toward the Sun.",
+        "zh": "拉格朗日点 1（引力平衡的驻留点）",
+        "ex": "a million miles from Earth toward the Sun",
+        "parts": "Named for Joseph-Louis Lagrange, who showed where gravity balances. L1 is the first such spot between Earth and Sun.",
+        "ladder": [
+          "a steady parking spot in space",
+          "gravity-balance point",
+          "Lagrange point",
+          "Lagrange point 1 (L1)"
+        ]
+      },
+      "interstellar-clouds": {
+        "word": "interstellar clouds",
+        "pos": "noun plural",
+        "rar": "rare",
+        "def": "Huge clouds of gas and dust floating between the stars. IMAP data show we sit where two of them meet.",
+        "zh": "星际云（两团星际气体相遇处）",
+        "ex": "where two interstellar clouds converge",
+        "parts": "Inter- means between, stellar means stars. Interstellar space is the space between stars.",
+        "ladder": [
+          "gas clouds between stars",
+          "interstellar clouds",
+          "interstellar clouds",
+          "interstellar clouds (astronomy)"
+        ]
+      },
+      "interstellar-space": {
+        "word": "interstellar space",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "The space between the stars, outside the Sun’s bubble. Some ENAs IMAP sees come from particles there, not from the Sun.",
+        "zh": "星际空间（恒星之间的空间）",
+        "ex": "originate from particles in interstellar space, not the Sun",
+        "parts": "inter- (between) + stellar (stars): the deep space between one star system and the next.",
+        "ladder": [
+          "space between the stars",
+          "interstellar space",
+          "interstellar space",
+          "interstellar space"
+        ]
+      },
+      "resolution": {
+        "word": "resolution",
+        "pos": "noun",
+        "rar": "common",
+        "def": "How much fine detail an image or instrument can show. IMAP’s sharper resolution revealed structures IBEX could not resolve.",
+        "zh": "分辨率（能看清的细节程度）",
+        "ex": "The step-up in resolution IMAP provides",
+        "parts": "Resolve means to break into separate parts clearly. High resolution separates fine details.",
+        "ladder": [
+          "how much detail you can see",
+          "sharpness of detail",
+          "resolution",
+          "resolution (instrument)"
+        ]
+      },
+      "unveiling": {
+        "word": "unveiling",
+        "pos": "verb",
+        "rar": "rare",
+        "def": "Revealing something for the first time — pulling back a cover. IMAP data unveil structures hidden in blurrier maps.",
+        "zh": "揭示（首次显露）",
+        "ex": "The high-resolution data is unveiling structures",
+        "parts": "Un- + veil: to remove the veil. To unveil is to show what was covered.",
+        "ladder": [
+          "showing for the first time",
+          "revealing",
+          "unveiling",
+          "unveiling"
+        ]
+      },
+      "scalloped": {
+        "word": "scalloped",
+        "pos": "adjective",
+        "rar": "rare",
+        "def": "Having a wavy edge like a seashell’s rim. The filament suggests the bubble’s edge is scalloped, not smooth.",
+        "zh": "波纹状的；扇贝状边缘的",
+        "ex": "the edges of the heliosphere are scalloped and change over time",
+        "parts": "A scallop is a seashell with a fluted, wavy rim. Scalloped means edged with such waves.",
+        "ladder": [
+          "wavy-edged",
+          "scalloped",
+          "scalloped",
+          "scalloped (edge)"
+        ]
+      },
+      "unprecedented": {
+        "word": "unprecedented",
+        "pos": "adjective",
+        "rar": "rare",
+        "def": "Never done or reached before. IMAP pinpoints our location with unprecedented precision.",
+        "zh": "空前的（前所未有的）",
+        "ex": "with unprecedented precision",
+        "parts": "Precedent means an earlier example. Unprecedented means no earlier example exists.",
+        "ladder": [
+          "never done before",
+          "unprecedented",
+          "unprecedented",
+          "unprecedented"
+        ]
+      },
+      "physical-process": {
+        "word": "physical process",
+        "pos": "noun phrase",
+        "rar": "common",
+        "def": "A way nature works — a physical action like spinning, heating or colliding. Each new structure shows a different process at work.",
+        "zh": "物理过程（自然运作方式）",
+        "ex": "represents a different physical process taking place in the outer heliosphere",
+        "parts": "Physical means about the material world. A process is a sequence of events doing something.",
+        "ladder": [
+          "a way nature works",
+          "physical process",
+          "physical process",
+          "physical process"
+        ]
+      },
+      "tail": {
+        "word": "tail",
+        "pos": "noun",
+        "rar": "common",
+        "def": "The trailing part of the heliosphere behind the Sun, stretched out like a windsock’s tail as the Sun moves through space.",
+        "zh": "尾部（拖在后面的部分）",
+        "ex": "offering insights about the heliosphere’s tail",
+        "parts": "Like an animal’s tail: the part trailing behind. Star winds stretch the bubble into a long tail.",
+        "ladder": [
+          "the part trailing behind",
+          "wake behind the bubble",
+          "tail",
+          "tail (heliosphere)"
+        ]
+      },
+      "principal-investigator": {
+        "word": "principal investigator",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "The lead scientist in charge of a mission or study. David McComas is principal investigator of both IMAP and IBEX.",
+        "zh": "首席科学家（项目负责人）",
+        "ex": "IMAP principal investigator at Princeton University",
+        "parts": "Principal means chief or main. The investigator who principally leads the work.",
+        "ladder": [
+          "the lead scientist",
+          "principal investigator",
+          "principal investigator (PI)",
+          "principal investigator"
+        ]
+      },
+      "boundary": {
+        "word": "boundary",
+        "pos": "noun",
+        "rar": "common",
+        "def": "The edge where two regions meet. The heliosphere’s boundary separates the Sun’s bubble from the space between stars.",
+        "zh": "边界（交界处）",
+        "ex": "map the heliosphere’s boundary",
+        "parts": "Bound + -ary: a bound is a limit line. The boundary is the line that bounds one region from another.",
+        "ladder": [
+          "the edge",
+          "boundary",
+          "boundary",
+          "boundary"
+        ]
+      },
+      "sensitivities": {
+        "word": "sensitivity",
+        "pos": "noun",
+        "rar": "common",
+        "def": "How faint a signal an instrument can detect. IMAP is up to 100 times more sensitive than earlier tools.",
+        "zh": "灵敏度（能探测到的最弱信号）",
+        "ex": "up to 100 times higher sensitivity and resolution",
+        "parts": "Sense means to feel or detect. Sensitivity is how well an instrument senses faint signals.",
+        "ladder": [
+          "how faint a signal it can catch",
+          "sensitivity",
+          "sensitivity",
+          "sensitivity (instrument)"
+        ]
+      },
+      "resolve": {
+        "word": "resolve",
+        "pos": "verb",
+        "rar": "rare",
+        "def": "To see or separate fine details clearly. Earlier instruments could not resolve the predicted filament.",
+        "zh": "分辨（看清细节）",
+        "ex": "earlier instruments couldn’t resolve it",
+        "parts": "Re- + solve: to loosen apart. A resolving instrument loosens a blur into separate details.",
+        "ladder": [
+          "see clearly",
+          "resolve",
+          "resolve (optics)",
+          "resolve"
+        ]
+      },
+      "transitions": {
+        "word": "transitions",
+        "pos": "verb",
+        "rar": "rare",
+        "def": "Moves or changes from one state to another. The filament may form as the Sun transitions from low to high activity.",
+        "zh": "转变（从一种状态换到另一种）",
+        "ex": "as the Sun transitions from low to high activity",
+        "parts": "Trans- means across. To transition is to cross from one state into the next.",
+        "ladder": [
+          "changes over",
+          "transitions",
+          "transitions",
+          "transitions"
+        ]
+      },
+      "spherical": {
+        "word": "spherical",
+        "pos": "adjective",
+        "rar": "common",
+        "def": "Round like a ball. Some scientists once thought the belt meant the bubble was largely spherical, with a short tail.",
+        "zh": "球形的",
+        "ex": "the heliosphere was largely spherical, with only a short tail like a raindrop",
+        "parts": "Sphere + -ical: shaped like a sphere, a ball.",
+        "ladder": [
+          "round like a ball",
+          "spherical",
+          "spherical",
+          "spherical"
+        ]
+      }
+    },
+    "bg": {
+      "heliosphere": {
+        "h": "What is the heliosphere?",
+        "p": "The Sun blows a constant stream of particles — the solar wind — in all directions. Far out, that wind piles up into a giant bubble called the heliosphere. The bubble’s edge shields our solar system from cosmic rays and particles from the galaxy. IMAP maps this bubble from inside.",
+        "q": "heliosphere bubble edge shield explained"
+      },
+      "interstellar-clouds": {
+        "h": "Two clouds meet at our address",
+        "p": "Between the stars float huge clouds of gas and dust. The Sun sits inside one. IMAP’s new data pinpoint our location precisely: we are situated where two interstellar clouds converge, right at the boundary zone.",
+        "q": "interstellar clouds converge local bubble explained"
+      },
+      "ena": {
+        "h": "ENAs: straight-line messengers",
+        "p": "Charged particles must follow magnetic field lines, twisting their paths. But when a charged particle picks up an electron at the bubble’s edge, it becomes a neutral atom (ENA) and flies straight. Scientists trace that straight line backward to map the edge it came from.",
+        "q": "ENA energetic neutral atoms straight line heliosphere mapping IBEX"
+      },
+      "Lagrange-point": {
+        "h": "Parking at Lagrange point 1",
+        "p": "At Lagrange point 1, the gravity of Earth and Sun balances so a spacecraft can hold station with little fuel. L1 sits a million miles from Earth toward the Sun — a perfect perch to chart the heliosphere in every direction.",
+        "q": "Lagrange point 1 spacecraft million miles Earth Sun explained"
+      },
+      "solar-wind": {
+        "h": "The Sun’s wind makes waves",
+        "p": "The Sun’s wind blows in fast and slow streams from different regions. As the Sun swings from quiet to active in its 11-year cycle, those streams collide and curl into spinning vortices. At the bubble’s edge, the vortices scallop the boundary — the filament may be one.",
+        "q": "solar wind fast slow streams vortices heliosphere edge"
+      }
+    },
+    "secs": [
+      {
+        "id": "i1",
+        "t": "What is at the edge of the solar system",
+        "paras": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "look": "What has IMAP found at the bubble’s edge?",
+        "logic": {
+          "q": "What does the filament suggest about the heliosphere’s edges?",
+          "o": [
+            "That they are perfectly smooth and fixed",
+            "That they are scalloped (wavy) and change over time",
+            "That they do not exist"
+          ],
+          "a": 1,
+          "why": "NASA says the wispy filament suggests the edges of the heliosphere are scalloped and change over time."
+        },
+        "keys": [
+          [
+            "wispy filament, wavy edge",
+            "filament|wispy|scallop"
+          ],
+          [
+            "best view ever",
+            "better view|clearer picture"
+          ],
+          [
+            "two clouds meet",
+            "two.*clouds|converge"
+          ]
+        ],
+        "model": "Six months of IMAP data give a clearer picture: a wispy filament suggests scalloped, changing edges, sharper tail details, and our home pinpointed where two interstellar clouds converge."
+      },
+      {
+        "id": "i2",
+        "t": "The spacecraft: IMAP and IBEX",
+        "paras": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "look": "How does IMAP see what IBEX could not?",
+        "logic": {
+          "q": "Why can ENAs map the heliosphere’s boundary?",
+          "o": [
+            "Because ENAs are heavier than charged particles",
+            "Because ENAs travel in straight lines, unaffected by magnetic fields",
+            "Because ENAs come only from the Sun"
+          ],
+          "a": 1,
+          "why": "Charged particles follow magnetic field lines, but ENAs fly straight, so scientists can trace where they came from."
+        },
+        "keys": [
+          [
+            "straight-line ENAs",
+            "straight line|straight lines"
+          ],
+          [
+            "Lagrange point parking",
+            "Lagrange|million miles"
+          ],
+          [
+            "sharper instruments",
+            "15 times|100 times|sensitivity"
+          ]
+        ],
+        "model": "From Lagrange point 1 a million miles toward the Sun, IMAP collects ENAs that travel in straight lines, with 15 times the energy range and 100 times the sensitivity, doing in six months what IBEX could not do in twenty years."
+      },
+      {
+        "id": "i3",
+        "t": "Why it matters: shape, shield and ribbon",
+        "paras": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "look": "What do the filament, belt and ribbon change?",
+        "logic": {
+          "q": "What shape does the missing belt support for the heliosphere?",
+          "o": [
+            "A round raindrop with a short tail",
+            "A long windsock shape",
+            "A flat disc"
+          ],
+          "a": 1,
+          "why": "The belt suggested a largely spherical bubble with a short tail; its absence supports the leading theory that the heliosphere is elongated like a windsock."
+        },
+        "keys": [
+          [
+            "long windsock shape",
+            "windsock|elongated"
+          ],
+          [
+            "belt does not exist",
+            "belt"
+          ],
+          [
+            "narrower ribbon",
+            "ribbon|narrower"
+          ],
+          [
+            "cosmic-ray shield",
+            "cosmic ray|shield"
+          ]
+        ],
+        "model": "The filament proves a vortex scalloping the edge, the belt vanishes into separate structures so the long windsock shape wins, and the ribbon proves much narrower, all refining the cosmic-ray shield."
+      }
+    ],
+    "struct": {
+      "0": [
+        [
+          "Headline finding",
+          "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos."
+        ]
+      ],
+      "1": [
+        [
+          "Quote — best view ever",
+          "“The IMAP mission is giving us a better view of our heliosphere and home in the universe than ever before,” said Joe Westlake, director of NASA’s Heliophysics Division at the agency’s headquarters in Washington."
         ],
         [
-          "Franklin fixes the press",
-          "I endeavor'd to put his press (which he had not yet us'd, and of which he understood nothing) into order fit to be work'd with; and, promising to come and print off his Elegy as soon as he should have got it ready, I return'd to Bradford's, who gave me a little job to do for the present, and there I lodged and dieted."
+          "Quote — continents to mountains",
+          "“The step-up in resolution IMAP provides is like seeing mountain ranges and rivers where before we could only see continents.”"
+        ]
+      ],
+      "2": [
+        [
+          "New filament found",
+          "The high-resolution data is unveiling structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time."
         ],
         [
-          "Sent for to print",
-          "A few days after, Keimer sent for me to print off the Elegy."
+          "Sharper tail and fields",
+          "It is also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere."
         ],
         [
-          "More cases, a pamphlet",
-          "And now he had got another pair of cases, and a pamphlet to reprint, on which he set me to work."
+          "Our home pinpointed",
+          "The results additionally pinpoint our location in the local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge."
+        ]
+      ],
+      "3": [
+        [
+          "Quote — each structure, a process",
+          "“These structures are important because each one of them represents a different physical process taking place in the outer heliosphere,” said Matina Gkioulidou, IMAP project scientist at Johns Hopkins Applied Physics Laboratory."
+        ],
+        [
+          "Quote — far galaxies, unknown edge",
+          "“We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like."
+        ],
+        [
+          "Quote — clearer picture",
+          "We’re finally getting a clearer picture.”"
+        ]
+      ],
+      "4": [
+        [
+          "Launched 2025, parks at L1",
+          "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun."
+        ],
+        [
+          "Builds on IBEX",
+          "The mission builds on the legacy of NASA’s IBEX (Interstellar Boundary Explorer), which first mapped the heliosphere in 2009."
+        ]
+      ],
+      "5": [
+        [
+          "Quote — six months beats twenty years",
+          "“The step-up in the quality of the observations is so great that even with six months of data from IMAP, we can already answer questions that nearly two decades of IBEX data couldn’t,” said David McComas, IMAP principal investigator at Princeton University."
+        ],
+        [
+          "McComas leads both",
+          "McComas is also the principal investigator of the IBEX mission."
+        ]
+      ],
+      "6": [
+        [
+          "Meeting announcement",
+          "The new findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on Dec. 7 and 8."
         ]
       ],
       "7": [
         [
-          "Both poorly qualified",
-          "These two printers I found poorly qualified for their business."
+          "Instruments collect ENAs",
+          "The IMAP mission charts the heliosphere with instruments that collect energetic neutral atoms, or ENAs."
         ],
         [
-          "Illiterate; mere compositor",
-          "Bradford had not been bred to it, and was very illiterate; and Keimer, tho' something of a scholar, was a mere compositor, knowing nothing of presswork."
+          "Starts as charged wind particles",
+          "Many ENAs originate as positively charged particles in the solar wind — the material constantly expelled by the Sun in powerful gusts."
         ],
         [
-          "French prophet",
-          "He had been one of the French prophets, and could act their enthusiastic agitations."
+          "Picks up electrons at the edge",
+          "After racing across the solar system, some of these particles pick up electrons at the edge of the heliosphere."
         ],
         [
-          "No steady religion; a knave",
-          "At this time he did not profess any particular religion, but something of all on occasion; was very ignorant of the world, and had, as I afterward found, a good deal of the knave in his composition."
+          "Charge lost, ENA born",
+          "In this interaction, those positively charged particles become neutral, creating energetic neutral atoms."
         ],
         [
-          "Dislikes the lodging",
-          "He did not like my lodging at Bradford's while I work'd with him."
+          "Flying back to the Sun",
+          "Some newly formed ENAs then travel back toward the Sun."
+        ]
+      ],
+      "8": [
+        [
+          "Charged vs straight-line flight",
+          "Charged particles are forced to follow magnetic field lines, but ENAs travel in straight lines, unaffected by the twisting, turbulent magnetic fields that permeate space and shape the boundary of the heliosphere."
         ],
         [
-          "Read’s lodging at last",
-          "He had a house, indeed, but without furniture, so he could not lodge me; but he got me a lodging at Mr. Read's, before mentioned, who was the owner of his house; and, {my chest and clothes being come by this time,} I made rather a more respectable appearance in the eyes of Miss Read than I had done when she first happen'd to see me eating my roll in the street."
+          "Tracing messengers home",
+          "This means scientists can track where these atomic messengers came from to map the heliosphere’s boundary and study distant regions of space."
+        ]
+      ],
+      "9": [
+        [
+          "Clearer ENA observations",
+          "With advanced instrumentation, IMAP is providing much clearer observations of ENAs than before."
+        ],
+        [
+          "15× range, 100× sharpness",
+          "The instruments measure ENAs spanning an energy range 15 times larger than before and up to 100 times higher sensitivity and resolution."
+        ],
+        [
+          "Some ENAs from between stars",
+          "This expanded look revealed that some ENAs originate from particles in interstellar space, not the Sun."
+        ]
+      ],
+      "10": [
+        [
+          "Filament revealed",
+          "The new ENA maps revealed a never-before-seen wispy structure in the heliosphere called the filament."
+        ],
+        [
+          "Predicted but blurry before",
+          "This structure was predicted by scientists, but earlier instruments couldn’t resolve it."
+        ]
+      ],
+      "11": [
+        [
+          "Forms as the Sun wakes",
+          "Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle."
+        ],
+        [
+          "Fast and slow streams make vortices",
+          "During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere."
+        ]
+      ],
+      "12": [
+        [
+          "First vortex evidence",
+          "The filament provides the first evidence of such a vortex at the edge of the heliosphere."
+        ],
+        [
+          "Tracking the moving filament",
+          "Since these vortices move over time, scientists will continue to track the filament’s position to help confirm its origin."
+        ]
+      ],
+      "13": [
+        [
+          "A complex cosmic-ray shield",
+          "The boundary of the heliosphere is an important shield against cosmic rays coming from across the galaxy, and these findings show this region is complex."
+        ]
+      ],
+      "14": [
+        [
+          "Quote — filtering cosmic rays",
+          "“These findings could help us better understand how this region of space filters away cosmic rays,” said Eric Zirnstein, IMAP scientist at the University of Alabama in Huntsville."
+        ]
+      ],
+      "15": [
+        [
+          "Star winds push the bubble",
+          "As the Sun travels through space, interstellar winds and magnetic fields press against the heliosphere, much like wind pushes on a windsock."
+        ],
+        [
+          "A tail trails behind",
+          "As a result, the heliosphere has a tail extending behind it."
+        ]
+      ],
+      "16": [
+        [
+          "2013: four tail lobes",
+          "In 2013, data from IBEX showed the tail region contained distinct populations of ENA particles that showed up on the heliosphere maps as four lobes."
+        ],
+        [
+          "Streams make lobes; directions matter",
+          "The lobes are created by fast and slow streams of solar wind, and their orientations are an important indicator of the direction of interstellar magnetic fields."
+        ]
+      ],
+      "17": [
+        [
+          "New tail structure, cause unclear",
+          "The IMAP data now shows a new structure in the central region of the tail between the lobes, though its cause is not yet clear."
+        ]
+      ],
+      "18": [
+        [
+          "Quote — observations vs models",
+          "“We’re now going back and forth between the observations and models to help us refine our understanding of what’s going on here,” said Frederic Allegrini, IMAP scientist at the Southwest Research Institute."
+        ]
+      ],
+      "19": [
+        [
+          "A known structure disproved",
+          "Data from IMAP also shows that a previously identified structure does not exist."
+        ],
+        [
+          "Belt: Cassini saw it, IBEX did not",
+          "Known as the “belt,” this structure appeared as a wide band in maps from NASA’s Cassini mission but was absent from IBEX observations."
+        ],
+        [
+          "Really separate structures",
+          "The new IMAP data revealed that the belt actually is a collection of distinct heliospheric structures that couldn’t previously be seen."
+        ]
+      ],
+      "20": [
+        [
+          "Quote — glasses on",
+          "“It is like we finally put our glasses on and can see our heliosphere at high energies in much greater detail,” Gkioulidou said."
+        ]
+      ],
+      "21": [
+        [
+          "Shape findings",
+          "These findings also inform scientists’ understanding of the heliosphere’s shape."
+        ],
+        [
+          "Old raindrop idea",
+          "Previously, some scientists thought the belt indicated the heliosphere was largely spherical, with only a short tail like a raindrop."
+        ],
+        [
+          "Long windsock wins",
+          "The absence of a belt likely supports the leading theory that the heliosphere is elongated, like a windsock."
+        ]
+      ],
+      "22": [
+        [
+          "The ribbon introduced",
+          "The IMAP maps give scientists a closer look at a large structure called the “ribbon.”"
+        ],
+        [
+          "Formed by wind and fields",
+          "The ribbon forms through interactions between the solar wind and interstellar magnetic fields that flow around the heliosphere."
+        ],
+        [
+          "Like water around a sandbar",
+          "Like water streaming around a sandbar in a river, these interstellar magnetic fields part around the heliosphere."
+        ],
+        [
+          "Trapped particles form the band",
+          "The ribbon is formed as those parting magnetic fields trap charged particles along a band around the heliosphere."
+        ],
+        [
+          "Narrower than thought",
+          "The new higher-resolution maps show this feature is much narrower than previously thought."
         ]
       ]
     },
     "role": {
       "0": [
         "hook",
-        "Promises the comparison: messy start against later importance."
+        "Paragraph job: hook in part 1 of the IMAP story."
       ],
       "1": [
-        "story",
-        "Hungry walk, bread, and a first sight of Miss Read."
+        "claim",
+        "Paragraph job: claim in part 1 of the IMAP story."
       ],
       "2": [
-        "story",
-        "Led into the meeting-house; sleeps through the meeting."
+        "finding",
+        "Paragraph job: finding in part 1 of the IMAP story."
       ],
       "3": [
-        "story",
-        "A stranger asks where to sleep and is steered to a better inn."
+        "expert",
+        "Paragraph job: expert in part 1 of the IMAP story."
       ],
       "4": [
-        "story",
-        "Sleep, supper, then Bradford’s shop and a referral to Keimer."
+        "background",
+        "Paragraph job: background in part 2 of the IMAP story."
       ],
       "5": [
-        "story",
-        "Bradford draws Keimer out while hiding who he is."
+        "evidence",
+        "Paragraph job: evidence in part 2 of the IMAP story."
       ],
       "6": [
-        "example",
-        "Keimer’s broken press and single font show his trade concretely."
+        "background",
+        "Paragraph job: background in part 2 of the IMAP story."
       ],
       "7": [
+        "definition",
+        "Paragraph job: definition in part 2 of the IMAP story."
+      ],
+      "8": [
+        "method",
+        "Paragraph job: method in part 2 of the IMAP story."
+      ],
+      "9": [
+        "finding",
+        "Paragraph job: finding in part 2 of the IMAP story."
+      ],
+      "10": [
+        "finding",
+        "Paragraph job: finding in part 3 of the IMAP story."
+      ],
+      "11": [
+        "reason",
+        "Paragraph job: reason in part 3 of the IMAP story."
+      ],
+      "12": [
+        "evidence",
+        "Paragraph job: evidence in part 3 of the IMAP story."
+      ],
+      "13": [
+        "claim",
+        "Paragraph job: claim in part 3 of the IMAP story."
+      ],
+      "14": [
+        "expert",
+        "Paragraph job: expert in part 3 of the IMAP story."
+      ],
+      "15": [
+        "background",
+        "Paragraph job: background in part 3 of the IMAP story."
+      ],
+      "16": [
+        "finding",
+        "Paragraph job: finding in part 3 of the IMAP story."
+      ],
+      "17": [
+        "finding",
+        "Paragraph job: finding in part 3 of the IMAP story."
+      ],
+      "18": [
+        "expert",
+        "Paragraph job: expert in part 3 of the IMAP story."
+      ],
+      "19": [
+        "finding",
+        "Paragraph job: finding in part 3 of the IMAP story."
+      ],
+      "20": [
+        "expert",
+        "Paragraph job: expert in part 3 of the IMAP story."
+      ],
+      "21": [
         "conclusion",
-        "Judges both printers; ends by contrasting Miss Read’s first view."
+        "Paragraph job: conclusion in part 3 of the IMAP story."
+      ],
+      "22": [
+        "definition",
+        "Paragraph job: definition in part 3 of the IMAP story."
       ]
     },
     "gsent": {
       "0": [
-        "I told my journey carefully, so you can compare my messy start in this city with the important man I later became.",
-        "I wore my work clothes, because my best clothes were coming later by sea.",
-        "I was dirty from travelling, my pockets were stuffed with shirts and socks, and I knew nobody and nowhere to look for a bed.",
-        "I was tired from travelling and rowing, I had no rest, I was very hungry, and all my money was one Dutch dollar and a shilling in copper coins.",
-        "I gave the boat people my copper money for the ride, but they first refused it because I had rowed; I made them take it.",
-        "A man with little money is sometimes more generous than a rich man, perhaps from fear of seeming poor."
+        "In six months IMAP found new parts of the Sun’s bubble and details of its shape. The bubble shields us from harmful radiation and particles."
       ],
       "1": [
-        "I walked up the street looking around, and near the market house I met a boy carrying bread.",
-        "I often ate bread, so I asked where he got it and went straight to that baker in Second Street to ask for bisket, the hard bread we had in Boston; but they did not make it in Philadelphia.",
-        "Then I asked for a three-penny loaf and was told they had none like that.",
-        "Not knowing the money or the bread names, I asked for three pennies’ worth of any bread.",
-        "He gave me three big puffy rolls.",
-        "Surprised at how many, I took them; with no room in my pockets, I carried one under each arm and ate the third.",
-        "I went up Market Street to Fourth Street, past Mr. Read’s door, where his daughter, my future wife, saw me and thought I looked awkward and ridiculous.",
-        "I turned down Chestnut Street and part of Walnut Street, eating my roll, came round to Market Street wharf near my boat, drank river water, and gave my other two rolls to a woman and child from the boat who were waiting to go on."
+        "Westlake says IMAP gives the best view yet of our bubble and home.",
+        "It is like seeing mountains and rivers where before we saw only continents."
       ],
       "2": [
-        "Feeling better, I walked up the street again, now full of clean-dressed people all walking the same way.",
-        "I joined them and was led into the Quakers’ great meeting house near the market.",
-        "I sat down, looked round, heard nothing said, and, very sleepy from work and a night without rest, I fell fast asleep.",
-        "I slept until the meeting ended and someone woke me kindly; that was the first house I slept in in Philadelphia."
+        "The sharp data reveal a wispy new filament, so the edge looks wavy and changing.",
+        "They also sharpen the tail and the fields around the bubble.",
+        "They pinpoint our home where two star-clouds meet, very precisely."
       ],
       "3": [
-        "Walking toward the river and looking at faces, I met a young Quaker man whose face I liked and asked where a stranger could sleep.",
-        "We were then near the Three Mariners sign.",
-        "He said there was a place for strangers there but it was not respectable, and he would show me a better one; he brought me to the Crooked Billet in Water Street.",
-        "I ate there while people slyly asked questions, seeming to suspect from my youth and looks that I might be a runaway."
+        "Each structure shows a different process at the outer edge, says Gkioulidou.",
+        "We saw far galaxies but not our own edge.",
+        "Now we are finally seeing it more clearly."
       ],
       "4": [
-        "After dinner I was sleepy again, lay down still dressed, slept until six in the evening, ate supper, went to bed early and slept soundly until morning.",
-        "Then I tidied myself as best I could and went to printer Andrew Bradford’s shop.",
-        "There I found his old father, whom I had seen in New York and who had reached Philadelphia on horseback before me.",
-        "He introduced me to his son, who received me kindly and gave me breakfast but said he had no work now because he had just hired someone; another new printer, Keimer, might employ me, and if not I could lodge with Bradford and do odd jobs until busier work came."
+        "Launched in 2025, IMAP maps the bubble from a fixed point a million miles toward the Sun.",
+        "It builds on IBEX, the first mapper of the bubble in 2009."
       ],
       "5": [
-        "Old Bradford went with me to Keimer and introduced me as a young man of the printing trade. Keimer tested me with a composing stick, said he would soon employ me though he had no work yet, took Bradford for a friendly townsman and talked about his plans; Bradford, hiding who he was, drew him out with clever questions until Keimer explained his views, his backers and his way of proceeding.",
-        "I stood by and heard everything and saw at once that one was a crafty old trickster and the other a mere beginner.",
-        "Bradford left me with Keimer, who was greatly surprised when I told him who the old man was."
+        "Six months of IMAP already answer questions that twenty years of IBEX could not.",
+        "McComas leads both IMAP and IBEX."
       ],
       "6": [
-        "Keimer’s shop had an old broken press and one small worn-out font of English letters, which he was using to compose an Elegy for Aquila Rose, a clever young man of good character who was clerk of the Assembly and a pretty good poet.",
-        "Keimer wrote verses too, but badly.",
-        "He did not really write them on paper; he composed them straight into the metal types out of his head.",
-        "With no written copy, only one pair of letter cases, and the Elegy needing all the letters, nobody could help him.",
-        "I fixed his unused press, which he understood nothing about, promised to print the Elegy when ready, and went back to Bradford’s, where he gave me a small job and lodging and food.",
-        "A few days later Keimer sent for me to print the Elegy.",
-        "Now he had another pair of cases and a pamphlet to reprint, and he set me to work on it."
+        "The findings were presented in San Francisco on December 7 and 8, 2026."
       ],
       "7": [
-        "I found both printers poorly qualified for their trade.",
-        "Bradford had not been trained to printing and could barely read or write well; Keimer, though something of a scholar, was only a letter-setter who knew nothing of presswork.",
-        "He had been one of the French Prophets and could act their excited shouting and shaking.",
-        "He professed no particular religion then, but a bit of everything when it suited him; he knew little of the world and, as I later found, had a good deal of the rascal in him.",
-        "He disliked my lodging at Bradford’s while I worked for him.",
-        "His house had no furniture, so he could not lodge me there; instead he got me lodgings at Mr. Read’s, the owner of his house, and by then my chest and clothes had arrived, so I looked much more respectable to Miss Read than when she first saw me eating a roll in the street."
+        "IMAP collects fast uncharged atoms, ENAs.",
+        "Many start as charged particles in the Sun’s wind.",
+        "At the edge they pick up electrons.",
+        "Losing their charge, they become ENAs.",
+        "Some fly back toward the Sun."
+      ],
+      "8": [
+        "Charged particles follow field lines; ENAs fly straight through twisting fields.",
+        "So scientists can trace each ENA back home and map the edge."
+      ],
+      "9": [
+        "IMAP sees ENAs far more clearly than before.",
+        "It covers 15 times the energy range, with up to 100 times the sensitivity and sharpness.",
+        "Some ENAs come from between stars, not the Sun."
+      ],
+      "10": [
+        "The maps revealed a new wispy filament.",
+        "Scientists predicted it, but old tools were too blurry."
+      ],
+      "11": [
+        "The filament may form as the Sun wakes up in its 11-year cycle.",
+        "Fast and slow wind streams curl into vortices that make the edge wavy."
+      ],
+      "12": [
+        "It is the first proof of a vortex at the edge.",
+        "Scientists will track the moving filament to confirm its origin."
+      ],
+      "13": [
+        "The edge shields us from cosmic rays, and new data show it is complex."
+      ],
+      "14": [
+        "The findings may show how the edge filters cosmic rays."
+      ],
+      "15": [
+        "Star winds and fields push the bubble like wind on a sock.",
+        "So it trails a tail behind."
+      ],
+      "16": [
+        "In 2013 IBEX saw four lobes of ENAs in the tail.",
+        "Fast and slow streams make the lobes, whose directions point to the star fields."
+      ],
+      "17": [
+        "IMAP found a new structure between the lobes, cause unknown."
+      ],
+      "18": [
+        "Scientists bounce between data and models to sharpen the picture."
+      ],
+      "19": [
+        "A known structure, the belt, does not exist.",
+        "Cassini saw it as a wide band; IBEX never did.",
+        "IMAP shows it is really several separate structures."
+      ],
+      "20": [
+        "It is like putting glasses on to see the bubble in detail."
+      ],
+      "21": [
+        "The findings also tell us the bubble’s shape.",
+        "The belt once suggested a round bubble with a short tail.",
+        "Without it, the long windsock shape wins."
+      ],
+      "22": [
+        "The ribbon is a large band around the bubble.",
+        "It forms where the solar wind meets fields that split around the bubble.",
+        "Like water around a sandbar, the fields part and trap charged particles.",
+        "Those trapped particles form the ribbon band.",
+        "New maps show the ribbon is much narrower than we thought."
       ]
     },
     "xray": {
-      "frank-about-contrast": {
-        "name": "Promise, purpose, payoff",
+      "imap-contrast": {
+        "name": "Before continents, now mountains",
         "chunks": [
           [
-            "I have been the more particular in this description of my journey, and shall be so of my first entry into that city, ",
-            "writer’s promise",
+            "“The step-up in resolution IMAP provides is like seeing mountain ranges and rivers where before we could only see continents.”",
+            "whole comparison",
+            3
+          ]
+        ],
+        "pattern": "Like seeing ___ where before we could only see ___.",
+        "tip": "Scientists explain a new tool by contrasting before and after. Find the before-picture (continents) and the after-picture (mountains and rivers): the jump between them is the news.",
+        "try": "Like seeing streets where before we saw only cities",
+        "check": "like seeing.+where before"
+      },
+      "imap-ena-chain": {
+        "name": "A five-step chain",
+        "chunks": [
+          [
+            "The IMAP mission charts the heliosphere with instruments that collect energetic neutral atoms, or ENAs. ",
+            "step 0: collect",
             1
           ],
           [
-            "that you may in your mind compare such unlikely beginnings ",
-            "purpose: compare",
+            "Many ENAs originate as positively charged particles in the solar wind — the material constantly expelled by the Sun in powerful gusts. ",
+            "step 1: start charged",
             2
           ],
           [
-            "with the figure I have since made there.",
-            "the later figure",
-            1
-          ]
-        ],
-        "pattern": "I described ___ carefully, so you can compare ___ with ___.",
-        "tip": "Franklin packs a promise, a purpose and a payoff into one long sentence. Read the chunks in order: what he did, why he did it, and what you should compare.",
-        "try": "I walked in quietly, so you can compare",
-        "check": "compare.+with"
-      },
-      "frank-stacked": {
-        "name": "Three jobs in one sentence",
-        "chunks": [
-          [
-            "The old gentleman said he would go with me to the new printer; and when we found him, \"Neighbor,\" says Bradford, \"I have brought to see you a young man of your business; perhaps you may want such a one.\" ",
-            "Bradford speaks",
-            1
-          ],
-          [
-            "He ask'd me a few questions, put a composing stick in my hand to see how I work'd, and then said he would employ me soon, though he had just then nothing for me to do; ",
-            "Keimer tests Franklin",
+            "After racing across the solar system, some of these particles pick up electrons at the edge of the heliosphere. ",
+            "step 2: pick up electrons",
             3
           ],
           [
-            "and, taking old Bradford, whom he had never seen before, to be one of the town's people that had a good will for him, enter'd into a conversation on his present undertaking and prospects; ",
-            "Keimer misreads Bradford",
-            4
+            "In this interaction, those positively charged particles become neutral, creating energetic neutral atoms. ",
+            "step 3: become neutral",
+            2
           ],
           [
-            "while Bradford, not discovering that he was the other printer's father, on Keimer's saying he expected soon to get the greatest part of the business into his own hands, drew him on by artful questions, and starting little doubts, to explain all his views, what interests he reli'd on, and in what manner he intended to proceed.",
-            "Bradford draws him out",
-            2
+            "Some newly formed ENAs then travel back toward the Sun.",
+            "step 4: fly home",
+            1
           ]
         ],
-        "pattern": "___ tested him; ___ explained his plans, while ___ drew him out.",
-        "tip": "One sentence stacked with semicolons does three jobs: a test, a misunderstanding, and a trick. Find each semicolon and ask who acts in that part.",
-        "try": "He smiled; she explained; I listened",
-        "check": "taking old Bradford.+while Bradford"
+        "pattern": "Start charged → pick up electrons → become neutral → fly home.",
+        "tip": "How-science paragraphs often hide a numbered chain inside plain sentences. Label each step in order; if you swap steps 2 and 3 here, the physics breaks.",
+        "try": "Rain falls → clouds gather → drops form",
+        "check": "pick up electrons.+become neutral"
       }
     },
     "views": {
-      "franklin-148": [
+      "imap-nasa": [
         [
-          "Read the full book at Project Gutenberg",
-          "https://www.gutenberg.org/ebooks/148"
+          "Read the release at NASA Science",
+          "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
         ]
       ]
     },
     "world": {
       "style": "explainer",
-      "map": "Philadelphia, 1723: Franklin’s first walk",
+      "map": "The Sun’s bubble: IMAP’s view from Lagrange point 1",
       "places": [
         {
-          "sec": "f1",
-          "name": "Market Street wharf",
-          "icon": "⚓",
+          "sec": "i1",
+          "name": "The bubble’s scalloped edge",
+          "icon": "🫧",
           "pin": [
-            150,
-            520,
+            180,
+            480,
             "l"
           ],
-          "intro": "Franklin lands dirty, tired and hungry with almost no money. Follow his first walk up Market Street.",
-          "quest": "Read how Franklin pays his fare, buys rolls, and is seen by Miss Read.",
-          "clue": "Franklin’s whole money was one Dutch dollar and about a shilling in copper.",
+          "intro": "Six months of IMAP data show a wispy filament at the edge and pinpoint our home where two star-clouds meet.",
+          "quest": "Read the opening findings and quote what the filament suggests.",
+          "clue": "The filament suggests the edges are scalloped and change over time.",
           "talk": [
             [
               "guide",
-              "I am Pia. Franklin steps ashore in Philadelphia with a Dutch dollar, a shilling in copper, and pockets stuffed with shirts."
+              "Welcome to the edge. IMAP’s first six months reveal new structures in the heliosphere’s shape."
             ],
             {
               "role": "critic",
-              "text": "He insists the boatmen take his copper even though he rowed. Why mention that detail?",
-              "cq": "source"
+              "text": "A wispy filament — what does it suggest about the edge?",
+              "cq": "evidence"
             }
           ]
         },
         {
-          "sec": "f2",
-          "name": "The Crooked Billet",
-          "icon": "🛏",
+          "sec": "i2",
+          "name": "Lagrange point 1 perch",
+          "icon": "🛰",
           "pin": [
-            430,
-            360,
-            "r"
-          ],
-          "intro": "A stranger needs a bed. A young Quaker walks Franklin past one inn to a better house.",
-          "quest": "Read how Franklin finds dinner, sleep, and his first printer contact.",
-          "clue": "At the inn, sly questions suggest the people suspect he is a runaway.",
-          "talk": [
-            [
-              "guide",
-              "A young Quaker liked Franklin’s face and walked him to the Crooked Billet in Water Street."
-            ],
-            {
-              "role": "critic",
-              "text": "Why would a respectable house matter to a tired stranger in 1723?",
-              "cq": "fair"
-            }
-          ]
-        },
-        {
-          "sec": "f3",
-          "name": "Keimer’s printing-house",
-          "icon": "🖨",
-          "pin": [
-            720,
+            470,
             300,
-            "r"
+            "c"
           ],
-          "intro": "Two printers meet. One hides who he is; the other explains all his plans without noticing.",
-          "quest": "Read the test with the composing stick and judge how well each printer knows the trade.",
-          "clue": "Franklin calls one man a crafty old sophister and the other a mere novice.",
+          "intro": "IMAP parks a million miles toward the Sun and catches straight-flying ENAs that IBEX could only blur.",
+          "quest": "Read how ENAs are made and why straight flight matters.",
+          "clue": "ENAs fly straight, so scientists trace them home to map the boundary.",
           "talk": [
             [
               "guide",
-              "Keimer’s shop held one broken press, one worn-out font, and one pair of cases."
+              "From L1, IMAP collects ENAs with 15 times the energy range and up to 100 times the sensitivity."
             ],
             {
               "role": "critic",
-              "text": "Bradford hid his name and drew Keimer out with artful questions. Who is fooled here?",
+              "text": "Why can a straight-flying atom map a twisted magnetic boundary?",
               "cq": "other"
+            }
+          ]
+        },
+        {
+          "sec": "i3",
+          "name": "Tail, ribbon and shield",
+          "icon": "🌬",
+          "pin": [
+            760,
+            460,
+            "r"
+          ],
+          "intro": "A vortex scallops the edge, the phantom belt vanishes, and the ribbon narrows — the windsock shape wins.",
+          "quest": "Read the filament, belt and ribbon sections and judge the bubble’s shape.",
+          "clue": "No belt means no round raindrop: the leading windsock theory is supported.",
+          "talk": [
+            [
+              "guide",
+              "The filament is the first evidence of a vortex at the edge, and the ribbon is much narrower than thought."
+            ],
+            {
+              "role": "critic",
+              "text": "Round raindrop or long windsock — which shape do the findings support?",
+              "cq": "fair"
             }
           ]
         }
@@ -936,2280 +1951,1192 @@ export const STORIES = [
       }
     },
     "source": {
-      "url": "https://www.gutenberg.org/ebooks/148",
-      "publisher": "Project Gutenberg",
-      "edition": "The Autobiography of Benjamin Franklin, edited by Charles William Eliot (Harvard Classics), P. F. Collier & Son, New York, 1909",
-      "authorDeathYear": 1790,
-      "published": 1909,
-      "excerptNote": "First-entry-into-Philadelphia passage only, whole paragraphs in printed order; see provenance.md for what was cut."
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "publisher": "NASA",
+      "edition": "NASA Science news release, 8 December 2026",
+      "authorDeathYear": 0,
+      "published": 2026,
+      "excerptNote": "First 23 body paragraphs only, whole and in printed order; two video placeholders and all later paragraphs (ribbon geometry onward) and boilerplate cut; see provenance.md."
     },
     "license": {
-      "status": "public-domain-us",
-      "basis": "Published in New York in 1909, before the 1929 US public-domain line; Franklin died in 1790.",
-      "attribution": "Benjamin Franklin, The Autobiography of Benjamin Franklin, Eliot edition (1909), Project Gutenberg #148, https://www.gutenberg.org/ebooks/148",
+      "status": "public-domain-us-gov",
+      "basis": "17 U.S.C. §105: copyright does not protect works of the United States Government. NASA is a federal agency and this release was first published 8 December 2026.",
+      "attribution": "NASA, “NASA’s IMAP Reveals New Structures at Solar System’s Edge”, NASA Science, 8 December 2026, https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
       "shareAlike": false,
       "reviewedBy": "BRID-7",
       "reviewedAt": "2026-12-15"
-    },
-    "review": {
-      "pass": 1,
-      "by": "BRID-8",
-      "at": "2026-12-15",
-      "findingsClosed": 6
     }
   },
   {
     "schema": "bridge-reader.story/1",
-    "id": "silverspot-crow-school",
+    "id": "yellowstone-lake-listening",
     "band": "B",
     "text": {
-      "genre": "Nature story",
-      "short": "Silverspot",
+      "genre": "Science news",
+      "short": "Yellowstone Lake",
       "gcol": "--l2",
-      "src": "Ernest Thompson Seton, Wild Animals I Have Known (Charles Scribner’s Sons, 1898) · Project Gutenberg #3031",
-      "title": "Silverspot, the Story of a Crow",
-      "titleZh": "银点：一只乌鸦的学校",
-      "by": "Ernest Thompson Seton",
-      "note": "One passage in the author’s own words, with nothing cut inside it. The book’s opening pages and everything after ‘Descend!’ are not included."
+      "src": "USGS Yellowstone Volcano Observatory · Yellowstone Caldera Chronicles, 7 Dec 2026",
+      "title": "Listening to the Gassy Floor of Yellowstone Lake",
+      "titleZh": "倾听黄石湖底的气体",
+      "by": "Jennifer Lewicki (USGS)",
+      "note": "One USGS story in the author’s own words, with nothing cut inside it. The standfirst question and everything after the Mud Volcano paragraph are from the same article’s framing and closing lines."
     },
     "paras": [
       {
-        "h": "The chief",
-        "kicker": "A crow who knows the world",
-        "x": "Silverspot was a [[crow of the world|top crow|top crow|crowworld|“Of the world” here does not mean all over the earth. It means a crow who has learned the world and can lead others.]]. He was truly a successful crow. [[He lived in a region that, though full of dangers|He lived in a place full of food and danger|Food place with danger]], [[abounded with food|had lots of food|had lots of food|abound]]. In the old, [[unrepaired nest|old nest that no one fixed|old nest|nest]] he [[raised a brood each year with his wife|raised babies each year with his wife|raised babies]], whom, by the way, I [[never could distinguish|could never tell apart|could not tell]], and when the crows again gathered together he was their [[acknowledged chief|known leader|leader|chief]].",
-        "gs": "Silverspot was a top crow who knew how to live. He lived where food was plentiful, even though danger was close. Each year he and his wife raised babies in the old nest nobody had repaired. When all the crows met again, Silverspot was their known leader.",
-        "zh": "银点是一只懂世故的乌鸦，真正是一只成功的乌鸦。他住在一个虽然处处危险、却食物丰富的地区。他和妻子每年在那座没人修过的老窝里养育一窝小乌鸦；当乌鸦们再次聚集时，他是它们公认的首领。",
+        "x": "[[An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents.|A mic placed deep in Yellowstone Lake recorded CO2 bubbles at hot vents.|Deep mic heard CO2 bubbles.]] [[Could this be a clue about how some hydrothermal explosions begin?|Could this clue how some hot explosions start?|Clue to explosion starts?]]",
+        "gs": "A mic deep in the lake heard carbon dioxide bubbles at hot vents. Could that clue how hot explosions start?",
+        "zh": "一个放在黄石湖最深处的水下麦克风，录到了地热喷口处二氧化碳气泡的形成。这会是理解某些地热爆炸如何开始的线索吗？",
+        "h": "Question + column credit",
+        "omitBefore": "the article’s standfirst is kept here as the opening question"
+      },
+      {
+        "x": "[[Yellowstone Caldera Chronicles is a weekly column written by scientists and collaborators of the Yellowstone Volcano Observatory.|Yellowstone Caldera Chronicles is a weekly story by volcano scientists.|Weekly volcano science story.|caldera]] [[This week's contribution is from Jennifer Lewicki, Research Geologist with the USGS California Volcano Observatory.|This week's piece is by Jennifer Lewicki, a USGS volcano scientist.|By Jennifer Lewicki, USGS.]]",
+        "gs": "This is a weekly volcano story. This week it is by USGS scientist Jennifer Lewicki.",
+        "zh": "《黄石破火山口编年史》是黄石火山观测站科学家撰写的每周专栏。本周的文章由美国地质调查局加州火山观测站的研究地质学家詹妮弗·莱维基撰写。"
+      },
+      {
+        "x": "[[Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water.|Visitors on the shore see cold blue water.|Shore visitors see cold blue.]] Beneath it lies one of Yellowstone’s most [[vigorous hydrothermal areas|very active hot-water areas|very active hot areas|vigorous]] , with [[more than 250 vents mapped on the lake floor|over 250 vents found on the lake floor|over 250 floor vents]], mostly in [[the northern basin and West Thumb, both inside the Yellowstone Caldera|the north basin and West Thumb, both inside the caldera|north basin and West Thumb in caldera|caldera]]. [[These vents release not just hot water but gas|These vents let out hot water and gas|Vents let out hot gas]], and scientists have found that the gas can be heard . [[Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.|Listening can clue us how some lake-floor explosions may start.|Listening clues explosion starts.]]",
+        "gs": "Visitors see cold blue water. Below lie over 250 hot vents in the caldera. The vents give off hot water and gas you can hear. Listening may clue how blasts start.",
+        "zh": "站在湖边的游客看到的似乎是冰冷的蓝水。水下却躺着黄石最活跃的地热区之一，湖底绘有250多个喷口，大多在北盆地和西拇指，都在黄石破火山口内。这些喷口不仅释放热水，还释放气体，科学家发现这些气体可以被听见。倾听这些声音，或许能为湖底某些地热爆炸如何开始提供线索。",
+        "h": "The hidden hot lake",
         "dp": {
-          "q": "Why does Seton call Silverspot a “crow of the world” when he stays in one place?",
-          "a": "The phrase does not mean Silverspot travels the earth. It means he knows the world he lives in: where food is, where danger hides, and how the flock works. “Of the world” is Seton’s way of saying worldly and wise.",
-          "more": "Seton wrote Silverspot’s story in Wild Animals I Have Known (1898), a book of true-animal stories. He watched wild animals closely and wrote about each one as if it had a character of its own."
-        }
+          "q": "If you can hear gas under a lake, does that mean an explosion must be coming?",
+          "a": "No. Hearing bubbles proves gas is escaping in small amounts right now. The article says most gas stays dissolved and mixes quietly. A sound can be a clue about a mechanism without being an alarm.",
+          "more": "This is the difference between evidence and warning: the microphone detects a process, while a prediction needs timing and size the one-night recording cannot give."
+        },
+        "omitBefore": "site navigation before the story proper"
       },
       {
-        "x": "The [[reassembling|gathering again|gathering again|reassemble]] [[takes place about the end of June--the young crows|happens in late June, and the young crows|happens late June]] with their [[bob-tails|short tail feathers|short tails|bobtail]], soft wings, and [[falsetto voices|high squeaky voices|high squeaky voices|falsetto]] [[are brought by their parents, whom they nearly equal in size,|come with parents nearly as big,|come with big parents,]] and [[introduced to society at the old pine woods|meet the band in the old pine woods|meet all in pine woods]], a woods that is at once their [[fortress and college|safe fort and school|safe and school|fortress]]. Here they find [[security in numbers|safety in numbers|safety in the group|security]] and in [[lofty yet sheltered perches|high safe branches|high safe branches|perch]], and here they [[begin their schooling|start school|start school]] and [[are taught all the secrets of success in crow life|learn all the secrets of crow life|learn crow secrets]], and in crow life [[the least failure does not simply mean begin again|one miss does not mean start over|no second chance]]. It means death.",
-        "gs": "At the end of June the crows meet again in the old pine woods. Parents bring their young crows, whose short tails and soft wings and squeaky voices show how new they are. The woods keep them both safe and teach them. Here the young crows learn how to succeed, in a life where even one mistake can mean death.",
-        "zh": "六月底前后，乌鸦们重新聚集——父母把尾巴短短、翅膀软软、声音尖细的年轻乌鸦带来。它们体形几乎和父母一样大，被介绍到老松林这个社会里；这片林子同时是它们的堡垒和学校。在这里，它们靠成群和又高又遮蔽的栖木获得安全，也在这里开始上学，学习乌鸦生活中成功的全部秘密。而在乌鸦生活中，哪怕最微小的失败，也不仅仅意味着重新开始。它意味着死亡。",
-        "xr": "atford"
+        "x": "The [[most energetic vents|strongest vents|strongest vents|energetic]] lie in the Deep Hole, [[just east of Stevenson Island|east of the island|east of island]]. At about 120 m (400 ft), it is [[the deepest part of the lake|the lake\\u2019s deepest spot|the deepest spot]]. In 2016–2018, the Hydrothermal Dynamics of Yellowstone Lake (HD-YLAKE) project explored the area with a [[remotely operated vehicle|robot submarine driven from above|robot sub|rov]]. [[The hottest vent measured 174 °C (345 °F), the hottest yet found in any lake in the world.|The hottest vent was 174°C — the hottest ever found in a lake.|Hottest vent 174°C, lake record.]] [[The water doesn’t boil because the weight of the lake above raises the boiling point to about 180 °C (356 °F).|The lake above presses down, so water boils only near 180 °C.|Lake weight stops boiling.]]",
+        "gs": "The strongest vents are in the Deep Hole, 120 m down. A robot sub explored there. The hottest vent was 174°C. The lake above presses down, so it does not boil.",
+        "zh": "最强烈的喷口位于斯蒂文森岛以东的深洞（Deep Hole）。它深约120米（400英尺），是湖的最深处。2016–2018年间，“黄石湖地热动力学”（HD-YLAKE）项目用遥控潜水器（ROV）探索了该区域。最热的喷口测得174°C（345°F），是迄今在任何湖泊中发现的最热温度。由于上方湖水的重量把沸点抬高到约180°C（356°F），水并不会沸腾。",
+        "h": "Deep Hole heat"
       },
       {
-        "x": "[[The first week or two after their arrival is spent by the young ones in getting acquainted|Young crows spend the first week or two getting to know each other|Young get to know each other]], for each crow must know [[personally|each one by name|each one|personally]] all the others in the band. [[Their parents meanwhile have time to rest a little after the work of raising them|Parents rest a little now|Parents rest now]], for now the youngsters [[are able to feed themselves|can feed themselves|feed themselves]] and [[roost|rest for the night|sleep|roost]] on a branch in a row, just like big folks.",
-        "gs": "For a week or two the young crows just get to know each other. Each crow must know every other crow in the band by name, so to speak. Meanwhile their parents rest a little. The young can now find their own food and sit in a row on a branch at night, just like grown-ups.",
-        "zh": "到来的头一两周，年轻乌鸦花在互相认识上，因为每只乌鸦都必须亲自认识群体中的所有其他乌鸦。与此同时，父母有时间休息一会儿了——抚育的活儿已经结束，年轻乌鸦能自己觅食，像大人一样并排在枝上栖息了。",
+        "x": "The vents are [[fed mostly by steam boiling off deeper hydrothermal water|mostly fed by steam from deeper hot water|fed by deep steam]] . The steam carries [[carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)|carbon dioxide gas and hydrogen sulfide gas|CO2 gas]]. [[As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved.|As steam rises into cold mud at the bottom it turns back to water, but much CO2 stays mixed in.|Steam condenses; CO2 stays mixed.]] [[The resulting fluids are saturated with CO 2 .|The water that forms is full of dissolved CO2 — it can hold no more.|Water full of CO2.]] [[Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure.|Like a sealed soda bottle, they fizz at once if pressure drops a little.|Sealed soda: fizz on pressure drop.]] [[Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.|Formed bubbles are surely CO2. Steam bubbles vanish fast in cold water.|Bubbles are CO2, not steam.]]",
+        "gs": "Steam from deep hot water carries gases up. In cold mud it turns to water, but carbon dioxide stays mixed in. The water is full of gas, like sealed soda ready to fizz. Formed bubbles must be carbon dioxide, not steam.",
+        "zh": "这些喷口主要由从更深处地热水沸腾出的蒸汽供水。蒸汽携带二氧化碳和硫化氢气体。蒸汽升到冰冷的湖底沉积物中时凝结成水，但大部分二氧化碳仍溶解其中。由此形成的流体中二氧化碳饱和。它们像一瓶未开的汽水，只要压力稍降就会冒泡。形成的任何气泡几乎肯定是二氧化碳，因为蒸汽气泡在冷水中会迅速凝结。",
+        "h": "Soda-bottle water",
         "dp": {
-          "q": "Why must every young crow know every other crow in person?",
-          "a": "A flock that drills together has to trust who belongs and who does not. Knowing each crow by sight and voice is like knowing each classmate’s face on the first day: it makes the group a team, not a crowd. That knowledge is the base the drill stands on."
-        }
-      },
-      {
-        "h": "The drill school",
-        "x": "In a week or two the [[moulting season|old feather shedding time|shedding time|moult]] comes. At this time the old crows are usually [[irritable and nervous|cross and jumpy|cross|irritable]], but it does not stop them from [[beginning to drill the youngsters|starting to train the young|start training]], who, of course, [[do not much enjoy the punishment and nagging they get|do not like being scolded much|do not love being scolded]] so soon after they have been [[mamma's own darlings|pet babies|babies]]. [[But it is all for their good|It helps them|It helps them]], as the old lady said when she skinned the eels, and old Silverspot [[is an excellent teacher|is a great teacher|great teacher]]. Sometimes he seems to make a speech to them. [[What he says I cannot guess|No one can guess what he says|No one can guess]], but judging by the way they receive it, it must be [[extremely witty|very funny|very funny|witty]]. [[Each morning there is a company drill|Each morning they all drill|Drill each morning]], for the young ones naturally drop into two or three [[squads|small groups|groups|squads]] [[according to their age and strength|by age and strength|by age]]. The rest of the day they [[forage|hunt for food|find food|forage]] with their parents.",
-        "gs": "After a week or two the old crows start to shed their feathers, and they feel cross and jumpy. Yet they begin to train the young. The young do not enjoy being scolded so soon after being darlings, but it is for their good. Silverspot is a first-rate teacher. Sometimes he seems to give a funny speech. Each morning the young crows drill in small groups by age and strength. The rest of the day they hunt for food with their parents.",
-        "zh": "一两周后进入换羽季。老乌鸦通常烦躁紧张，却不妨碍它们开始训练年轻乌鸦。年轻乌鸦不久前还是妈妈的心肝宝贝，很不喜欢这份惩罚和唠叨。但这一切都是为它们好，老银点是非常优秀的老师。有时候它好像在发表演讲。它说什么我猜不到，但从它们的反应判断，它一定极其风趣。每天早上都有一次集体训练，因为年轻乌鸦会自然按年龄和体力分成两三队。其余时间它们和父母觅食。",
-        "views": "moult"
-      },
-      {
-        "x": "[[When at length September comes we find a great change.|By September much has changed.|By September all changed.]] The [[rabble of silly little crows|silly young crow group|small silly group|rabble]] [[have begun to learn sense.|are starting to learn sense.|now learn sense.]] The [[delicate blue iris|pale blue eye ring|pale blue eye|iris]] of their eyes, the sign of a [[fool-crow|silly young crow|silly crow|foolcrow]], [[has given place to the dark brown eye of the old stager.|has become the dark brown eye of an old expert.|is now dark brown old eye.]] [[They know their drill now and have learned sentry duty.|They know their drill and watch duty now.|They know drill and watch duty.]] [[They have been taught guns and traps|They have been taught about guns and traps|They learn guns and traps]] and taken a [[special course in wireworms and green-corn|special course on wire bugs and green corn|lessons on bugs and corn|wireworm]]. [[They know that a fat old farmer's wife is much less dangerous, though so much larger, than her fifteen-year-old son|They know the fat wife is safer than her fifteen-year-old son|The fat wife is safer than her son, who is fifteen]], and [[they can tell the boy from his sister|they can tell the boy from the girl|they tell boy from girl]]. [[They know that an umbrella is not a gun|They know an umbrella is not a gun|An umbrella is not a gun]], and [[they can count up to six|they can count to six|they can count to six]], which is fair for young crows, though Silverspot can [[go up nearly to thirty|count nearly to thirty|count near thirty]]. They know the smell of [[gunpowder|the powder that makes guns bang|gun powder|gunpowder]] and the south side of a [[hemlock-tree|hemlock tree|hemlock tree|hemlock]], and [[begin to plume themselves upon being crows of the world|begin to feel proud of being crows of the world|feel proud to be world crows]]. They always [[fold their wings three times after alighting|fold wings three times after landing|fold wings three times]], to be sure that it is neatly done. [[They know how to worry a fox into giving up half his dinner|They know how to nag a fox and make it give up half its dinner|Nag a fox to give up half its dinner]], and also that when the [[kingbird|small bold bird|small bold bird|kingbird]] or the [[purple martin|dark purple bird|purple bird|martin]] [[assails them|attacks them|attacks them|assail]] they must [[dash into a bush|run into a bush fast|run into bush fast]], for it is [[as impossible to fight the little pests as it is for the fat apple-woman to catch the small boys|as hopeless to fight them as for the apple-woman to catch the boys|hopeless to fight them]] who have [[raided her basket|stolen from her basket|took from her basket|raid]]. [[All these things do the young crows know|Young crows know all these things|Young crows know all this]]; but they have taken no lessons in [[egg-hunting|egg stealing|egg hunting]] yet, for it is not the season. They [[are unacquainted with|do not yet know|do not know|unacquainted]] clams, and have never [[tasted horses' eyes|tasted horse eyes|tried horse eyes]], or seen [[sprouted corn|new sprouted corn|new corn|corn]], and [[they don't know a thing about travel|they know nothing about travel|know nothing travel]], the [[greatest educator of all|best teacher of all|best teacher]]. [[They did not think of that two months ago|Two months ago they did not think of that|Two months ago no thought]], and since then they have thought of it, but have learned to [[wait till their betters are ready|wait till older birds are ready|wait for elders]].",
-        "gs": "By September the young crows have changed a lot. Their pale blue eyes have given way to the dark brown eyes of an old expert — the old pale blue was the sign of a silly young crow. They know their drill and watch duty. They have learned about guns, traps, wireworms and green corn. They know a fat farmer’s wife is far less dangerous than her fifteen-year-old son, even though she is much bigger, and they can tell the boy from his sister. An umbrella is not a gun. They can count up to six, which is fair for young crows; Silverspot can count nearly to thirty. They know the smell of gunpowder and the south side of a hemlock tree, and they feel proud to be crows of the world. After landing they fold their wings three times so it looks neat. They can worry a fox into giving up half its dinner. When a kingbird or a purple martin attacks them, they dash into a bush — fighting them is hopeless, just as the apple-woman cannot catch the boys who raided her basket. But they have not yet learned egg-hunting, because it is not the season. They do not know clams, have never tasted horses’ eyes or seen sprouted corn, and know nothing about travel, the best teacher of all. Two months ago they did not think of that; now they have thought of it, but have learned to wait until the older birds are ready.",
-        "zh": "到九月，年轻乌鸦已大不相同。淡蓝色的虹膜变成了深褐色的眼睛，这是老手才有的标志。它们学会了训练和站岗，学了枪和陷阱、线虫和青玉米的课程。它们知道，胖胖的农妇虽然大得多，却比她十五岁的儿子安全得多，还能把儿子和女儿分清。它们知道伞不是枪，能数到六，而银点能数到接近三十。它们记得枪药的气味和铁杉树的南面，并为成为“世界的乌鸦”而自豪。每次落地之后，它们总要折三次翅膀，确保动作整齐。它们能把狐狸缠到放弃一半晚餐；但当王鸟或紫燕袭击时，就必须冲进灌木——同这些小害虫交手是不可能的，就像胖苹果婆想抓偷了她篮子的小男孩一样。这些东西年轻乌鸦都知道，但还没上过偷蛋的课，因为现在不是季节。它们不认识蛤蜊，从未尝过马眼睛，也没见过发芽的玉米，对旅行——所有教育中最伟大的老师——更是一无所知。两个月前它们还没想到这一点，此后想到了，却学会了等长辈准备好再说。",
-        "views": "crowcount"
-      },
-      {
-        "h": "The teachers soften",
-        "x": "September sees a great change in the old crows, too, Their moulting is over. They are now in [[full feather|full new feathers|full new feathers]] again and proud of their handsome coats. Their health is again good, and with it their [[tempers are improved|feel better|feel better]]. Even old Silverspot, the [[strict teacher|stern teacher|stern teacher]], becomes quite [[jolly|cheerful|cheerful|jolly]], and the youngsters, who have long ago learned to respect him, begin really to love him.",
-        "gs": "September also changes the old crows. Their shedding is over. They are in full new feathers again and proud of their handsome coats. They feel healthy, and their moods are better. Even strict Silverspot becomes cheerful, and the young ones, who long ago learned to respect him, now begin to love him.",
-        "zh": "九月老乌鸦也有大变化，换羽结束了。它们现在重新长满羽毛，对漂亮的新衣很自豪。健康又好了起来，脾气也跟着变好。连老银点这位严格老师也变得十分开朗，年轻乌鸦早已学会尊重它，现在开始真的爱它了。",
-        "dp": {
-          "q": "Why do the young crows love Silverspot more once his moult is over?",
-          "a": "Seton tells it plainly: with good health their tempers are improved. That is not a magic trick — anyone who has been ill or tired knows feelings follow the body. The point is that love here follows respect: the class first learned to respect the strict teacher, and only then began to love him."
-        }
-      },
-      {
-        "x": "He has [[hammered away at drill|worked hard at drill|worked hard at drill|hammer]], teaching them all the signals and [[words of command|orders|orders|command]] in use, and now it is a pleasure to see them in the early morning.",
-        "gs": "Silverspot has worked hard at the drill and taught them all the flight signals and orders. Now it is a pleasure to watch them in the early morning.",
-        "zh": "它不停地训练，教了所有信号和口令的词语，现在早晨看着它们十分愉快。",
-        "dp": {
-          "q": "What is the difference between knowing a signal and being able to trust it in a flock?",
-          "a": "Knowing the word ‘Scatter!’ is private knowledge; using it when fifty birds move at once is trust. The young crows must each trust that every other crow will obey the same word in the same way. Drill turns a list of words into one shared habit.",
+          "q": "Why compare deep lake water to a sealed soda bottle?",
+          "a": "Both trap carbon dioxide gas in water under pressure. Twist the cap or drop the pressure, and the gas rushes out as bubbles. The comparison lets you predict lake behaviour from a bottle you have opened.",
           "link": [
             "help",
-            "Calarco shows the same thing in a classroom: children succeed when teacher and class share the same hidden rules for asking for help."
+            "Calarco’s classroom works by hidden rules too: once you see the rule (pressure holds gas), the behaviour stops looking mysterious."
           ]
-        }
+        },
+        "views": "soda-view"
       },
       {
-        "x": "'Company I!' the [[old chieftain|old leader|old leader|chieftain]] would cry in crow, and Company I would answer with a [[great clamor|loud noise together|loud noise|clamor]].",
-        "dlg": true,
-        "gs": "‘Company I!’ the old leader would cry in crow language, and all of Company I would answer with a great noise.",
-        "zh": "“I队！”老首领用乌鸦语喊叫，I队便大声回应。",
+        "x": "[[Gas bubbles make sound.|Gas bubbles make sound.|Bubbles make sound.]] [[As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell.|Each new bubble rings like a tiny bell.|Bubble rings like tiny bell.]] [[Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes|Underwater mics listen for gas leaks in volcano lakes|Mics listen for lake gas|hydrophone]], [[so HD-YLAKE researchers tried the approach in Yellowstone Lake.|so lake researchers tried it in Yellowstone Lake.|so they tried it here.]]",
+        "gs": "Bubbles ring as they form, like tiny bells. Underwater mics already listen for gas in volcano lakes. The team tried that here.",
+        "zh": "气体气泡会发出声音。气泡形成时，会以由其大小决定的音高短暂鸣响，像一口小钟。水下麦克风（水听器）已用于追踪火山湖中泄漏的气体，因此HD-YLAKE研究人员在黄石湖尝试了同样的方法。",
+        "h": "Listening for bubbles",
+        "views": "hydro-view"
+      },
+      {
+        "x": "[[One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight.|One August evening the team set a hydrophone on the Deep Hole floor, 115 m down and 100 m from the vents, and listened all night for 13 hours.|August night: mic down 115 m.|hydrophone]] For about three hours that evening, [[it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor.|it heard 66 clear pings from CO2 bubbles near the floor.|66 bubble pings heard.]] [[The bubbles were roughly 3 to 7 cm (1 to 3 in) across.|The bubbles were about 3 to 7 cm wide.|Bubbles 3–7 cm wide.]] [[Then the activity stopped as suddenly as it began.|Then it stopped as suddenly as it started.|Then sudden stop.]]",
+        "gs": "One night the team left a mic 115 m down for 13 hours. In three hours it heard 66 bubble pings. Bubbles were 3 to 7 cm wide. Then all stopped.",
+        "zh": "一个八月的傍晚，团队把一个水听器放在深洞湖底约115米深处，离主喷口区约100米，录了13个小时。当晚约三个小时里，它捕捉到66声清晰的“叮”声，来自湖底附近形成的二氧化碳气泡。气泡直径约3到7厘米。活动像开始时一样突然停止了。",
+        "h": "One night of pings",
         "dp": {
-          "q": "Why does Silverspot lead the first flight himself instead of shouting from the branch?",
-          "a": "Because a flock signal is trust, not just sound. By flying first, Silverspot shows the way is safe and sets the pace. Every crow can see the leader move, then follow. That is how drill becomes a shared habit."
+          "q": "The hydrophone heard bubbles 100 m from the main vents. What can it not tell you exactly?",
+          "a": "It hears that bubbles formed nearby, but sound alone cannot pinpoint every bubble or measure exactly how much gas each carried. The article notes the bubbles carried very little gas, while most gas stayed dissolved and silent.",
+          "more": "Pitch gives size: each ring’s note is set by bubble size. Count tells frequency. Neither directly measures total dissolved gas, which is why land stations at Mud Volcano are paired with lake listening."
         }
       },
       {
-        "x": "'Fly!' and himself leading them, they would all fly [[straight forward|straight ahead|straight ahead]].",
-        "dlg": true,
-        "gs": "‘Fly!’ and he himself leading them, they all flew straight ahead.",
-        "zh": "“飞！”它自己在前面带头，它们全体直飞向前。",
-        "xr": "signal"
+        "x": "[[More telling was what came just before the bubbles.|More important was what happened just before the bubbles.|Before bubbles: clue.]] [[More than 70% of the pings were preceded, within about a second, by a very small pressure pulse|Over 70% of pings came within a second of a tiny pressure pulse|70% after tiny pulse|pulse]], [[likely caused by turbulence in hot fluid rising through the sediments.|likely stirred up by hot fluid pushing through the mud.|likely mud-stirred pulse.]] [[The bubbles tended to form just as pressure was dropping fastest.|Bubbles formed at fastest drop.|Bubbles at fastest drop.]] [[Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle.|Tiny brief pressure drops pulled CO2 out of the water, like opening soda.|Tiny drops pull CO2 out.]] [[This works only if the fluid already holds microscopic bubbles to act as seeds.|This needs tiny bubbles already in the fluid to start it.|Needs tiny seed bubbles.|seed]] [[The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .|The study, by Caudron, Vandemeulebrouck and Sohn, came out in 2022.|2022 study by three scientists.]]",
+        "gs": "Most pings came just after a tiny pressure pulse. Bubbles formed as pressure fell fastest. Tiny drops pulled gas out, like opening soda. That needs tiny seed bubbles. A 2022 study showed this.",
+        "zh": "更值得注意的是气泡出现之前的情况。70%以上的“叮”声，都在一秒左右内紧跟在一个很小的压力脉冲之后，这很可能是热流体在沉积物中上升时的湍流造成的。气泡往往在压力下降最快时形成。极短暂的微小压降就足以把二氧化碳从溶液中拽出来，就像打开汽水瓶一样。这只有在流体中已含有微小的气泡种子时才成立。该研究由科朗坦·科德龙、让·范德梅勒布鲁克和罗布·索恩完成，2022年发表于《通讯地球与环境》。",
+        "h": "What came before the pings",
+        "dp": {
+          "q": "Most pings followed a pressure pulse within a second. Does ‘after’ prove the pulse caused the bubbles?",
+          "a": "Not by itself — after could be coincidence. The case strengthens because bubbles tended to form as pressure fell fastest, and tiny seed bubbles explain how a drop can start fizzing. Scientists still say ‘likely’ about the pulse’s cause.",
+          "link": [
+            "siegler",
+            "Siegler warns the same way: sequence alone misleads — you need close watching of each try to see how change happens."
+          ]
+        },
+        "xr": "fizzchain"
       },
       {
-        "x": "'Mount!' and straight upward they turned in a moment.",
-        "dlg": true,
-        "gs": "‘Mount!’ and straight up they turned in a moment.",
-        "zh": "“升！”它们瞬间直向上转。"
+        "x": "The bubbles carried very little gas. [[Most of the CO 2 leaving the Deep Hole stays dissolved and mixes quietly into the lake.|Most CO2 stays mixed in the lake.|Most CO2 stays mixed in.]] [[But the bubbles show that these fluids need only a slight nudge to release their gas.|But bubbles show a small push frees the gas.|Small push frees gas.]] [[If tiny changes in pressure can release CO 2 , a larger, sudden drop, such as from an earthquake, could release far more and produce a hydrothermal explosion .|If tiny pressure changes free CO2, a big sudden drop — like an earthquake — could free far more and blow.|Big sudden drop could explode.]]",
+        "gs": "The bubbles held very little gas. Most gas stays mixed in the lake. But a small push frees gas. A big sudden drop could free far more and blast.",
+        "zh": "这些气泡携带的气体很少。离开深洞的大部分二氧化碳仍溶解着，安静地混入湖中。但气泡表明，这些流体只需轻微一推就能释放气体。如果微小的压力变化就能释放二氧化碳，那么更大的、突然的压降——例如地震——就可能释放多得多的气体，引发地热爆炸。",
+        "h": "A small push, a big worry"
       },
       {
-        "x": "'Bunch!' and they all [[massed into a dense black flock|packed tight|packed tight|dense]].",
-        "dlg": true,
-        "gs": "‘Bunch!’ and they all packed into a thick black group.",
-        "zh": "“聚！”它们全都挤成一片浓密的黑色鸟群。"
+        "x": "The lake floor suggests this has happened. [[The Deep Hole sits among dozens of crater-like pits|The Deep Hole is ringed by dozens of pit craters|Dozens of pits around]], and [[nearby sediment cores hold debris from several small explosions over the past 6,500 years, the youngest from about 1860.|mud cores nearby hold remains of small explosions over 6,500 years, the newest about 1860.|mud cores show old blasts.]] [[These were probably driven by sudden expansion of steam and gas.|These were probably blown by steam and gas expanding fast.|Blown by expanding gas.]]",
+        "gs": "The floor shows this happened before. Pits ring the Deep Hole. Mud cores hold remains of blasts over 6,500 years. Steam and gas expanding likely blew them.",
+        "zh": "湖底显示这种情况发生过。深洞周围有几十个火山口状的坑，附近的沉积物岩芯保存了过去6,500年间几次小爆炸的碎屑残骸，最近的约在1860年。这些很可能是由蒸汽和气体的突然膨胀驱动的。",
+        "h": "The floor remembers"
       },
       {
-        "x": "'Scatter!' and they [[spread out like leaves before the wind|spread like leaves in wind|spread out]].",
-        "dlg": true,
-        "gs": "‘Scatter!’ and they spread out like leaves in the wind.",
-        "zh": "“散！”它们像风中的叶子一样散开。"
+        "x": "[[The lake’s giant craters formed differently.|The giant craters formed in another way.|Giant craters: different way.]] [[Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , possibly after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft).|Mary Bay, 2.5 km wide, formed about 13,000 years ago, perhaps when quake and tsunami cut the outlet and lake fell 14 m.|Mary Bay 13,000 years ago.]] [[Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome.|Elliott’s Crater formed 8,000 years ago, likely when a quake burst a gas-filled dome.|Elliott’s from quake-burst dome.]] [[In both, hot liquid water flashed to steam, a far more energetic process than gas expansion.|In both, hot water flashed to steam — far stronger than gas expanding.|Hot water flashed to steam.]]",
+        "gs": "Giant craters formed differently. Mary Bay formed 13,000 years ago after a quake and tsunami. Elliott’s formed 8,000 years ago when a quake burst a gas dome. Hot water flashed to steam in both.",
+        "zh": "湖中巨型火山口的形成方式不同。玛丽湾宽约2.5公里（1.5英里），约13,000年前形成，可能源于地震和海啸侵蚀了湖的出口，使水位下降约14米（46英尺）。埃利奥特火山口约8,000年前形成，人们认为它是由地震震裂一个充满气体的圆顶触发的。两者中，热水都闪蒸成蒸汽，这比气体膨胀猛烈得多。",
+        "h": "Giant craters, different way"
       },
       {
-        "x": "'Form line!' and they [[strung out into the long line of ordinary flight|spread in a long flight line|in a long line]].",
-        "dlg": true,
-        "gs": "‘Form line!’ and they spread out into the long line of normal flight.",
-        "zh": "“成列！”它们拉成普通飞行那样的长列。"
+        "x": "[[There is no sign that a large explosion is coming in Yellowstone Lake.|There is no sign a big explosion is coming.|No big blast coming.]] [[Such events are rare, none have ever been observed, and they are unrelated to volcanic eruptions.|Big events are rare, never seen, and not volcano eruptions.|Rare, unseen, not eruptions.]] [[Smaller hydrothermal explosions happen in Yellowstone every few years, however, as the July 2024 explosion at Biscuit Basin reminded us.|Smaller blasts do happen every few years — Biscuit Basin in July 2024 reminded us.|Small blasts every few years.]]",
+        "gs": "No big blast is coming. Large blasts are rare and never seen. Small blasts still happen. Biscuit Basin blew in July 2024.",
+        "zh": "没有迹象表明黄石湖即将发生大爆炸。此类事件罕见，从未被观测到，也与火山喷发无关。然而，黄石较小的地热爆炸每隔几年就会发生，2024年7月的饼干盆地（Biscuit Basin）爆炸就是提醒。",
+        "h": "No big blast coming",
+        "dp": {
+          "q": "How can scientists say ‘no sign a big explosion is coming’ and ‘small blasts happen every few years’ at once?",
+          "a": "They separate size and warning. Giant lake events are rare and never observed, so no current signal points to one. Small hydrothermal blasts like Biscuit Basin in July 2024 are a different, regular hazard nearby.",
+          "more": "Good science writing keeps ‘no sign yet’ distinct from ‘never happens.’ The timeline wall shows both: deep calm today, small blasts on record."
+        }
       },
       {
-        "x": "'Descend!' and they all dropped nearly to the ground.",
-        "dlg": true,
-        "gs": "‘Descend!’ and they all dropped nearly to the ground.",
-        "zh": "“降！”它们全都落到接近地面的地方。"
+        "x": "[[The Deep Hole experiment lasted only one night.|The Deep Hole test lasted just one night.|One-night test.]] [[Still, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface.|Still, it proved a hydrophone can hear gas leaving the water as pressure shifts far below.|Hydrophone hears gas freed below.|hydrophone]] [[Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves .|Longer listening could show how often bursts come and if quakes, lake levels or wind waves stir them.|Longer lists: how often, what stirs?]] [[Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline.|With land gas stations at Mud Volcano listening all the time, lake recordings could show how the system breathes, above and below water.|With land stations: full breathing picture.]]",
+        "gs": "The test lasted one night. Still, it proved listening works. Longer listening could show how often bursts come. With land stations, we could hear the whole system breathe.",
+        "zh": "深洞实验只持续了一晚。尽管如此，它证明水听器能探测到湖面深处因压力变化而从溶液中逸出的气体。更长时间的记录可以揭示这些爆发多久发生一次，以及它们是否响应地震、水位变化或风浪。与陆地上泥火山持续运行的气体站配合，这类记录有助于显示黄石地热系统在水面上下如何“呼吸”。",
+        "h": "One night proved listening",
+        "xr": "stillshowed"
       }
     ],
     "cards": {
-      "crowworld": {
-        "word": "crow of the world",
+      "vigorous": {
+        "word": "vigorous",
+        "pos": "adjective",
+        "rar": "rare",
+        "def": "Full of strong energy and activity.",
+        "zh": "强劲的，活跃的",
+        "ex": "one of Yellowstone’s most vigorous hydrothermal areas",
+        "parts": "vigour = strength. Vigorous vents bubble with force.",
+        "ladder": [
+          "active",
+          "very active",
+          "full of energy",
+          "vigorous"
+        ]
+      },
+      "caldera": {
+        "word": "caldera",
+        "pos": "noun",
+        "rar": "rare",
+        "def": "A huge bowl-shaped crater left when a volcano empties and collapses.",
+        "zh": "破火山口",
+        "ex": "both inside the Yellowstone Caldera",
+        "parts": "Picture a giant soup bowl sunk into the earth. That bowl is a caldera.",
+        "ladder": [
+          "giant crater bowl",
+          "collapsed volcano crater",
+          "huge volcanic basin",
+          "caldera"
+        ]
+      },
+      "energetic": {
+        "word": "energetic",
+        "pos": "adjective",
+        "rar": "rare",
+        "def": "Full of energy; here, releasing heat and bubbles with great force.",
+        "zh": "充满能量的，强烈的",
+        "ex": "The most energetic vents lie in the Deep Hole",
+        "parts": "energy = power. Energetic vents are strong and active.",
+        "ladder": [
+          "strong",
+          "full of power",
+          "powerfully active",
+          "energetic"
+        ]
+      },
+      "rov": {
+        "word": "remotely operated vehicle",
         "pos": "noun phrase",
         "rar": "rare",
-        "def": "A crow that knows its world well and can lead others. It does not mean a crow from everywhere on earth.",
-        "zh": "懂世故的乌鸦",
-        "ex": "Silverspot was a crow of the world.",
-        "parts": "crow (the bird) + of the world (knowing the world) = a worldly crow.",
+        "def": "A robot submarine steered by cable from a ship above, used to explore deep water.",
+        "zh": "遥控潜水器",
+        "ex": "explored the area with a remotely operated vehicle",
+        "parts": "ROV = remotely operated vehicle. A robot with cameras, driven from the surface.",
         "ladder": [
-          "bird",
-          "worldly bird",
-          "wise flock leader",
-          "crow of the world"
+          "robot sub",
+          "underwater robot",
+          "cable-driven explorer",
+          "ROV"
         ]
       },
-      "abound": {
-        "word": "abound",
-        "pos": "verb",
-        "rar": "rare",
-        "def": "To be present in large numbers or amounts.",
-        "zh": "大量存在，丰富",
-        "ex": "a region that … abounded with food",
-        "parts": "a- (in) + bound? No: picture a table that abounds with food = food everywhere.",
-        "ladder": [
-          "little",
-          "plenty",
-          "lots everywhere",
-          "abound"
-        ]
-      },
-      "nest": {
-        "word": "nest",
-        "pos": "noun",
-        "rar": "common",
-        "def": "The home a bird builds to lay eggs and raise babies.",
-        "zh": "鸟巢",
-        "ex": "In the old, unrepaired nest he raised a brood each year with his wife.",
-        "parts": "A nest is a cradle made of sticks and grass.",
-        "ladder": [
-          "home",
-          "bird home",
-          "bird cradle",
-          "nest"
-        ]
-      },
-      "brood": {
-        "word": "brood",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A family of young birds hatched at the same time.",
-        "zh": "一窝（幼鸟）",
-        "ex": "In the old, unrepaired nest he raised a brood each year with his wife.",
-        "parts": "brood = the babies in one nest at one time.",
-        "ladder": [
-          "babies",
-          "batch of eggs",
-          "young birds",
-          "brood"
-        ]
-      },
-      "chief": {
-        "word": "chief",
-        "pos": "noun",
-        "rar": "common",
-        "def": "The leader of a group.",
-        "zh": "首领",
-        "ex": "he was their acknowledged chief",
-        "parts": "chief = head one. A chief is the person in charge.",
-        "ladder": [
-          "boss",
-          "leader",
-          "group leader",
-          "chief"
-        ]
-      },
-      "reassemble": {
-        "word": "reassembling",
-        "pos": "verb",
-        "rar": "rare",
-        "def": "Coming together again after time apart.",
-        "zh": "重新集合",
-        "ex": "The reassembling takes place about the end of June.",
-        "parts": "re (again) + assemble (come together)",
-        "ladder": [
-          "meeting again",
-          "gathering again",
-          "coming back together",
-          "reassemble"
-        ]
-      },
-      "bobtail": {
-        "word": "bob-tail",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A very short tail, as on a young crow that has not grown fully.",
-        "zh": "短尾",
-        "ex": "the young crows with their bob-tails",
-        "parts": "bob = short and bouncy. A bob-tail is a short tail.",
-        "ladder": [
-          "short tail",
-          "stubby tail",
-          "not fully grown tail",
-          "bob-tail"
-        ]
-      },
-      "falsetto": {
-        "word": "falsetto",
+      "hydrothermal": {
+        "word": "hydrothermal",
         "pos": "adjective",
         "rar": "rare",
-        "def": "Used for a voice that is unnaturally high, like a squeak.",
-        "zh": "假声的，高音尖细的",
-        "ex": "the young crows with their bob-tails, soft wings, and falsetto voices",
-        "parts": "falsero sound: a grown voice pretending to be a child’s squeak.",
+        "def": "About very hot water heated underground by rock or magma.",
+        "zh": "地热的",
+        "ex": "hydrothermal vents forming at the lake floor",
+        "parts": "hydro (water) + thermal (heat) = hot water underground",
         "ladder": [
-          "squeaky",
-          "high and thin",
-          "unnaturally high voice",
-          "falsetto"
+          "hot underground water",
+          "hot vent water",
+          "heated by underground heat",
+          "hydrothermal"
         ]
       },
-      "fortress": {
-        "word": "fortress",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "A strong, safe place that protects you from enemies.",
-        "zh": "要塞，堡垒",
-        "ex": "a woods that is at once their fortress and college",
-        "parts": "fort = strong. A fortress keeps danger out.",
-        "ladder": [
-          "safe place",
-          "strong hideout",
-          "protected stronghold",
-          "fortress"
-        ]
-      },
-      "security": {
-        "word": "security",
+      "explosion": {
+        "word": "explosion",
         "pos": "noun",
         "rar": "common",
-        "def": "Safety from danger or harm.",
-        "zh": "安全",
-        "ex": "Here they find security in numbers",
-        "parts": "se- (apart) + cure (care) = cared-for safety.",
+        "def": "A sudden burst that throws water, steam and rock outward very fast.",
+        "zh": "爆炸",
+        "ex": "how some hydrothermal explosions begin",
+        "parts": "explode = burst out. A hydrothermal explosion is hot water blasting out.",
         "ladder": [
-          "safety",
-          "protection",
-          "feeling safe",
-          "security"
+          "big bang",
+          "sudden blast",
+          "hot-water blast",
+          "explosion"
         ]
       },
-      "perch": {
-        "word": "perch",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A branch or bar where a bird sits and rests.",
-        "zh": "栖木，树枝",
-        "ex": "in lofty yet sheltered perches",
-        "parts": "perch = a bird’s seat in a tree.",
-        "ladder": [
-          "branch",
-          "resting branch",
-          "bird seat high up",
-          "perch"
-        ]
-      },
-      "personally": {
-        "word": "personally",
-        "pos": "adverb",
-        "rar": "common",
-        "def": "Known by face and name, not just as one of a crowd.",
-        "zh": "亲自地（认得彼此）",
-        "ex": "each crow must know personally all the others in the band",
-        "parts": "personally = one person to another, face to face.",
-        "ladder": [
-          "by name",
-          "face to face",
-          "each one known",
-          "personally"
-        ]
-      },
-      "roost": {
-        "word": "roost",
+      "appear": {
+        "word": "appear",
         "pos": "verb",
         "rar": "common",
-        "def": "To rest or sleep in a tree or high place at night.",
-        "zh": "栖息，夜栖",
-        "ex": "roost on a branch in a row",
-        "parts": "roost = a bird’s nighttime bedroom in a tree.",
+        "def": "To seem to be something, when really it may be different.",
+        "zh": "看起来像是",
+        "ex": "see what appears to be cold blue water",
+        "parts": "appear = come into sight. It appears cold, but below is hot.",
         "ladder": [
-          "sleep",
-          "rest at night",
-          "sleep in a tree",
-          "roost"
+          "seem",
+          "look like",
+          "seem to be",
+          "appear"
         ]
       },
-      "moult": {
-        "word": "moult",
-        "pos": "verb",
+      "column": {
+        "word": "column",
+        "pos": "noun",
+        "rar": "common",
+        "def": "A regular short story or series of stories in a magazine or online, often weekly.",
+        "zh": "专栏",
+        "ex": "Yellowstone Caldera Chronicles is a weekly column",
+        "parts": "A column is a tall thin shape; a story column is a regular corner in a magazine.",
+        "ladder": [
+          "weekly story",
+          "regular story series",
+          "weekly magazine series",
+          "column"
+        ]
+      },
+      "contribution": {
+        "word": "contribution",
+        "pos": "noun",
         "rar": "rare",
-        "def": "To shed old feathers so new ones can grow.",
-        "zh": "换羽，蜕羽",
-        "ex": "In a week or two the moulting season comes.",
-        "parts": "moulting birds lose old feathers, like a snake loses skin.",
+        "def": "A piece of writing or work given by one person to a group.",
+        "zh": "投稿，贡献（文章）",
+        "ex": "This week's contribution is from Jennifer Lewicki",
+        "parts": "con- (together) + tribute (give) = something given together",
         "ladder": [
-          "lose feathers",
-          "shed old feathers",
-          "grow new feathers",
-          "moult"
+          "piece",
+          "given piece",
+          "contributed writing",
+          "contribution"
         ]
       },
-      "irritable": {
-        "word": "irritable",
+      "saturated": {
+        "word": "saturated",
         "pos": "adjective",
         "rar": "rare",
-        "def": "Easy to get cross or annoyed.",
-        "zh": "易怒的",
-        "ex": "the old crows are usually irritable and nervous",
-        "parts": "irritate = to annoy. Irritable = easily annoyed.",
+        "def": "Holding as much dissolved substance as possible; full to the limit.",
+        "zh": "饱和的",
+        "ex": "The resulting fluids are saturated with CO 2",
+        "parts": "saturate = soak full. Sponge-full water is saturated.",
         "ladder": [
-          "cross",
-          "easily annoyed",
-          "short-tempered",
-          "irritable"
+          "full",
+          "completely full",
+          "holding the maximum",
+          "saturated"
         ]
       },
-      "drill": {
-        "word": "drill",
+      "condense": {
+        "word": "condense",
         "pos": "verb",
-        "rar": "common",
-        "def": "To train by repeating the same movements again and again until they are automatic.",
-        "zh": "操练，训练",
-        "ex": "beginning to drill the youngsters",
-        "parts": "drill = soldiers repeat orders until the body obeys without thinking.",
+        "rar": "rare",
+        "def": "To change from steam or gas back into liquid water.",
+        "zh": "凝结",
+        "ex": "the steam condenses, but much of the CO 2 stays dissolved",
+        "parts": "Steam squeezes together into water droplets.",
         "ladder": [
-          "practice",
-          "repeat training",
-          "train by repeating",
-          "drill"
+          "turn to water",
+          "become liquid",
+          "gas becomes water",
+          "condense"
         ]
       },
-      "nagging": {
-        "word": "nagging",
-        "pos": "noun",
-        "rar": "common",
-        "def": "Repeated scolding or reminding that keeps on and on.",
-        "zh": "唠叨，责备",
-        "ex": "the punishment and nagging they get",
-        "parts": "nag = keep picking at someone with words, again and again.",
-        "ladder": [
-          "scolding",
-          "constant scolding",
-          "kept-on scolding",
-          "nagging"
-        ]
-      },
-      "witty": {
-        "word": "witty",
+      "dissolved": {
+        "word": "dissolved",
         "pos": "adjective",
-        "rar": "rare",
-        "def": "Clever and funny in words.",
-        "zh": "风趣的",
-        "ex": "it must be extremely witty",
-        "parts": "wit = quick clever humor. A witty speech makes everyone smile.",
+        "rar": "common",
+        "def": "Mixed into water so finely it cannot be seen, like sugar in tea.",
+        "zh": "溶解的",
+        "ex": "much of the CO 2 stays dissolved",
+        "parts": "Dissolved gas loosens into the water.",
         "ladder": [
-          "funny",
-          "clever and funny",
-          "quickly funny",
-          "witty"
+          "mixed in",
+          "invisible in water",
+          "spread through liquid",
+          "dissolved"
         ]
       },
-      "squads": {
-        "word": "squad",
+      "pressure": {
+        "word": "pressure",
+        "pos": "noun",
+        "rar": "common",
+        "def": "The push of water or air pressing on everything around it.",
+        "zh": "压力",
+        "ex": "with only a small drop in pressure",
+        "parts": "press = push. Deep water presses hard.",
+        "ladder": [
+          "push",
+          "weight push",
+          "force pressing down",
+          "pressure"
+        ]
+      },
+      "hydrophone": {
+        "word": "hydrophone",
         "pos": "noun",
         "rar": "rare",
-        "def": "A small group working or training together.",
-        "zh": "小队",
-        "ex": "drop into two or three squads according to their age and strength",
-        "parts": "squad = a small team, like a drill squad.",
+        "def": "An underwater microphone that listens for sounds in water.",
+        "zh": "水听器",
+        "ex": "Underwater microphones, or hydrophones",
+        "parts": "hydro (water) + phone (sound) = water-sound listener",
         "ladder": [
-          "small group",
-          "training group",
-          "small team",
-          "squad"
+          "underwater mic",
+          "water microphone",
+          "underwater listening device",
+          "hydrophone"
         ]
       },
-      "forage": {
-        "word": "forage",
-        "pos": "verb",
-        "rar": "rare",
-        "def": "To search widely for food.",
-        "zh": "觅食",
-        "ex": "The rest of the day they forage with their parents.",
-        "parts": "for- (far) + age? Picture birds spreading out to hunt for food.",
+      "pitch": {
+        "word": "pitch",
+        "pos": "noun",
+        "rar": "common",
+        "def": "How high or low a sound is; small bubbles ring at high pitches.",
+        "zh": "音高",
+        "ex": "it rings briefly at a pitch set by its size",
+        "parts": "Pitch is where a note sits, high or low.",
         "ladder": [
-          "find food",
-          "hunt for food",
-          "search for food",
-          "forage"
+          "note height",
+          "high-low of sound",
+          "musical height",
+          "pitch"
         ]
       },
-      "rabble": {
-        "word": "rabble",
+      "turbulence": {
+        "word": "turbulence",
         "pos": "noun",
         "rar": "rare",
-        "def": "A noisy, disorderly crowd.",
-        "zh": "乌合之众，吵闹的一群",
-        "ex": "The rabble of silly little crows have begun to learn sense.",
-        "parts": "rabble = a messy crowd with no order yet.",
+        "def": "Wild swirling, uneven flow, like rapids in a stream.",
+        "zh": "湍流，紊流",
+        "ex": "likely caused by turbulence in hot fluid rising",
+        "parts": "Turbulent flow spins and churns.",
         "ladder": [
-          "messy group",
-          "noisy crowd",
-          "unordered crowd",
-          "rabble"
+          "swirling flow",
+          "churning flow",
+          "wild uneven flow",
+          "turbulence"
         ]
       },
-      "iris": {
-        "word": "iris",
+      "sediments": {
+        "word": "sediments",
         "pos": "noun",
         "rar": "rare",
-        "def": "The colored part of the eye around the pupil.",
-        "zh": "虹膜，眼睛的彩色部分",
-        "ex": "The delicate blue iris of their eyes",
-        "parts": "iris = the eye’s colored ring. Its color changes as a crow grows.",
+        "def": "Mud and tiny bits of rock that settle on the lake or river bottom.",
+        "zh": "沉积物",
+        "ex": "cold lake-bottom sediments",
+        "parts": "Lake mud is soft sediment.",
         "ladder": [
-          "eye color part",
-          "colored eye part",
-          "pigmented eye ring",
-          "iris"
+          "mud",
+          "bottom mud",
+          "settled lake mud",
+          "sediments"
         ]
       },
-      "foolcrow": {
-        "word": "fool-crow",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "A silly, ignorant young crow that still has much to learn.",
-        "zh": "傻乌鸦，愚蠢的年轻乌鸦",
-        "ex": "the sign of a fool-crow",
-        "parts": "fool + crow. Seton’s name for a crow that does not yet know the world.",
-        "ladder": [
-          "silly crow",
-          "young foolish crow",
-          "ignorant young crow",
-          "fool-crow"
-        ]
-      },
-      "stager": {
-        "word": "old stager",
+      "seed": {
+        "word": "seed bubble",
         "pos": "noun phrase",
         "rar": "rare",
-        "def": "An experienced old bird (or person) who knows the ropes.",
-        "zh": "老手，老资格者",
-        "ex": "has given place to the dark brown eye of the old stager",
-        "parts": "stage = old experience. An old stager has been through it all before.",
+        "def": "A microscopic bubble already in the water where new gas bubbles can start forming.",
+        "zh": "气泡种子（微气泡）",
+        "ex": "holds microscopic bubbles to act as seeds",
+        "parts": "Seeds start plants. Seed bubbles start bigger bubbles.",
         "ladder": [
-          "old expert",
-          "experienced elder",
-          "seasoned old hand",
-          "stager"
+          "starter bubble",
+          "tiny starting bubble",
+          "bubble that starts others",
+          "seed"
         ]
       },
-      "sentry": {
-        "word": "sentry",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "A guard who watches for danger.",
-        "zh": "哨兵",
-        "ex": "have learned sentry duty",
-        "parts": "sentry duty = standing watch so others can rest or feed.",
-        "ladder": [
-          "guard duty",
-          "watch duty",
-          "standing guard",
-          "sentry"
-        ]
-      },
-      "wireworm": {
-        "word": "wireworm",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "A thin, wiry grub that lives in soil and eats roots and corn.",
-        "zh": "铁线虫（土壤害虫）",
-        "ex": "taken a special course in wireworms and green-corn",
-        "parts": "wire + worm: a worm as stiff and thin as wire.",
-        "ladder": [
-          "soil grub",
-          "root-eating grub",
-          "wiry soil pest",
-          "wireworm"
-        ]
-      },
-      "gunpowder": {
-        "word": "gunpowder",
-        "pos": "noun",
-        "rar": "common",
-        "def": "The explosive powder used in guns; crows learn its smell as a danger sign.",
-        "zh": "火药",
-        "ex": "They know the smell of gunpowder",
-        "parts": "gun + powder. Its sharp smell warns crows of a hunter.",
-        "ladder": [
-          "gun smell powder",
-          "explosive powder",
-          "powder for guns",
-          "gunpowder"
-        ]
-      },
-      "hemlock": {
-        "word": "hemlock",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A tall evergreen tree with drooping branches; crows use its sheltered south side.",
-        "zh": "铁杉（常绿树）",
-        "ex": "the south side of a hemlock-tree",
-        "parts": "hemlock = a dark evergreen. Its south side is a warm, sheltered perch.",
-        "ladder": [
-          "evergreen tree",
-          "dark pine-like tree",
-          "sheltering evergreen",
-          "hemlock"
-        ]
-      },
-      "plume": {
-        "word": "plume",
-        "pos": "verb",
-        "rar": "common",
-        "def": "To preen and smooth the feathers, often with pride.",
-        "zh": "整理羽毛，沾沾自喜",
-        "ex": "begin to plume themselves upon being crows of the world",
-        "parts": "plume = feather. To plume yourself is to smooth your feathers and feel proud.",
-        "ladder": [
-          "preen",
-          "smooth feathers",
-          "feel proud and tidy",
-          "plume"
-        ]
-      },
-      "alighting": {
-        "word": "alight",
-        "pos": "verb",
-        "rar": "rare",
-        "def": "To land or come down after flying.",
-        "zh": "落下，着陆",
-        "ex": "They always fold their wings three times after alighting",
-        "parts": "a- (on) + light (come down lightly). Alighting = landing.",
-        "ladder": [
-          "landing",
-          "coming down",
-          "touching down",
-          "alight"
-        ]
-      },
-      "kingbird": {
-        "word": "kingbird",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A small, bold flycatcher that fearlessly chases larger birds.",
-        "zh": "王鸟（一种小而勇敢的鸟）",
-        "ex": "when the kingbird or the purple martin assails them",
-        "parts": "kingbird = a little king that chases big birds.",
-        "ladder": [
-          "bold small bird",
-          "fearless flycatcher",
-          "bird that chases hawks",
-          "kingbird"
-        ]
-      },
-      "martin": {
-        "word": "purple martin",
+      "pulse": {
+        "word": "pressure pulse",
         "pos": "noun phrase",
         "rar": "rare",
-        "def": "A large swallow with dark purple feathers.",
-        "zh": "紫蓝燕（紫崖燕）",
-        "ex": "or the purple martin assails them",
-        "parts": "martin is a kind of swallow. The purple martin looks almost black-purple.",
+        "def": "A very small, brief push or wave of pressure.",
+        "zh": "压力脉冲",
+        "ex": "by a very small pressure pulse",
+        "parts": "A pressure pulse is a tiny throb of pressure.",
         "ladder": [
-          "purple swallow",
-          "dark swallow",
-          "large purple swallow",
-          "martin"
+          "tiny push wave",
+          "brief pressure beat",
+          "momentary pressure throb",
+          "pulse"
         ]
       },
-      "assail": {
-        "word": "assail",
+      "ruptured": {
+        "word": "ruptured",
         "pos": "verb",
         "rar": "rare",
-        "def": "To attack fiercely.",
-        "zh": "攻击，袭击",
-        "ex": "when the kingbird or the purple martin assails them",
-        "parts": "assail = attack head-on. To assail is to rush at someone.",
+        "def": "Burst open suddenly under pressure.",
+        "zh": "破裂，爆裂",
+        "ex": "an earthquake ruptured a gas-pressurized dome",
+        "parts": "A dome ruptures like a balloon popping.",
         "ladder": [
-          "attack",
-          "rush at",
-          "attack fiercely",
-          "assail"
+          "burst",
+          "broke open",
+          "suddenly burst open",
+          "rupture"
         ]
       },
-      "raid": {
-        "word": "raid",
+      "eroded": {
+        "word": "eroded",
         "pos": "verb",
         "rar": "common",
-        "def": "To make a sudden, quick attack to steal something.",
-        "zh": "突袭，抢劫",
-        "ex": "who have raided her basket",
-        "parts": "raid = a fast sneak-steal. Boys raid an apple basket.",
+        "def": "Worn away bit by bit by water, waves or wind.",
+        "zh": "侵蚀",
+        "ex": "tsunami eroded the lake’s outlet",
+        "parts": "Waves erode a shore bit by bit.",
         "ladder": [
-          "steal quickly",
-          "sneak and steal",
-          "sudden stealing attack",
-          "raid"
-        ]
-      },
-      "unacquainted": {
-        "word": "unacquainted",
-        "pos": "adjective",
-        "rar": "rare",
-        "def": "Not yet known or familiar.",
-        "zh": "不熟悉的，不认识的",
-        "ex": "They are unacquainted with clams",
-        "parts": "un- (not) + acquainted (known). Unacquainted = not yet met.",
-        "ladder": [
-          "unknown",
-          "not yet known",
-          "still unfamiliar",
-          "unacquainted"
-        ]
-      },
-      "corn": {
-        "word": "corn",
-        "pos": "noun",
-        "rar": "common",
-        "def": "The grain plant maize; here, young corn growing in fields.",
-        "zh": "玉米",
-        "ex": "or seen sprouted corn",
-        "parts": "In American English corn means maize. Sprouted corn has just begun to grow.",
-        "ladder": [
-          "maize",
-          "grain plant",
-          "field crop",
-          "corn"
-        ]
-      },
-      "betters": {
-        "word": "betters",
-        "pos": "noun",
-        "rar": "common",
-        "def": "People above you in age, rank, or wisdom; elders.",
-        "zh": "长辈，上级",
-        "ex": "but have learned to wait till their betters are ready",
-        "parts": "better = superior. Your betters are those wiser or older than you.",
-        "ladder": [
-          "elders",
-          "older wiser ones",
-          "seniors",
-          "betters"
-        ]
-      },
-      "jolly": {
-        "word": "jolly",
-        "pos": "adjective",
-        "rar": "common",
-        "def": "Cheerful and happy.",
-        "zh": "愉快的，开朗的",
-        "ex": "becomes quite jolly",
-        "parts": "jolly = full of good cheer, like a jolly laugh.",
-        "ladder": [
-          "happy",
-          "cheerful",
-          "good-humored",
-          "jolly"
-        ]
-      },
-      "hammer": {
-        "word": "hammer away",
-        "pos": "verb phrase",
-        "rar": "common",
-        "def": "To keep working hard at something, again and again.",
-        "zh": "不停地敲打（比喻：苦练）",
-        "ex": "He has hammered away at drill",
-        "parts": "hammer = a tool that hits. Hammering away = repeated hard work.",
-        "ladder": [
-          "work hard",
-          "keep at it",
-          "practice hard",
-          "hammer away"
-        ]
-      },
-      "command": {
-        "word": "command",
-        "pos": "noun",
-        "rar": "common",
-        "def": "An order given to a group to obey.",
-        "zh": "命令，号令",
-        "ex": "all the signals and words of command in use",
-        "parts": "command = an order everyone must follow at once.",
-        "ladder": [
-          "order",
-          "direct order",
-          "word of order",
-          "command"
-        ]
-      },
-      "chieftain": {
-        "word": "chieftain",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "The leader of a clan or group.",
-        "zh": "首领，酋长",
-        "ex": "the old chieftain would cry in crow",
-        "parts": "chief + -tain (little suffix of rank). A chieftain leads a tribe.",
-        "ladder": [
-          "leader",
-          "group chief",
-          "clan leader",
-          "chieftain"
-        ]
-      },
-      "clamor": {
-        "word": "clamor",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "A loud, confused noise of many voices.",
-        "zh": "喧哗，吵闹声",
-        "ex": "answer with a great clamor",
-        "parts": "clamor = many crows shouting at once.",
-        "ladder": [
-          "loud noise",
-          "great noise",
-          "shouting together",
-          "clamor"
-        ]
-      },
-      "dense": {
-        "word": "dense",
-        "pos": "adjective",
-        "rar": "rare",
-        "def": "Packed closely together with little space between.",
-        "zh": "密集的",
-        "ex": "they all massed into a dense black flock",
-        "parts": "dense = thick-packed, like a dense forest.",
-        "ladder": [
-          "thick",
-          "packed close",
-          "solidly packed",
-          "dense"
+          "worn away",
+          "washed away",
+          "worn down by water",
+          "erode"
         ]
       }
     },
     "bg": {
-      "crowworld-bg": {
-        "h": "What is a “crow of the world”?",
-        "p": "Seton does not mean a crow that has flown around the earth. He means a crow that knows its own world: where food is plentiful, where danger hides, and how the flock works. Silverspot is called that because he can lead the whole band.",
-        "q": "what does crow of the world mean Seton Silverspot"
+      "soda": {
+        "h": "Why compare lake water to soda?",
+        "p": "A sealed soda bottle holds carbon dioxide gas dissolved in the water under pressure. Open the bottle and pressure drops, so the gas rushes out as fizz. The article says deep lake water works the same way: it holds dissolved carbon dioxide and fizzes when pressure falls.",
+        "q": "why does soda fizz when opened pressure explained for kids"
       },
-      "moulting": {
-        "h": "What is moulting?",
-        "p": "Moulting is when a bird sheds its old feathers and grows new ones. While the old feathers fall out, the bird feels cross and weak, like a kid with a bad cold. When the new feathers are in, the bird looks handsome again and feels better.",
-        "q": "what is moulting in birds explained for kids"
+      "hydrophone-bg": {
+        "h": "What is a hydrophone?",
+        "p": "A hydrophone is an underwater microphone. Scientists lower it into a lake or the sea to listen. Bubbles ring as they form, and each bubble’s size sets its note, so scientists can hear bubbles they cannot see.",
+        "q": "what is a hydrophone underwater microphone explained"
       },
-      "counting": {
-        "h": "Can crows really count?",
-        "p": "Seton says young crows can count up to six, and Silverspot nearly to thirty. He means the crows can tell numbers apart — for example, how many hunters or how many eggs are in a nest — the way you can tell at a glance whether there are three cookies or six.",
-        "q": "can crows count numbers explained for kids"
+      "explosion-geo": {
+        "h": "What is a hydrothermal explosion?",
+        "p": "Hot underground water can flash to steam or release gas so suddenly that it blasts rock and water outward. The article stresses these lake events are rare, have never been watched as they happened, and are not volcano eruptions. Small ones still happen every few years.",
+        "q": "what is a hydrothermal explosion explained for kids"
       }
     },
     "secs": [
       {
-        "id": "gathering",
-        "t": "The gathering in the pine woods",
+        "id": "hidden-heat",
+        "t": "Calm water, hot floor",
         "paras": [
           0,
-          1
-        ],
-        "look": "Where do the crows meet, and why does the place have to be both safe and a school?",
-        "logic": {
-          "q": "Why does Seton call the pine woods both a fortress and a college?",
-          "o": [
-            "Because the crows build a fort there and sleep in a college building",
-            "Because the woods keep the young crows safe and teach them at the same time",
-            "Because the woods are the biggest and oldest trees in the region"
-          ],
-          "a": 1,
-          "why": "Seton says the woods are “at once their fortress and college.” A fortress keeps enemies out; a college teaches. Lines right after say the young find safety there and “begin their schooling.” The two jobs happen in the same place."
-        },
-        "keys": [
-          [
-            "Silverspot is a successful, known leader of the flock",
-            "silverspot|leader|chief|successful"
-          ],
-          [
-            "At the end of June the young crows are brought to the pine woods",
-            "june|pine woods|brought|parents"
-          ],
-          [
-            "The woods are both safety and schooling",
-            "fortress and college|safe|safety|schooling|school"
-          ],
-          [
-            "In crow life even a small failure can mean death",
-            "death|fail|mean death"
-          ]
-        ],
-        "model": "Silverspot, a successful crow, is the flock’s known leader. In late June the parents bring the young crows to the pine woods, which is at once their fortress and college. There the young are safe and begin schooling, where even one failure can mean death."
-      },
-      {
-        "id": "school",
-        "t": "How the young learn to be crows of the world",
-        "paras": [
+          1,
           2,
-          3,
-          4
+          3
         ],
-        "look": "What do the young crows learn, day by day, and what must they still wait to learn?",
+        "look": "What lies under the calm lake, and how hot and deep is it?",
         "logic": {
-          "q": "What is the main job of the first week or two after the young crows arrive?",
+          "q": "Why does the water at 174°C not boil?",
           "o": [
-            "Egg-hunting and tasting new foods",
-            "Getting to know every other crow in the band personally",
-            "Practising the seven flight signals"
+            "Because the vent is sealed shut by rock",
+            "Because the weight of the lake above presses down and lifts the boiling point to about 180°C",
+            "Because cold lake water keeps mixing in and cooling it"
           ],
           "a": 1,
-          "why": "Seton says the first week or two “is spent … in getting acquainted, for each crow must know personally all the others in the band.” The flight signals come much later, and egg-hunting is explicitly “not the season” yet."
+          "why": "The article gives the mechanism directly: ‘the weight of the lake above raises the boiling point to about 180 °C.’ At 120 m down, pressure is high, so 174°C water stays liquid. That pressure is the key to the soda-bottle idea later."
         },
         "keys": [
           [
-            "Young crows spend the first weeks getting to know each other",
-            "know|acquainted|personally|band"
+            "A mic deep in the lake heard CO2 bubbles at hot vents",
+            "microphone|mic|recorded|bubbles|vents"
           ],
           [
-            "Moulting old crows drill the young, who dislike the scolding",
-            "moult|drill|scold|nag|irritabl"
+            "Under calm blue water lie 250+ vents in the caldera",
+            "250|vents|caldera|north basin|west thumb"
           ],
           [
-            "By September the young know drill, dangers, and counting",
-            "september|count|six|thirty|gun|trap|sentry"
-          ],
-          [
-            "They still do not know egg-hunting, clams, or travel",
-            "\\b(not yet|have not|do not|never|no)\\b.{0,30}\\b(egg|clam|travel)\\b"
+            "Deep Hole is 120 m down; hottest vent 174°C without boiling",
+            "120|174|deep hole|boil|180"
           ]
         ],
-        "model": "First the young crows get to know every crow in the band. Then, in moulting season, the cross old crows drill them each morning. By September they know drill, sentry duty, guns, traps and counting to six — but not yet egg-hunting, clams or travel."
+        "model": "A microphone deep in Yellowstone Lake recorded carbon dioxide bubbles at hot vents. Beneath calm blue water lie over 250 vents in the caldera. In the Deep Hole, 120 m down, the hottest vent reaches 174°C without boiling, because the lake’s weight lifts the boiling point."
       },
       {
-        "id": "soften",
-        "t": "The teachers grow kind again",
+        "id": "soda-bottle",
+        "t": "Water full of gas, ready to fizz",
         "paras": [
-          5,
-          6
+          4,
+          5
         ],
-        "look": "How can the same strict teacher become loved — and what has he taught by then?",
+        "look": "Where does the gas come from, where does it hide, and how can listening find it?",
         "logic": {
-          "q": "Why does Silverspot become jolly in September?",
+          "q": "How does the article argue the heard bubbles are carbon dioxide, not steam?",
           "o": [
-            "Because the young crows finally obey every order without question",
-            "Because his moult is over, his health is good, and his temper has improved",
-            "Because he has finished teaching and no longer needs to work"
+            "Steam bubbles are too big to ring like bells",
+            "Steam bubbles would quickly condense back to water in the cold lake, so lasting bubbles must be carbon dioxide",
+            "Hydrophones can only record carbon dioxide sounds"
           ],
           "a": 1,
-          "why": "Seton links the change to the body: “Their moulting is over. They are now in full feather again… Their health is again good, and with it their tempers are improved. Even old Silverspot… becomes quite jolly.” The paragraph before the signals then says he has taught them all the commands."
+          "why": "The article eliminates steam explicitly: steam bubbles ‘would quickly condense in the cold water,’ while the carbon dioxide stays dissolved until pressure drops. The bubble identity follows from what can survive, not from the microphone."
         },
         "keys": [
           [
-            "In September the old crows’ moult is over and they are proud again",
-            "moult.*over|full feather|proud|handsome"
+            "Steam carries gases into cold mud; most CO2 stays dissolved",
+            "steam|condens|dissolv|sediment"
           ],
           [
-            "Good health improves their tempers; Silverspot becomes cheerful",
-            "health|temper|jolly|cheerful|love"
+            "Saturated water fizzes like sealed soda on a pressure drop",
+            "saturat|soda|fizz|pressure drop"
           ],
           [
-            "Silverspot has taught all the signals and orders",
-            "signal|command|drill|taught|hammer"
+            "Bubbles ring at a pitch set by size; hydrophones listen for them",
+            "ring|pitch|bell|hydrophone"
           ]
         ],
-        "model": "In September the old crows’ moult is over. In full new feathers and good health, their tempers improve. Even strict Silverspot becomes jolly, and the young, who learned to respect him, begin to love him. He has taught them every signal and order."
+        "model": "Steam from deeper water carries carbon dioxide and hydrogen sulfide into cold lake mud. The steam condenses, but most carbon dioxide stays dissolved, leaving water saturated like sealed soda. Bubbles ring at a pitch set by size, so hydrophones can listen for them."
       },
       {
-        "id": "signals",
-        "t": "Seven signals at dawn",
+        "id": "one-night",
+        "t": "One night of pings",
         "paras": [
+          6,
           7,
-          8,
+          8
+        ],
+        "look": "What did one night of listening prove — and what did it not prove?",
+        "logic": {
+          "q": "What is the strongest thing the one-night recording actually shows?",
+          "o": [
+            "That a big explosion is coming soon",
+            "That tiny pressure drops can pull dissolved carbon dioxide out as bubbles, so a bigger sudden drop could do far more",
+            "That earthquakes definitely cause the Deep Hole bubbles"
+          ],
+          "a": 1,
+          "why": "The pings follow tiny pressure pulses within a second, and bubbles form as pressure falls fastest. The article then reasons carefully: if tiny drops free gas, a larger sudden drop ‘could release far more.’ It says could — it does not claim an explosion is coming."
+        },
+        "keys": [
+          [
+            "Hydrophone at 115 m heard 66 pings in three hours",
+            "115|66|ping|13 hours|hydrophone"
+          ],
+          [
+            "Most pings followed tiny pressure pulses within a second",
+            "70%|pulse|second|preced"
+          ],
+          [
+            "Tiny drops free gas; a bigger sudden drop could explode",
+            "tiny|drop|earthquake|could|explosion"
+          ]
+        ],
+        "model": "At 115 m the hydrophone heard 66 bubble pings in three hours, then sudden stop. Over 70% followed a tiny pressure pulse within a second, as pressure fell fastest. Tiny drops freed gas like opening soda — so a larger sudden drop could release far more."
+      },
+      {
+        "id": "past-and-present",
+        "t": "Old craters, no blast coming",
+        "paras": [
           9,
           10,
           11,
-          12,
-          13
+          12
         ],
-        "look": "Read the seven cries in order. What job does each word do, and why seven tiny paragraphs?",
+        "look": "What does the lake floor remember, and what is happening now?",
         "logic": {
-          "q": "Why does Seton give each signal its own tiny paragraph instead of one list?",
+          "q": "Why are the giant Mary Bay and Elliott’s craters different from the small Deep Hole pits?",
           "o": [
-            "Because he forgot the order and had to add them one by one",
-            "To slow the reader down so each cry and its instant answer can be pictured as a separate drill beat",
-            "Because the paragraphs were cut from different chapters"
+            "They are much older, so their deposits have faded",
+            "Hot liquid water flashed to steam there — far stronger than gas expanding",
+            "They sit deeper, where pressure is higher"
           ],
           "a": 1,
-          "why": "Each paragraph is one cry plus the flock’s instant reply: ‘Company I!’ — answer; ‘Fly!’ — straight forward; ‘Mount!’ — upward. Read one by one, you hear the dawn drill as Silverspot’s class experiences it: call, move, call, move."
+          "why": "The article separates the two histories: small pits likely came from steam and gas expanding, while ‘in both’ giant craters ‘hot liquid water flashed to steam, a far more energetic process than gas expansion.’ Age and depth are not the stated cause; the mechanism is."
         },
         "keys": [
           [
-            "Silverspot cries the signals in crow and the flock answers at once",
-            "company i|fly|mount|bunch|scatter|form line|descend|answer|cry"
+            "Lake floor pits and mud cores record explosions over 6,500 years",
+            "pit|core|6,500|1860|debris"
           ],
           [
-            "The signals move the flock forward, up, together, apart, in line, down",
-            "forward|upward|massed|spread|line|dropped|ground"
+            "Giant craters formed by water flashing to steam after quakes",
+            "mary bay|elliott|13,000|8,000|flashed|steam"
+          ],
+          [
+            "No big explosion is coming; small blasts still happen",
+            "no sign|rare|observed|biscuit|2024"
+          ],
+          [
+            "Longer listening with land stations could show how the system breathes",
+            "longer|breath|mud volcano|waterline|recordings"
           ]
         ],
-        "model": "At dawn Silverspot cries ‘Company I!’ and the squad answers. ‘Fly!’ sends them straight forward; ‘Mount!’ upward; ‘Bunch!’ into a dense flock; ‘Scatter!’ apart; ‘Form line!’ into a line; ‘Descend!’ nearly to the ground."
+        "model": "Pits and mud cores record small explosions over 6,500 years, the newest about 1860. Giant Mary Bay and Elliott’s craters formed when hot water flashed to steam after earthquakes. There is no sign a big blast is coming, but longer listening could show how the system breathes."
       }
     ],
     "struct": {
       "0": [
         [
-          "Setup",
-          "Silverspot was a crow of the world."
+          "Hook",
+          "An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents."
         ],
         [
-          "Claim",
-          "He was truly a successful crow."
-        ],
-        [
-          "Place",
-          "He lived in a region that, though full of dangers, abounded with food."
-        ],
-        [
-          "Result",
-          "In the old, unrepaired nest he raised a brood each year with his wife, whom, by the way, I never could distinguish, and when the crows again gathered together he was their acknowledged chief."
+          "Question",
+          "Could this be a clue about how some hydrothermal explosions begin?"
         ]
       ],
       "1": [
         [
-          "Time + scene",
-          "The reassembling takes place about the end of June--the young crows with their bob-tails, soft wings, and falsetto voices are brought by their parents, whom they nearly equal in size, and introduced to society at the old pine woods, a woods that is {at once} their fortress and college."
+          "Credit",
+          "Yellowstone Caldera Chronicles is a weekly column written by scientists and collaborators of the Yellowstone Volcano Observatory."
         ],
         [
-          "Safety + school",
-          "Here they find security in numbers and in lofty yet sheltered perches, and here they begin their schooling and are taught all the secrets of success in crow life, and in crow life the least failure does not simply mean begin again."
-        ],
-        [
-          "Punchline",
-          "It means death."
+          "Byline",
+          "This week's contribution is from Jennifer Lewicki, Research Geologist with the USGS California Volcano Observatory."
         ]
       ],
       "2": [
         [
-          "Getting acquainted",
-          "The first week or two after their arrival is spent by the young ones in getting acquainted, for each crow must know personally all the others in the band."
+          "Surface",
+          "Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water."
         ],
         [
-          "Parents rest",
-          "Their parents {meanwhile} have time to rest a little after the work of raising them, for now the youngsters are able to feed themselves and roost on a branch in a row, just like big folks."
+          "Hidden heat",
+          "Beneath it lies one of Yellowstone’s most vigorous hydrothermal areas , with more than 250 vents mapped on the lake floor, mostly in the northern basin and West Thumb, both inside the Yellowstone Caldera."
+        ],
+        [
+          "Heard gas",
+          "These vents release not just hot water {but} gas, and scientists have found that the gas can be heard ."
+        ],
+        [
+          "Question",
+          "Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started."
         ]
       ],
       "3": [
         [
-          "Time",
-          "In a week or two the moulting season comes."
+          "Deep Hole",
+          "The most energetic vents lie in the Deep Hole, just east of Stevenson Island."
         ],
         [
-          "Drill begins",
-          "At this time the old crows are usually irritable and nervous, but it does not stop them from beginning to drill the youngsters, who, of course, do not much enjoy the punishment and nagging they get so soon after they have been mamma's own darlings."
+          "Depth",
+          "At about 120 m (400 ft), it is the deepest part of the lake."
         ],
         [
-          "For their good",
-          "But it is all for their good, as the old lady said when she skinned the eels, and old Silverspot is an excellent teacher."
+          "Robot survey",
+          "In 2016–2018, the Hydrothermal Dynamics of Yellowstone Lake (HD-YLAKE) project explored the area with a remotely operated vehicle."
         ],
         [
-          "Speech",
-          "Sometimes he seems to make a speech to them."
+          "Record heat",
+          "The hottest vent measured 174 °C (345 °F), the hottest yet found in any lake in the world."
         ],
         [
-          "Guess",
-          "What he says I cannot guess, but judging by the way they receive it, it must be extremely witty."
-        ],
-        [
-          "Morning drill",
-          "Each morning there is a company drill, for the young ones naturally drop into two or three squads according to their age and strength."
-        ],
-        [
-          "Rest of day",
-          "The rest of the day they forage with their parents."
+          "No boiling",
+          "The water doesn’t boil {because} the weight of the lake above raises the boiling point to about 180 °C (356 °F)."
         ]
       ],
       "4": [
         [
-          "Time",
-          "When at length September comes we find a great change."
+          "Steam feed",
+          "The vents are fed mostly by steam boiling off deeper hydrothermal water ."
         ],
         [
-          "Change",
-          "The rabble of silly little crows have begun to learn sense."
+          "Gases carried",
+          "The steam carries carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)."
         ],
         [
-          "Eyes",
-          "The delicate blue iris of their eyes, the sign of a fool-crow, has given place to the dark brown eye of the old stager."
+          "Cooling + dissolved",
+          "As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved."
         ],
         [
-          "Drill + guard",
-          "They know their drill now and have learned sentry duty."
+          "Saturated",
+          "The resulting fluids are saturated with CO 2 ."
         ],
         [
-          "Lessons",
-          "They have been taught guns and traps and taken a special course in wireworms and green-corn."
+          "Soda fizz",
+          "{Like} an unopened bottle of soda, they are primed to fizz with only a small drop in pressure."
         ],
         [
-          "People",
-          "They know that a fat old farmer's wife is much less dangerous, though so much larger, than her fifteen-year-old son, and they can tell the boy from his sister."
-        ],
-        [
-          "Count",
-          "They know that an umbrella is not a gun, and they can count up to six, which is fair for young crows, though Silverspot can go up nearly to thirty."
-        ],
-        [
-          "Smell + pride",
-          "They know the smell of gunpowder and the south side of a hemlock-tree, and begin to plume themselves upon being crows of the world."
-        ],
-        [
-          "Habit",
-          "They always fold their wings three times after alighting, to be sure that it is neatly done."
-        ],
-        [
-          "Fox + pests",
-          "They know how to worry a fox into giving up half his dinner, and also that when the kingbird or the purple martin assails them they must dash into a bush, for it is as impossible to fight the little pests as it is for the fat apple-woman to catch the small boys who have raided her basket."
-        ],
-        [
-          "Not yet",
-          "All these things do the young crows know; but they have taken no lessons in egg-hunting yet, for it is not the season."
-        ],
-        [
-          "Still missing",
-          "They are unacquainted with clams, and have never tasted horses' eyes, or seen sprouted corn, and they don't know a thing about travel, the greatest educator of all."
-        ],
-        [
-          "Wait",
-          "They did not think of that two months ago, and since then they have thought of it, but have learned to wait till their betters are ready."
+          "Bubble guess",
+          "Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water."
         ]
       ],
       "5": [
         [
-          "Change",
-          "September sees a great change in the old crows, {too}, Their moulting is over."
+          "Bubbles sing",
+          "Gas bubbles make {so}und."
         ],
         [
-          "Full feather",
-          "They are now in full feather again and proud of their handsome coats."
+          "Tiny bell",
+          "As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell."
         ],
         [
-          "Health + mood",
-          "Their health is again good, and with it their tempers are improved."
-        ],
-        [
-          "Love",
-          "Even old Silverspot, the strict teacher, becomes quite jolly, and the youngsters, who have long ago learned to respect him, begin really to love him."
+          "Hydrophone trick",
+          "Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes, {so} HD-YLAKE researchers tried the approach in Yellowstone Lake."
         ]
       ],
       "6": [
         [
-          "Summary",
-          "He has hammered away at drill, teaching them all the signals and words of command in use, and {now} it is a pleasure to see them in the early morning."
+          "One night setup",
+          "One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight."
+        ],
+        [
+          "66 pings",
+          "For about three hours that evening, it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor."
+        ],
+        [
+          "Bubble size",
+          "The bubbles were roughly 3 to 7 cm (1 to 3 in) across."
+        ],
+        [
+          "Sudden stop",
+          "{Then} the activity stopped as suddenly as it began."
         ]
       ],
       "7": [
         [
-          "Call + answer",
-          "{'Company I!'} the old chieftain would cry in crow, and Company I would answer with a great clamor."
+          "Before the bubbles",
+          "More telling was what came just before the bubbles."
+        ],
+        [
+          "70% pulse",
+          "More than 70% of the pings were preceded, within about a second, by a very small pressure pulse, likely caused by turbulence in hot fluid rising through the sediments."
+        ],
+        [
+          "Fastest fall",
+          "The bubbles tended to form just as pressure was dropping fastest."
+        ],
+        [
+          "Soda crack",
+          "Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle."
+        ],
+        [
+          "Seed bubbles",
+          "This works {only if} the fluid already holds microscopic bubbles to act as seeds."
+        ],
+        [
+          "Study credit",
+          "The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 ."
         ]
       ],
       "8": [
         [
-          "Signal + move",
-          "{'Fly!'} and himself leading them, they would all fly straight forward."
+          "Little gas",
+          "The bubbles carried very little gas."
+        ],
+        [
+          "Stays dissolved",
+          "Most of the CO 2 leaving the Deep Hole stays dissolved and mixes quietly into the lake."
+        ],
+        [
+          "Small push",
+          "But the bubbles show that these fluids need only a slight nudge to release their gas."
+        ],
+        [
+          "Big-drop worry",
+          "{If} tiny changes in pressure can release CO 2 , a larger, sudden drop, such as from an earthquake, could release far more and produce a hydrothermal explosion ."
         ]
       ],
       "9": [
         [
-          "Signal + move",
-          "{'Mount!'} and straight upward they turned in a moment."
+          "Floor evidence",
+          "The lake floor suggests this has happened."
+        ],
+        [
+          "Pits + cores",
+          "The Deep Hole sits among dozens of crater-like pits, and nearby sediment cores hold debris from several small explosions over the past 6,500 years, the youngest from about 1860."
+        ],
+        [
+          "Blown by gas",
+          "These were probably driven by sudden expansion of steam and gas."
         ]
       ],
       "10": [
         [
-          "Signal + move",
-          "{'Bunch!'} and they all massed into a dense black flock."
+          "Different way",
+          "The lake’s giant craters formed differently."
+        ],
+        [
+          "Mary Bay",
+          "Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , {possibly} after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft)."
+        ],
+        [
+          "Elliott's",
+          "Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome."
+        ],
+        [
+          "Steam flash",
+          "In both, hot liquid water flashed to steam, a far more energetic process than gas expansion."
         ]
       ],
       "11": [
         [
-          "Signal + move",
-          "{'Scatter!'} and they spread out like leaves before the wind."
+          "No sign coming",
+          "There is no sign that a large explosion is coming in Yellowstone Lake."
+        ],
+        [
+          "Rare + unrelated",
+          "Such events are rare, none have ever been observed, and they are unrelated to volcanic eruptions."
+        ],
+        [
+          "Small blasts do happen",
+          "Smaller hydrothermal explosions happen in Yellowstone every few years, {however}, as the July 2024 explosion at Biscuit Basin reminded us."
         ]
       ],
       "12": [
         [
-          "Signal + move",
-          "{'Form line!'} and they strung out into the long line of ordinary flight."
-        ]
-      ],
-      "13": [
+          "One night only",
+          "The Deep Hole experiment lasted only one night."
+        ],
         [
-          "Signal + move",
-          "{'Descend!'} and they all dropped nearly to the ground."
+          "Still proved listening",
+          "{Still}, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface."
+        ],
+        [
+          "What longer listening adds",
+          "Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves ."
+        ],
+        [
+          "Breathing system",
+          "Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline."
         ]
       ]
     },
     "gsent": {
       "0": [
-        "Silverspot was a top crow who knew how to live.",
-        "He was truly a successful crow.",
-        "He lived where food was plentiful, even though danger was close.",
-        "Each year he and his wife raised babies in the same old nest, and when the crows met again he was their known leader."
+        "A microphone placed deep in Yellowstone Lake recorded carbon dioxide bubbles forming at hot vents.",
+        "Could that be a clue to how some hot-water explosions start?"
       ],
       "1": [
-        "At the end of June the crows meet again. Parents bring their young crows, whose short tails and soft wings and squeaky voices show how new they are, even though they are nearly as big as their parents, to the old pine woods, a place that is both their safe shelter and their school.",
-        "Here they find safety in numbers and in high safe branches, and here they begin school and learn all the secrets of success in crow life, where even the smallest failure does not just mean start again.",
-        "It means death."
+        "Yellowstone Caldera Chronicles is a weekly story by volcano scientists and partners.",
+        "This week's piece is by Jennifer Lewicki, a USGS volcano scientist."
       ],
       "2": [
-        "The first week or two after they come is spent getting to know each other, because every crow must know every other crow in the band face to face.",
-        "Their parents meanwhile rest a little after raising them, because now the young can find their own food and sleep in a row on a branch, just like grown-ups."
+        "Visitors on the shore see what looks like cold blue water.",
+        "Below lies one of Yellowstone's most active hot-water areas, with over 250 vents on the floor, mostly in the north basin and West Thumb inside the caldera.",
+        "The vents let out hot water and gas, and scientists have found the gas can be heard.",
+        "Listening may clue how some lake-floor explosions start."
       ],
       "3": [
-        "In a week or two the shedding season comes.",
-        "At this time the old crows are usually cross and jumpy, but they still begin to train the young, who do not enjoy the scolding they get so soon after being darlings.",
-        "But it is all for their good, and Silverspot is a first-rate teacher.",
-        "Sometimes he seems to make a speech to them.",
-        "What he says I cannot guess, but by how they take it, it must be very funny.",
-        "Each morning there is a group drill, because the young naturally split into two or three small groups by age and strength.",
-        "The rest of the day they hunt for food with their parents."
+        "The strongest vents are in the Deep Hole, just east of Stevenson Island.",
+        "At about 120 m down, it is the lake's deepest spot.",
+        "From 2016 to 2018 a lake team explored it with a robot submarine.",
+        "The hottest vent was 174°C, the hottest ever found in a lake.",
+        "The water does not boil because the lake above presses down and lifts the boiling point to about 180°C."
       ],
       "4": [
-        "When September comes we find a great change.",
-        "The noisy group of silly little crows have begun to learn sense.",
-        "The pale blue part of their eyes, the sign of a silly young crow, has given way to the dark brown eye of the old expert.",
-        "They know their drill now and have learned watch duty.",
-        "They have been taught about guns and traps and have taken special lessons on wireworms and green corn.",
-        "They know a fat old farmer’s wife is much less dangerous, though much bigger, than her fifteen-year-old son, and they can tell the boy from his sister.",
-        "They know an umbrella is not a gun, and they can count up to six, which is fair for young crows, though Silverspot can count nearly to thirty.",
-        "They know the smell of gunpowder and the south side of a hemlock tree, and begin to feel proud of being crows of the world.",
-        "They always fold their wings three times after landing, to be sure it is done neatly.",
-        "They know how to nag a fox into giving up half its dinner, and also that when a kingbird or a purple martin attacks them they must dash into a bush, because fighting the little pests is as hopeless as it is for the fat apple-woman to catch the small boys who stole from her basket.",
-        "All these things the young crows know, but they have not yet learned egg-hunting, because it is not the season.",
-        "They do not know clams yet, have never tasted horses’ eyes or seen sprouted corn, and know nothing at all about travel, the best teacher of all.",
-        "They did not think of that two months ago, and since then they have thought of it, but have learned to wait until the older birds are ready."
+        "The vents are fed mostly by steam boiling off deeper hot water.",
+        "The steam carries carbon dioxide gas and hydrogen sulfide gas.",
+        "As it rises into cold mud at the bottom, the steam condenses, but much carbon dioxide stays dissolved.",
+        "The water that forms is saturated with carbon dioxide.",
+        "Like a sealed soda bottle, they are ready to fizz if pressure drops a little.",
+        "Bubbles that form are almost surely carbon dioxide, because steam bubbles would vanish fast in cold water."
       ],
       "5": [
-        "September also brings a great change in the old crows: their shedding is over.",
-        "They are now in full new feathers again and proud of their handsome coats.",
-        "Their health is good again, and with it their moods are better.",
-        "Even Silverspot, the strict teacher, becomes quite cheerful, and the young ones, who long ago learned to respect him, begin really to love him."
+        "Gas bubbles make sound.",
+        "As a bubble forms it rings briefly at a note set by its size, like a tiny bell.",
+        "Underwater mics, or hydrophones, already track leaking gas in volcano lakes, so the lake team tried it here."
       ],
       "6": [
-        "He has worked hard at the drill, teaching them all the signals and orders in use, and now it is a pleasure to see them in the early morning."
+        "One August evening the team set a hydrophone on the Deep Hole floor about 115 m down, some 100 m from the vents, and recorded overnight for 13 hours.",
+        "For about three hours it heard 66 clear pings from carbon dioxide bubbles forming near the floor.",
+        "The bubbles were about 3 to 7 cm across.",
+        "Then the activity stopped as suddenly as it began."
       ],
       "7": [
-        "Silverspot cries ‘Company I!’ in crow language, and the squad answers with a great loud noise."
+        "Even more telling was what came just before the bubbles.",
+        "Over 70% of the pings came within about a second of a very small pressure pulse, likely stirred up by hot fluid rising through the mud.",
+        "The bubbles tended to form just as pressure was dropping fastest.",
+        "Tiny brief pressure drops pulled carbon dioxide out of solution, like cracking open a soda bottle.",
+        "This works only if the fluid already holds microscopic bubbles to act as seeds.",
+        "The study, by Caudron, Vandemeulebrouck and Sohn, came out in Communications Earth & Environment in 2022."
       ],
       "8": [
-        "‘Fly!’ and he himself leading them, they all flew straight ahead."
+        "The bubbles carried very little gas.",
+        "Most carbon dioxide leaving the Deep Hole stays dissolved and mixes quietly into the lake.",
+        "But the bubbles show these fluids need only a slight push to release their gas.",
+        "If tiny pressure changes can release carbon dioxide, a larger sudden drop, such as from an earthquake, could release far more and produce a hot-water explosion."
       ],
       "9": [
-        "‘Mount!’ and straight up they turned in a moment."
+        "The lake floor suggests this has happened.",
+        "The Deep Hole sits among dozens of crater-like pits, and nearby mud cores hold remains of several small explosions over 6,500 years, the newest about 1860.",
+        "These were probably driven by sudden expansion of steam and gas."
       ],
       "10": [
-        "‘Bunch!’ and they all packed into a thick black group."
+        "The giant craters formed in a different way.",
+        "Mary Bay, about 2.5 km across, formed about 13,000 years ago, possibly after an earthquake and tsunami cut the outlet and dropped the lake level about 14 m.",
+        "Elliott's Crater formed about 8,000 years ago and likely began when a quake burst a gas-filled dome.",
+        "In both, hot liquid water flashed to steam, far stronger than gas expanding."
       ],
       "11": [
-        "‘Scatter!’ and they spread out like leaves in the wind."
+        "There is no sign a large explosion is coming in Yellowstone Lake.",
+        "Such big events are rare, none has ever been seen, and they are not volcano eruptions.",
+        "Smaller hot-water explosions do happen every few years, as the July 2024 Biscuit Basin blast reminded us."
       ],
       "12": [
-        "‘Form line!’ and they spread into the long line of normal flight."
-      ],
-      "13": [
-        "‘Descend!’ and they all dropped nearly to the ground."
+        "The Deep Hole test lasted only one night.",
+        "Still, it proved a hydrophone can hear gas coming out of solution as pressure changes far below the surface.",
+        "Longer listening could show how often bursts happen and whether they answer to quakes, lake levels or wind waves.",
+        "Paired with land gas stations at Mud Volcano, such listening could show how the hot system breathes, above and below the waterline."
       ]
     },
     "role": {
       "0": [
         "hook",
-        "introduces Silverspot: an old, successful chief with a nest and a flock"
+        "a microphone hears bubbles deep in the lake — could that clue explosions?"
       ],
       "1": [
         "background",
-        "the yearly gathering in the pine woods; safety and school in one place"
+        "credit: a weekly volcano-science column this week by Jennifer Lewicki"
       ],
       "2": [
-        "example",
-        "the first weeks: knowing each crow, while parents rest"
+        "background",
+        "calm surface, 250+ hot vents below; gas can be heard"
       ],
       "3": [
-        "method",
-        "how schooling works: moulting, drill, speeches, morning squads"
+        "evidence",
+        "Deep Hole depths and temperatures; why 174°C water does not boil"
       ],
       "4": [
-        "evidence",
-        "September inventory: eyes, drill, dangers, counting — and what is still missing"
+        "reason",
+        "steam carries gases; condensate saturates like sealed soda"
       ],
       "5": [
-        "contrast",
-        "the teachers change too: health, temper, and love after respect"
+        "method",
+        "bubbles ring like bells; hydrophones listen, so the team listens"
       ],
       "6": [
-        "conclusion",
-        "the drill is finished; now watch the dawn signals"
+        "evidence",
+        "one August night: 66 pings in three hours, then sudden stop"
       ],
       "7": [
-        "example",
-        "signal one: Company I answers with a great noise"
+        "finding",
+        "pings follow tiny pressure pulses; drops free gas with seed bubbles"
       ],
       "8": [
-        "example",
-        "signal two: Fly — straight forward"
+        "predict",
+        "tiny drops free gas, so a big sudden drop could explode"
       ],
       "9": [
-        "example",
-        "signal three: Mount — straight upward"
+        "evidence",
+        "pits and mud cores remember small explosions over millennia"
       ],
       "10": [
-        "example",
-        "signal four: Bunch — into a dense flock"
+        "contrast",
+        "giant craters took steam flashing, a stronger mechanism"
       ],
       "11": [
-        "example",
-        "signal five: Scatter — like leaves in the wind"
+        "conclusion",
+        "no big blast coming; small blasts still happen every few years"
       ],
       "12": [
-        "example",
-        "signal six: Form line — into ordinary flight"
-      ],
-      "13": [
-        "ending",
-        "signal seven: Descend — nearly to the ground; the lesson ends in motion"
+        "conclusion",
+        "one night proved listening works; longer listening is the next step"
       ]
     },
     "xray": {
-      "signal": {
-        "name": "Call, then instant answer",
+      "fizzchain": {
+        "name": "Tiny drop, then fizz",
         "chunks": [
           [
-            "'Fly!'",
-            "the call",
-            0
-          ],
-          [
-            " and himself leading them,",
-            "who goes first",
+            "Tiny, momentary pressure drops were enough to pull CO 2 out of solution,",
+            "the nudge",
             2
           ],
           [
-            " they would all fly straight forward.",
-            "the flock answers",
-            3
+            " like cracking open a soda bottle.",
+            "soda picture",
+            1
           ]
         ],
-        "pattern": "‘Word!’ — and the whole group does it at once.",
-        "tip": "Each drill paragraph is two beats: a one-word cry, then the flock’s instant move. Read cry-then-move seven times and you feel the drill, not just a list of words.",
-        "try": "'Fly!' and they",
-        "check": "^'.+!'.*"
+        "pattern": "Tiny ___ drop pulls ___ out, like ___.",
+        "tip": "The writers explain pressure with a soda bottle you already know. If you understand why opening soda fizzes, you understand how a pressure drop frees gas in the lake.",
+        "try": "Tiny pressure drops pulled CO 2 out,",
+        "check": "\\bpressure drops?\\b.+\\b(like|pull)"
       },
-      "atford": {
-        "name": "At once A and B",
+      "stillshowed": {
+        "name": "Still, it showed…",
         "chunks": [
           [
-            "a woods that is ",
-            "the place",
-            1
+            "Still, it showed that a hydrophone can detect gas coming out of solution",
+            "the limit first: one night only",
+            4
           ],
           [
-            "at once their fortress and college.",
-            "safe AND school",
-            3
+            " due to pressure changes deep beneath the lake surface.",
+            "what it proved",
+            1
           ]
         ],
-        "pattern": "___ at once ___ and ___.",
-        "tip": "Writers use “at once A and B” when one thing does two jobs at the same time. Here the woods protect (fortress) and teach (college) — the whole story in four words.",
-        "try": "The pine woods are at once",
-        "check": "\\bat once\\b.+\\band\\b"
+        "pattern": "Still, it showed ___.",
+        "tip": "‘Still’ signals a careful claim after a limit. One night is small evidence, but still enough to prove the method works. Watch for could vs showed: the writers keep them apart.",
+        "try": "Still, it showed that",
+        "check": "\\bstill,? it showed\\b"
       }
     },
     "views": {
-      "crowcount": [
+      "soda-view": [
         [
           "Picture",
-          "bg:counting"
-        ],
-        [
-          "Watch",
-          "https://www.youtube.com/results?search_query=crows+counting+numbers+experiment"
+          "bg:soda"
         ]
       ],
-      "moult": [
+      "hydro-view": [
         [
           "Picture",
-          "bg:moulting"
+          "bg:hydrophone-bg"
         ]
       ]
     },
     "world": {
       "style": "explainer",
-      "map": "the crow school",
+      "map": "yellowstone lake instruments",
       "cast": {
         "guide": {
-          "name": "Silverspot",
-          "role": "Old chief and teacher"
+          "name": "Dr. Lewicki",
+          "role": "USGS volcano scientist"
         },
         "critic": {
-          "name": "Wren",
-          "role": "Young crow who asks hard questions"
+          "name": "Marlin",
+          "role": "Student diver who asks what the sounds really prove"
         }
       },
       "places": [
         {
-          "sec": "gathering",
-          "name": "Old Pine Woods",
-          "icon": "🌲",
+          "sec": "hidden-heat",
+          "name": "Lake Shore to Deep Hole",
+          "icon": "🌊",
           "pin": [
             180,
-            320,
+            300,
             "l"
           ],
-          "intro": "Late June. The whole crow band meets again in the tall pines. Silverspot, your guide, has raised another brood in the old nest and stands here as known chief.",
-          "quest": "Find why this one woods must be two things at once: a safe fort and a school.",
-          "clue": "A fortress keeps danger out. A college teaches. The pine woods do both jobs for the young crows.",
+          "intro": "You start on the shore above calm blue water, then ride down with the instruments to the Deep Hole, 120 m below Stevenson Island.",
+          "quest": "Find why 174°C water down there does not boil.",
+          "clue": "The lake above presses down hard. Pressure lifts the boiling point to about 180°C, so the hottest vent stays liquid.",
           "talk": [
             [
               "guide",
-              "Welcome to the pine woods. In June the parents bring the young here — safe branches above, school below."
+              "From shore it looks cold and calm. Below us the floor is one of Yellowstone’s hottest places — over 250 vents."
             ],
             [
               "critic",
-              "Safe AND school in one place? How can trees teach?"
+              "174 degrees and no boiling? Water boils at 100!"
             ],
             [
               "guide",
-              "The trees do not teach. The old crows do. The woods give us safety and high sheltered perches while we learn."
+              "At sea level, yes. Down here the whole lake presses on the vent, so water needs about 180 degrees to boil."
             ]
           ]
         },
         {
-          "sec": "school",
-          "name": "Drill Ground",
-          "icon": "🪶",
+          "sec": "soda-bottle",
+          "name": "Soda-Bottle Lab",
+          "icon": "🥤",
           "pin": [
-            430,
-            200,
+            420,
+            180,
             "l"
           ],
-          "intro": "Morning drill. The young drop into squads by age and strength, while the old crows — cross from moulting — train them anyway.",
-          "quest": "List what September’s young crows now know, and what they must still learn later.",
-          "clue": "September inventory is one long paragraph — eyes, drill, dangers, counting. Find what is still missing.",
+          "intro": "At the instrument bench: steam rises from deep water, condenses in cold mud, and leaves the water packed with dissolved carbon dioxide.",
+          "quest": "Explain the soda-bottle comparison in your own words.",
+          "clue": "Sealed soda fizzes when you open it because pressure drops. Saturated lake water is primed the same way — tiny drops can free gas.",
           "talk": [
             [
               "guide",
-              "Watch the squads. Each morning the young drill; the rest of the day they forage with their parents."
+              "Think of a sealed soda bottle. The gas is trapped in the drink until you twist the cap."
             ],
             [
               "critic",
-              "Why drill so hard? One mistake and a crow is dead, isn’t it?"
+              "So the lake is a giant soda bottle?"
             ],
             [
               "guide",
-              "Exactly. ‘Begin again’ is not an option here. That is why the drill must become automatic."
+              "In one way, yes: pressure holds the gas in. Let pressure fall, and bubbles form — and ring like tiny bells."
             ]
           ]
         },
         {
-          "sec": "soften",
-          "name": "Full-Feather Roost",
-          "icon": "🍃",
+          "sec": "one-night",
+          "name": "Hydrophone Night Watch",
+          "icon": "🎧",
           "pin": [
-            640,
-            380,
+            650,
+            360,
             "r"
           ],
-          "intro": "September again. New feathers, good health, better tempers. Even strict Silverspot is jolly now.",
-          "quest": "Show how respect can turn into love once the hard season ends.",
-          "clue": "‘With health, tempers improve.’ The young first respected the strict teacher, then began to love him.",
+          "intro": "One August evening. The hydrophone sits on the Deep Hole floor at 115 m, listening through the night while bubbles ping above it.",
+          "quest": "Sort what the pings prove from what is still only a worry.",
+          "clue": "Pings followed tiny pressure pulses within a second. That proves small drops free gas. A big explosion is still only a could.",
           "talk": [
             [
               "guide",
-              "See? My temper is better now my moult is over. Full feather feels good."
+              "Listen: 66 pings in three hours, then sudden stop. Most came just after a tiny pressure pulse."
             ],
             [
               "critic",
-              "You seemed kinder once you felt better. Is that all it takes?"
+              "So the lake is about to explode?"
             ],
             [
               "guide",
-              "Health helps. But the young loved me after they respected me — drill came first, love followed."
+              "Careful. One night proves listening works and small drops free gas. Whether a big drop blows is a question, not a warning."
             ]
           ]
         },
         {
-          "sec": "signals",
-          "name": "Dawn Signals",
-          "icon": "☀️",
+          "sec": "past-and-present",
+          "name": "Crater Timeline Wall",
+          "icon": "🕳️",
           "pin": [
-            820,
-            240,
+            830,
+            220,
             "r"
           ],
-          "intro": "Early morning. Seven one-word cries, seven instant answers. Silverspot leads; the whole flock moves as one.",
-          "quest": "Perform all seven signals in order, from ‘Company I!’ to ‘Descend!’",
-          "clue": "Call, then move: Fly forward, Mount up, Bunch together, Scatter apart, Form line, Descend down.",
+          "intro": "Mud cores and crater pits line the wall: small explosions over 6,500 years, giant steam-flash craters, and today’s quiet lake.",
+          "quest": "Tell two explosion stories apart, then say why today is calm.",
+          "clue": "Small pits: gas expanding. Giant craters: water flashing to steam. Today: no sign a big blast is coming — small blasts still happen.",
           "talk": [
             [
               "guide",
-              "Listen for the cries: ‘Company I!’ ‘Fly!’ ‘Mount!’ — and we answer at once."
+              "The floor remembers: pits, cores, Mary Bay, Elliott’s Crater. Same lake, different mechanisms."
             ],
             [
               "critic",
-              "Seven tiny paragraphs for seven words? Why not one list?"
+              "All that exploding — should we worry now?"
             ],
             [
               "guide",
-              "Because drill is heard, not read. Call, move, call, move — that rhythm is the lesson."
+              "The article is clear: no sign a large explosion is coming. Longer listening will show how the system breathes."
             ]
           ]
         }
       ]
     },
     "source": {
-      "url": "https://www.gutenberg.org/ebooks/3031",
-      "publisher": "Project Gutenberg",
-      "edition": "Wild Animals I Have Known, Charles Scribner’s Sons, 1898",
-      "authorDeathYear": 1946,
-      "published": 1898,
-      "excerptNote": "Silverspot chapter, from ‘Silverspot was a crow of the world’ to ‘Descend!’ (1898 edition via Gutenberg #3031)"
+      "url": "https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
+      "publisher": "U.S. Geological Survey",
+      "edition": "Yellowstone Caldera Chronicles, 7 Dec 2026",
+      "authorDeathYear": 0,
+      "published": 2026,
+      "excerptNote": "Podcast-length column body from the shore paragraph through the Mud Volcano closing paragraph, plus its standfirst question and credit line"
     },
     "license": {
-      "status": "public-domain-us",
-      "basis": "First published in the United States in 1898, before the 1929 US public-domain line.",
-      "attribution": "Ernest Thompson Seton, Wild Animals I Have Known (1898), Project Gutenberg #3031, https://www.gutenberg.org/ebooks/3031",
+      "status": "public-domain-us-gov",
+      "basis": "Written by a USGS federal scientist and first published by the USGS on 7 December 2026, so it is a US government work in the public domain in the United States under 17 U.S.C. §105.",
+      "attribution": "Jennifer Lewicki, USGS Yellowstone Volcano Observatory, Yellowstone Caldera Chronicles (7 Dec 2026), https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
       "shareAlike": false,
       "reviewedBy": "BRID-6",
       "reviewedAt": "2026-12-15"
     },
     "review": {
-      "pass": 1,
-      "by": "BRID-8",
+      "pass": 0,
+      "by": "BRID-6",
       "at": "2026-12-15",
-      "findingsClosed": 10
-    }
-  },
-  {
-    "schema": "bridge-reader.story/1",
-    "id": "the-bat-and-the-weasels",
-    "band": "A",
-    "text": {
-      "genre": "Fable",
-      "short": "Aesop",
-      "gcol": "--l2",
-      "src": "Aesop's Fables · Project Gutenberg #11339 · trans. V. S. Vernon Jones (1912)",
-      "title": "The [[*Bat*|bat|bat|bat]] and the [[*Weasels*|weasels|weasels|weasel]], the Dog and the Sow, and the Fox and the Crow",
-      "titleZh": "蝙蝠与黄鼠狼、狗与母猪、狐狸与乌鸦",
-      "by": "Aesop",
-      "note": "Three fables, whole and in order. Nothing inside them is cut."
-    },
-    "paras": [
-      {
-        "h": "The Bat and the Weasels",
-        "omitBefore": "the title pages, the introduction, and the earlier fables were cut",
-        "x": "A {{Bat|bat}} fell to the ground and was caught by a {{Weasel|weasel}}, [[and was just going to be killed and eaten when it begged to be let go|was about to be killed and eaten when it asked to be set free|was about to be killed and eaten when it asked to be let go]].",
-        "gs": "A bat fell to the ground and was caught by a weasel. It was about to be killed and eaten when it begged to be let go.",
-        "zh": "一只蝙蝠掉在地上，被一只黄鼠狼抓住，就要被杀死吃掉时，它央求放它走。"
-      },
-      {
-        "x": "The {{Weasel|weasel}} said he [[couldn't do that because|would not do that because|would not let it go because]] he was [[an enemy of all birds on principle|a bird hater who never breaks his rule|he was an enemy of all birds|principle|“On principle” means “by rule, no matter what.” “A bird hater who never breaks his rule” keeps the rule, but loses the proud, strong sound of the original]].",
-        "gs": "The weasel said he could not do that, because he was an enemy of all birds on principle.",
-        "zh": "黄鼠狼说不行，因为它立下原则，是所有鸟的敌人，绝不放过。"
-      },
-      {
-        "x": "\"Oh, but,\" said the {{Bat|bat}}, \"[[I'm not a bird at all: I'm a mouse|I am not a bird at all. I am a mouse|I am not a bird. I am a mouse]].\"",
-        "gs": "The bat said, \"But I am not a bird at all. I am a mouse.\"",
-        "zh": "“哦，可是，”蝙蝠说，“我根本不是鸟，我是老鼠。”"
-      },
-      {
-        "x": "\"So you are,\" said the {{Weasel|weasel}}, \"[[now I come to look at you\"; and he let it go|now I look at you.\" And he let it go|now I see you, and he let it go]].",
-        "gs": "The weasel said, \"So you are. Now I look at you,\" and let it go.",
-        "zh": "“原来如此，”黄鼠狼说，“我来看看你。”于是它放走了蝙蝠。"
-      },
-      {
-        "x": "Some time after this the {{Bat|bat}} was caught in just the same way by another {{Weasel|weasel}}, and, as before, [[begged for its life|begged to be let go|begged to live]].",
-        "gs": "Some time after this another weasel caught the bat in just the same way, and as before it begged for its life.",
-        "zh": "过了一段时间，蝙蝠又被另一只黄鼠狼以同样的方式抓住，和之前一样，它央求活命。"
-      },
-      {
-        "x": "\"No,\" said the {{Weasel|weasel}}, \"I never let a mouse go [[by any chance|at all|at all||“By any chance” here means “no matter what happens.” “At all” keeps the strong “never.”]].\"",
-        "gs": "The weasel said, \"No. I never let a mouse go by any chance.\"",
-        "zh": "“不行，”黄鼠狼说，“我绝不会放过老鼠，无论如何都不会。”"
-      },
-      {
-        "x": "\"[[But I'm not a mouse,\" said the Bat; \"I'm a bird|But I am not a mouse,\" said the Bat. \"I am a bird|But I am not a mouse. I am a bird]].\"",
-        "gs": "The bat said, \"But I am not a mouse. I am a bird.\"",
-        "zh": "“但我不是老鼠，”蝙蝠说，“我是鸟。”"
-      },
-      {
-        "x": "\"[[Why, so you are,\" said the Weasel; and he too let the Bat go|Why, so you are,\" said the Weasel. And he too let the Bat go|So you are, said the weasel, and he let it go too]].",
-        "gs": "The weasel said, \"Why, so you are,\" and he too let the bat go.",
-        "zh": "“哎呀，原来如此，”黄鼠狼说，于是也放走了蝙蝠。"
-      },
-      {
-        "x": "Look and see which way the ((wind|windbg)) blows before you [[commit yourself|make a promise|promise|commit]].",
-        "gs": "Look and see which way the wind blows before you commit yourself.",
-        "zh": "先看清局势再作承诺（风向之比）。",
-        "views": "windbg",
-        "dp": {
-          "q": "What does “which way the wind blows” really mean here?",
-          "a": "Look at the situation first. See how things stand, then decide what to promise."
-        }
-      },
-      {
-        "h": "The Dog and the Sow",
-        "x": "A Dog and a {{Sow|sow}} were arguing and each [[claimed that its own young ones were finer than those of any other animal|said her own young ones were the best of any animal|said her babies were the best]].",
-        "gs": "A dog and a sow were arguing, and each claimed her own young ones were finer than any other animal's.",
-        "zh": "一只狗和一头母猪在争论，各说自己的幼崽比任何其他动物的都好。"
-      },
-      {
-        "x": "\"Well,\" said the {{Sow|sow}} at last, \"[[mine can see, at any rate, when they come into the world: but yours are born blind|mine can see when they are born. But yours are born blind|mine can see when they are born]].\"",
-        "gs": "The sow said at last, \"Mine can see when they come into the world, but yours are born blind.\"",
-        "zh": "“好吧，”母猪最后说，“我的幼崽至少一出生就能看见，你的却是天生瞎的。”",
-        "dp": {
-          "q": "Why is being able to see when you are born a good thing to boast about?",
-          "a": "The sow is proud. Her babies come into the world able to see, while the dog's babies are born blind."
-        }
-      },
-      {
-        "h": "The Fox and the Crow",
-        "x": "A {{Crow|crow}} [[was sitting on a branch of a tree with a piece of cheese in her beak|sat on a tree branch with cheese in her beak|sat on a branch with cheese in her beak]] when a {{Fox|fox}} [[observed|watched|saw]] her and [[set his wits to work to discover some way of getting the cheese|thought hard about how to get the cheese|set his wits to work to get the cheese|wits]].",
-        "gs": "A crow was sitting on a branch with a piece of cheese in her beak when a fox saw her and set his wits to work to get it.",
-        "zh": "一只乌鸦停在树枝上，嘴里叼着一块奶酪，狐狸看见了它，绞尽脑汁想办法弄到奶酪。"
-      },
-      {
-        "xr": "fox-flattery",
-        "x": "[[Coming and standing under the tree he looked up and said|He came and stood under the tree, looked up, and said|He stood under the tree and looked up and said]], \"[[What a noble bird|What a wonderful bird|What a fine bird]] I see above me! [[Her beauty is without equal|No other bird is as pretty as her|No bird is as pretty as her]], [[the hue of her plumage exquisite|her feathers have a fine color|her feathers have a fine color|plumage]]. [[If only her voice is as sweet as her looks are fair|If her voice is as sweet as she looks|If her voice is sweet too]], [[she ought without doubt to be Queen of the Birds|she ought to be Queen of the Birds|surely she should be Queen of the Birds]].\"",
-        "gs": "The fox praised her beauty and plumage. He said if her voice was sweet too, she ought to be Queen of the Birds.",
-        "zh": "他来到树下，抬头说：“我看见一只多么高贵的鸟！她的美丽无人能比，羽毛的颜色精美极了。如果她的声音像她的外貌一样甜美，她毫无疑问应该做鸟中之王。”"
-      },
-      {
-        "x": "The {{Crow|crow}} was [[hugely flattered|very pleased|so pleased|flatter]] by this, and [[just to show the Fox that she could sing she gave a loud caw|to show the Fox she could sing, she gave a loud caw|gave a loud caw to sing]].",
-        "gs": "The crow was hugely flattered, so she opened her beak and gave a loud caw.",
-        "zh": "乌鸦听得非常得意，为了向狐狸证明自己会唱歌，她大声叫了一声。",
-        "views": "cawbg",
-        "dp": {
-          "q": "Why does the crow sing out loud?",
-          "a": "She wants to prove the fox right. The praise makes her proud, and pride makes her open her beak."
-        }
-      },
-      {
-        "x": "Down came the cheese, [[of course|at once|at once]], and the {{Fox|fox}}, [[snatching it up|grabbed it fast|grabbed it|snatch]], [[said, \"You have a voice, madam, I see: what you want is wits|said, \"You have a voice. What you need is brains|said she had a voice but needed brains]].\"",
-        "gs": "Down came the cheese at once, and the fox snatched it up, saying she had a voice but needed wits.",
-        "zh": "奶酪当然掉下来了，狐狸一把抓起来说：“你有嗓子，我看出来了；你缺的是脑子。”"
-      }
-    ],
-    "cards": {
-      "bat": {
-        "word": "bat",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A small animal that flies at night. It looks a bit like a bird and a bit like a mouse.",
-        "zh": "蝙蝠",
-        "ex": "A Bat fell to the ground and was caught by a Weasel",
-        "parts": "A bat flies, but it is not a bird. It has fur and teeth, like a mouse.",
-        "ladder": [
-          "night flyer",
-          "small night animal",
-          "flying mammal",
-          "bat"
-        ]
-      },
-      "weasel": {
-        "word": "weasel",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A small, long animal that hunts other small animals. It has sharp teeth.",
-        "zh": "黄鼠狼",
-        "ex": "Some time after this the Bat was caught in just the same way by another Weasel",
-        "parts": "A weasel hunts small animals. In this fable each weasel refuses to free the animal it hates — and is tricked into mercy.",
-        "ladder": [
-          "small hunter",
-          "long hunter animal",
-          "small predator",
-          "weasel"
-        ]
-      },
-      "principle": {
-        "word": "principle",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "A rule you follow no matter what, even when it hurts you.",
-        "zh": "原则",
-        "ex": "he was an enemy of all birds on principle",
-        "parts": "On principle means by rule. The weasel keeps its rule and breaks it for nobody.",
-        "ladder": [
-          "a rule",
-          "a strong rule",
-          "a guiding rule",
-          "principle"
-        ]
-      },
-      "commit": {
-        "word": "commit",
-        "pos": "verb",
-        "rar": "rare",
-        "def": "To promise to do something and truly mean to do it.",
-        "zh": "作承诺",
-        "ex": "before you commit yourself",
-        "parts": "Commit yourself means put yourself on the line. You promise, and then you must do it.",
-        "ladder": [
-          "promise",
-          "promise firmly",
-          "pledge yourself",
-          "commit yourself"
-        ]
-      },
-      "sow": {
-        "word": "sow",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A grown-up female pig.",
-        "zh": "母猪",
-        "ex": "A Dog and a Sow were arguing",
-        "parts": "A sow is a mother pig. Her babies are piglets.",
-        "ladder": [
-          "mother pig",
-          "female pig",
-          "adult female pig",
-          "sow"
-        ]
-      },
-      "crow": {
-        "word": "crow",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A black bird with a loud, rough call. It is clever and likes shiny things.",
-        "zh": "乌鸦",
-        "ex": "A Crow was sitting on a branch of a tree with a piece of cheese in her beak",
-        "parts": "Crows are clever birds. This crow loves praise too much.",
-        "ladder": [
-          "black bird",
-          "big black bird",
-          "clever black bird",
-          "crow"
-        ]
-      },
-      "fox": {
-        "word": "fox",
-        "pos": "noun",
-        "rar": "common",
-        "def": "A wild animal like a small dog, with a bushy tail. It is famous for being clever.",
-        "zh": "狐狸",
-        "ex": "Down came the cheese, of course, and the Fox, snatching it up, said",
-        "parts": "In fables the fox is always clever, sometimes too clever.",
-        "ladder": [
-          "clever animal",
-          "wild dog-like animal",
-          "cunning predator",
-          "fox"
-        ]
-      },
-      "beak": {
-        "word": "beak",
-        "pos": "noun",
-        "rar": "common",
-        "def": "The hard, pointed mouth of a bird.",
-        "zh": "鸟喙",
-        "ex": "with a piece of cheese in her beak",
-        "parts": "A bird picks up food with its beak, the way you use your fingers.",
-        "ladder": [
-          "bird mouth",
-          "pointed mouth",
-          "bird bill",
-          "beak"
-        ]
-      },
-      "plumage": {
-        "word": "plumage",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "All the feathers on a bird.",
-        "zh": "羽毛（总称）",
-        "ex": "the hue of her plumage exquisite",
-        "parts": "Plumage is a bird's coat of feathers. The hue is the color of those feathers.",
-        "ladder": [
-          "feathers",
-          "bird feathers",
-          "feather coat",
-          "plumage"
-        ]
-      },
-      "flatter": {
-        "word": "flatter",
-        "pos": "verb",
-        "rar": "rare",
-        "def": "To praise someone more than they deserve, usually to get something from them.",
-        "zh": "奉承，讨好",
-        "ex": "The Crow was hugely flattered by this",
-        "parts": "Flattery is praise with a hook in it: the fox wants the cheese.",
-        "ladder": [
-          "praise",
-          "sweet praise",
-          "too much praise",
-          "to flatter"
-        ]
-      },
-      "snatch": {
-        "word": "snatch",
-        "pos": "verb",
-        "rar": "common",
-        "def": "To grab something fast, often before anyone can stop you.",
-        "zh": "一把抓住",
-        "ex": "the Fox, snatching it up, said",
-        "parts": "Snatch means grab fast. The fox snatches up the fallen cheese.",
-        "ladder": [
-          "grab fast",
-          "grab quickly",
-          "seize suddenly",
-          "snatch"
-        ]
-      },
-      "wits": {
-        "word": "wits",
-        "pos": "noun",
-        "rar": "rare",
-        "def": "Your brains for thinking fast and solving problems.",
-        "zh": "智谋，脑子",
-        "ex": "what you want is wits",
-        "parts": "To set your wits to work means to think hard. Wits are quick thinking.",
-        "ladder": [
-          "brains",
-          "thinking power",
-          "cleverness",
-          "wits"
-        ]
-      }
-    },
-    "bg": {
-      "windbg": {
-        "h": "Which way the wind blows",
-        "p": "The wind pushes things one way. To say “see which way the wind blows” means: look at how things stand around you before you decide. The bat lived by this rule: twice it looked, and twice it changed its story to fit.",
-        "q": "which way the wind blows idiom meaning for kids"
-      },
-      "cawbg": {
-        "h": "A crow's caw",
-        "p": "A caw is the loud, rough call of a crow. The crow opened her beak to caw, and the cheese fell out. To sing, she had to let go of the cheese in her beak.",
-        "q": "crow caw sound for kids"
-      }
-    },
-    "secs": [
-      {
-        "id": "bat-weasels",
-        "t": "The Bat and the Weasels",
-        "paras": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8
-        ],
-        "look": "How does the bat talk its way to freedom, twice?",
-        "logic": {
-          "q": "Why does the second weasel let the bat go?",
-          "o": [
-            "Because the bat says it is a bird",
-            "Because it never lets a mouse go",
-            "Because the bat promises to be good"
-          ],
-          "a": 0,
-          "why": "The second weasel hates mice, so when the bat says it is a bird, the weasel believes it and lets it go."
-        },
-        "keys": [
-          [
-            "the bat says it is a mouse to the first weasel",
-            "mouse"
-          ],
-          [
-            "a weasel hates birds on principle",
-            "hated birds|enemy of all birds|principle"
-          ],
-          [
-            "the bat says it is a bird to the second weasel",
-            "bird"
-          ],
-          [
-            "look first and see how things stand",
-            "wind blows|look and see"
-          ]
-        ],
-        "model": "A bat twice talked its way free: first as a mouse to a weasel that hated birds, then as a bird to a weasel that never let a mouse go. The moral: look and see which way the wind blows before you commit yourself."
-      },
-      {
-        "id": "dog-sow",
-        "t": "The Dog and the Sow",
-        "paras": [
-          9,
-          10
-        ],
-        "look": "Who wins the argument about babies, and how?",
-        "logic": {
-          "q": "Why does the sow win the argument?",
-          "o": [
-            "Because her babies are finer",
-            "Because her babies can see when they are born, and the dog's are born blind",
-            "Because the dog has no answer"
-          ],
-          "a": 1,
-          "why": "The sow says her babies can see at birth, while the dog's are born blind. Seeing at birth is the finer thing she claims."
-        },
-        "keys": [
-          [
-            "a dog and a sow argue about babies",
-            "argu"
-          ],
-          [
-            "each claims her own young ones are finer",
-            "finer"
-          ],
-          [
-            "the sow's babies can see at birth",
-            "can see|could see|see at birth|see when.*born"
-          ],
-          [
-            "the dog's babies are born blind",
-            "born blind"
-          ]
-        ],
-        "model": "A dog and a sow argued about whose babies were finer. The sow won: hers could see when they came into the world, but the dog's were born blind."
-      },
-      {
-        "id": "fox-crow",
-        "t": "The Fox and the Crow",
-        "paras": [
-          11,
-          12,
-          13,
-          14
-        ],
-        "look": "How does praise steal the cheese?",
-        "logic": {
-          "q": "Why does the cheese fall?",
-          "o": [
-            "Because the crow is tired",
-            "Because the crow opens her beak to caw to prove she can sing",
-            "Because the fox throws a stone"
-          ],
-          "a": 1,
-          "why": "Flattered, the crow opens her beak to sing. The cheese in her beak has nothing holding it, so it falls."
-        },
-        "keys": [
-          [
-            "a fox watches a crow with cheese and plots",
-            "cheese|beak"
-          ],
-          [
-            "the fox praises her beauty and voice",
-            "praise|beauty|voice"
-          ],
-          [
-            "the crow caws to sing",
-            "caw|sing"
-          ],
-          [
-            "the fox snatches the cheese and needs wits",
-            "snatch|wits"
-          ]
-        ],
-        "model": "A fox flattered a crow holding cheese until she opened her beak to sing. Down fell the cheese; the fox snatched it up and said she had a voice but wanted wits."
-      }
-    ],
-    "struct": {
-      "0": [
-        [
-          "Story",
-          "A Bat fell to the ground and was caught by a Weasel, and was just going to be killed and eaten when it begged to be let go."
-        ]
-      ],
-      "1": [
-        [
-          "Reason",
-          "The Weasel said he couldn't do that {because} he was an enemy of all birds on principle"
-        ]
-      ],
-      "2": [
-        [
-          "Reply",
-          "\"Oh, but,\" said the Bat, \"I'm not a bird at all: I'm a mouse.\""
-        ]
-      ],
-      "3": [
-        [
-          "Turn",
-          "\"So you are,\" said the Weasel, \"now I come to look at you\"; {and} he let it go."
-        ]
-      ],
-      "4": [
-        [
-          "Story again",
-          "Some time after this the Bat was caught in just the same way by another Weasel, and, as before, begged for its life."
-        ]
-      ],
-      "5": [
-        [
-          "Refusal",
-          "\"No,\" said the Weasel, \"I never let a mouse go {by any chance}.\""
-        ]
-      ],
-      "6": [
-        [
-          "Reply again",
-          "\"But I'm not a mouse,\" said the Bat; \"I'm a bird.\""
-        ]
-      ],
-      "7": [
-        [
-          "Turn again",
-          "\"Why, so you are,\" said the Weasel; {and} he too let the Bat go."
-        ]
-      ],
-      "8": [
-        [
-          "Moral",
-          "Look and see which way the wind blows {before} you commit yourself."
-        ]
-      ],
-      "9": [
-        [
-          "Story",
-          "A Dog and a Sow were arguing and each claimed that its own young ones were finer than those of any other animal."
-        ]
-      ],
-      "10": [
-        [
-          "Answer",
-          "\"Well,\" said the Sow {at last}, \"mine can see, at any rate, when they come into the world: but yours are born blind.\""
-        ]
-      ],
-      "11": [
-        [
-          "Story",
-          "A Crow was sitting on a branch of a tree with a piece of cheese in her beak when a Fox observed her and set his wits to work to discover some way of getting the cheese."
-        ]
-      ],
-      "12": [
-        [
-          "Speech",
-          "Coming and standing under the tree he looked up and said, \"What a noble bird I see above me!"
-        ],
-        [
-          "Praise",
-          "Her beauty is without equal, the hue of her plumage exquisite."
-        ],
-        [
-          "Condition",
-          "If only her voice is as sweet as her looks are fair, she ought without doubt to be Queen of the Birds.\""
-        ]
-      ],
-      "13": [
-        [
-          "Reaction",
-          "The Crow was hugely flattered by this, and just to show the Fox that she could sing she gave a loud caw."
-        ]
-      ],
-      "14": [
-        [
-          "Ending",
-          "Down came the cheese, {of course}, and the Fox, snatching it up, said, \"You have a voice, madam, I see: what you want is wits.\""
-        ]
-      ]
-    },
-    "role": {
-      "0": [
-        "story",
-        "the bat falls, is caught, and begs for its life"
-      ],
-      "1": [
-        "reason",
-        "the weasel refuses: on principle, it never lets a bird go"
-      ],
-      "2": [
-        "story",
-        "the bat answers: I am a mouse, not a bird"
-      ],
-      "3": [
-        "ending",
-        "the weasel looks, agrees, and lets the bat go"
-      ],
-      "4": [
-        "story",
-        "the same thing happens again with a new weasel"
-      ],
-      "5": [
-        "counter",
-        "the new weasel refuses: it never lets a mouse go"
-      ],
-      "6": [
-        "story",
-        "the bat answers the other way: I am a bird"
-      ],
-      "7": [
-        "ending",
-        "the second weasel also looks and lets the bat go"
-      ],
-      "8": [
-        "conclusion",
-        "the moral: look first, then promise"
-      ],
-      "9": [
-        "story",
-        "a dog and a sow argue about whose babies are finest"
-      ],
-      "10": [
-        "claim",
-        "the sow answers: my babies can see; yours are born blind"
-      ],
-      "11": [
-        "story",
-        "a crow with cheese; a fox plans how to get it"
-      ],
-      "12": [
-        "claim",
-        "the fox flatters the crow to make her sing"
-      ],
-      "13": [
-        "story",
-        "the crow believes the praise and sings out loud"
-      ],
-      "14": [
-        "ending",
-        "the cheese falls; the fox takes it and tells the truth"
-      ]
-    },
-    "gsent": {
-      "0": [
-        "A bat fell down. A weasel caught it. It was about to be killed and eaten. It begged to be let go."
-      ],
-      "1": [
-        "The weasel said no. He hated all birds and never broke his rule."
-      ],
-      "2": [
-        "But the bat said, \"I am not a bird at all. I am a mouse.\""
-      ],
-      "3": [
-        "The weasel looked at it. \"So you are. Now I see you.\" And he let it go."
-      ],
-      "4": [
-        "Later another weasel caught the bat the same way. As before, it begged to live."
-      ],
-      "5": [
-        "The weasel said, \"No. I never let a mouse go at all.\""
-      ],
-      "6": [
-        "\"But I am not a mouse,\" said the bat. \"I am a bird.\""
-      ],
-      "7": [
-        "\"Why, so you are,\" said the weasel. And he too let the bat go."
-      ],
-      "8": [
-        "Look and see how things stand before you promise."
-      ],
-      "9": [
-        "A dog and a sow argued. Each said her babies were finer than any other animal's babies."
-      ],
-      "10": [
-        "The sow said at last, \"Mine can see when they are born. But yours are born blind.\""
-      ],
-      "11": [
-        "A crow sat on a tree branch with cheese in her beak. A fox saw her and thought hard about how to get the cheese."
-      ],
-      "12": [
-        "He stood under the tree and looked up. \"What a wonderful bird I see above me!\"",
-        "\"No other bird is as pretty as her, and her feathers have a fine color.\"",
-        "\"If her voice is as sweet as she looks, she ought to be Queen of the Birds.\""
-      ],
-      "13": [
-        "The crow was very pleased. She gave a loud caw to show she could sing."
-      ],
-      "14": [
-        "Down came the cheese. The fox grabbed it fast. \"You have a voice. What you need is brains.\""
-      ]
-    },
-    "xray": {
-      "fox-flattery": {
-        "name": "Praise, then a condition, then a prize",
-        "chunks": [
-          [
-            "Her beauty is without equal, the hue of her plumage exquisite. ",
-            "praise",
-            2
-          ],
-          [
-            "If only her voice is as sweet as her looks are fair, she ought without doubt to be Queen of the Birds.",
-            "if + prize",
-            1
-          ]
-        ],
-        "pattern": "If ___ is as ___ as ___, then ___ ought to be ___.",
-        "tip": "Flattery often works in steps: praise first, then a condition. The condition is the hook: it makes the listener prove the praise true.",
-        "try": "If your voice is as sweet as your looks, you ought to sing for us.",
-        "check": "\\bif only\\b.+\\bought\\b.+\\bQueen of the Birds\\b"
-      }
-    },
-    "views": {
-      "windbg": [
-        [
-          "Picture",
-          "bg:windbg"
-        ]
-      ],
-      "cawbg": [
-        [
-          "Picture",
-          "bg:cawbg"
-        ]
-      ]
-    },
-    "world": {
-      "style": "fable",
-      "map": "Aesop's grove",
-      "cast": {
-        "guide": {
-          "name": "Nova",
-          "role": "Story guide"
-        },
-        "critic": {
-          "name": "Quinn",
-          "role": "Question asker"
-        }
-      },
-      "places": [
-        {
-          "sec": "bat-weasels",
-          "name": "The Bat's Two Answers",
-          "icon": "🦇",
-          "pin": [
-            180,
-            320,
-            "l"
-          ],
-          "intro": "A bat has fallen to the ground. Two weasels wait. Each one hates a different animal: how will the bat answer each one?",
-          "quest": "Read the Bat part and find how the bat answers each weasel.",
-          "clue": "One weasel hates every bird. The other will never let a mouse go. Watch what the bat calls itself each time.",
-          "talk": [
-            [
-              "guide",
-              "Welcome! The bat is in trouble twice. Read and see which animal it says it is."
-            ],
-            [
-              "critic",
-              "Who says so? A weasel that hates birds on principle is listening. What should the bat say?"
-            ]
-          ]
-        },
-        {
-          "sec": "dog-sow",
-          "name": "The Sow's Winning Argument",
-          "icon": "🐷",
-          "pin": [
-            500,
-            170,
-            "c"
-          ],
-          "intro": "A dog and a sow are arguing about whose babies are finer. The sow has one strong fact. Find it.",
-          "quest": "Read the Dog part and find the sow's winning fact.",
-          "clue": "The sow's babies can do one thing at birth. The dog's babies cannot. That is her whole argument.",
-          "talk": [
-            [
-              "guide",
-              "Two mothers are arguing. Listen for the sow's one strong fact."
-            ],
-            [
-              "critic",
-              "Who is missing? The dog never gets to answer. Is the sow's fact fair?"
-            ]
-          ]
-        },
-        {
-          "sec": "fox-crow",
-          "name": "The Fox's Sweet Trap",
-          "icon": "🦊",
-          "pin": [
-            820,
-            360,
-            "r"
-          ],
-          "intro": "A crow holds cheese in her beak. A fox below her has a clever plan made only of sweet words.",
-          "quest": "Read the Fox part and find how praise steals the cheese.",
-          "clue": "The fox praises first, then asks for proof. Watch what the crow must do to prove the praise true.",
-          "talk": [
-            [
-              "guide",
-              "Sweet words can be a trap. Read and spot the fox's steps: praise, then proof."
-            ],
-            [
-              "critic",
-              "Who says so? The fox wants the cheese. Why does the crow believe him?"
-            ]
-          ]
-        }
-      ]
-    },
-    "source": {
-      "url": "https://www.gutenberg.org/ebooks/11339",
-      "publisher": "Project Gutenberg",
-      "edition": "V. S. Vernon Jones, 1912",
-      "authorDeathYear": -560,
-      "published": 1912,
-      "excerptNote": "three fables whole: The Bat and the Weasels (with its moral line), The Dog and the Sow, The Fox and the Crow, in printed order; nothing inside them cut"
-    },
-    "license": {
-      "status": "public-domain-us",
-      "basis": "First published in 1912 in London and New York, before the 1929 US public-domain line, so this translation is public domain in the United States.",
-      "attribution": "Aesop, trans. V. S. Vernon Jones (1912), Project Gutenberg #11339, https://www.gutenberg.org/ebooks/11339",
-      "shareAlike": false,
-      "reviewedBy": "BRID-5",
-      "reviewedAt": "2026-12-15"
-    },
-    "review": {
-      "pass": 1,
-      "by": "BRID-8",
-      "at": "2026-12-15",
-      "findingsClosed": 9
+      "findingsClosed": 0
     }
   }
 ];
