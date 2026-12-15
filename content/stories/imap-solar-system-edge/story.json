@@ -94,20 +94,20 @@
     },
     {
       "h": "Spinning vortices scallop the edge",
-      "x": "[[Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle|It may form as the Sun wakes up in its 11-year cycle|As the Sun wakes in its cycle]]. [[During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere|Fast and slow Sun wind curls into spins that wave the bubble’s edge|Spinning wind waves the edge]].",
+      "x": "[[Scientists think the filament forms as the Sun transitions from low to high activity in its 11-year cycle|It may form as the Sun swings from quiet to busy|As the Sun goes low to high in activity]]. [[During this time, large-scale interactions between fast and slow solar wind from different regions of the Sun form vortices that curl outward, scalloping the edge of the heliosphere|Fast and slow Sun wind curls into spins that wave the bubble’s edge|Spinning wind waves the edge]].",
       "gs": "The filament may form as the Sun moves from quiet to active in its 11-year cycle. Fast and slow solar wind streams collide and curl into spinning vortices that make the bubble’s edge wavy.",
       "zh": "科学家认为，丝状物在太阳 11 年周期从低活动向高活动转变时形成。在此期间，来自太阳不同区域的快速与慢速太阳风发生大规模相互作用，形成向外卷曲的涡旋，使太阳风层边缘呈扇贝状。"
     },
     {
       "h": "First proof of a vortex",
       "x": "The filament provides the first evidence of such a vortex at the edge of the ((heliosphere|heliosphere)). Since these vortices move over time, scientists will continue to track the filament’s position to help confirm its origin.",
-      "gs": "The filament is the first proof of such a vortex at the edge. Vortices move, so scientists will track the filament to confirm where it came from.",
+      "gs": "The filament is the first evidence of such a vortex at the edge. Scientists will track it to confirm its origin.",
       "zh": "丝状物提供了太阳风层边缘存在这种涡旋的首个证据。由于这些涡旋随时间移动，科学家将继续追踪丝状物的位置，以帮助确认其起源。"
     },
     {
       "h": "A shielding edge",
       "x": "[[The boundary of the heliosphere is an important shield against cosmic rays coming from across the galaxy, and these findings show this region is complex|The edge shields us from cosmic rays, and new data show it is complex|The edge shields us; new data show it is complex]].",
-      "gs": "The bubble’s edge shields us from cosmic rays from across the galaxy. The new findings show this shield region is more complex than we thought.",
+      "gs": "The bubble’s edge shields us from cosmic rays from across the galaxy. The new findings show this shield region is complex.",
       "zh": "太阳风层边界是对抗来自银河各处宇宙射线的关键屏障，这些发现表明该区域十分复杂。"
     },
     {
@@ -126,7 +126,7 @@
       "h": "Four lobes in the tail",
       "x": "[[In 2013, data from IBEX showed the tail region contained distinct populations of ENA particles that showed up on the heliosphere maps as four lobes|In 2013 IBEX saw groups of ENAs in the tail, shown as four lobes|IBEX saw four tail lobes in 2013]]. [[The lobes are created by fast and slow streams of solar wind, and their orientations are an important indicator of the direction of interstellar magnetic fields|Fast and slow Sun-wind streams make the lobes; their tilt points to the star fields|Fast and slow streams make the lobes]].",
       "gs": "In 2013 IBEX data showed the tail held four lobes of ENA particles. Fast and slow wind streams make the lobes. Their directions point to the fields between stars.",
-      "zh": "2013 年，IBEX 数据显示尾部区域包含不同的 ENA 粒子群，在太阳风层图上表现为四个 lobes（瓣）。这些瓣由快速和慢速太阳风流形成，其取向是星际磁场方向的重要指示。"
+      "zh": "2013 年，IBEX 数据显示尾部区域包含不同的 ENA 粒子群，在太阳风层图上表现为四个瓣（lobes）。这些瓣由快速和慢速太阳风流形成，其取向是星际磁场方向的重要指示。"
     },
     {
       "h": "Something new between the lobes",
@@ -150,7 +150,7 @@
       "h": "Glasses on",
       "x": "“[[It is like we finally put our glasses on and can see our heliosphere at high energies in much greater detail|Like putting glasses on to see the bubble in sharp detail|Like glasses on, sharp detail]],” Gkioulidou said.",
       "gs": "Gkioulidou compares the new data to putting glasses on: we can now see the heliosphere at high energies in far greater detail.",
-      "zh": "“这就像我们终于戴上眼镜，能以高得多的细节看清太阳风层，”基乌利杜说。"
+      "zh": "“这就像我们终于戴上眼镜，能以高许多的能量、清晰得多的细节看清太阳风层，”基乌利杜说。"
     },
     {
       "h": "Round raindrop or long windsock?",
@@ -210,9 +210,9 @@
       "parts": "Wind here is a flow, not air. The Sun’s wind is a thin stream of particles rushing outward.",
       "ladder": [
         "particles blowing off the Sun",
-        "the Sun’s stream of particles",
+        "stream of particles from the Sun",
         "solar wind",
-        "solar wind"
+        "solar wind (physics)"
       ]
     },
     "Lagrange-point": {
@@ -240,7 +240,7 @@
       "parts": "Inter- means between, stellar means stars. Interstellar space is the space between stars.",
       "ladder": [
         "gas clouds between stars",
-        "interstellar clouds",
+        "clouds between stars",
         "interstellar clouds",
         "interstellar clouds (astronomy)"
       ]
@@ -255,9 +255,9 @@
       "parts": "inter- (between) + stellar (stars): the deep space between one star system and the next.",
       "ladder": [
         "space between the stars",
+        "deep space between stars",
         "interstellar space",
-        "interstellar space",
-        "interstellar space"
+        "interstellar space (astronomy)"
       ]
     },
     "resolution": {
@@ -285,9 +285,9 @@
       "parts": "Un- + veil: to remove the veil. To unveil is to show what was covered.",
       "ladder": [
         "showing for the first time",
-        "revealing",
+        "revealing something hidden",
         "unveiling",
-        "unveiling"
+        "unveiling (news word)"
       ]
     },
     "scalloped": {
@@ -300,7 +300,7 @@
       "parts": "A scallop is a seashell with a fluted, wavy rim. Scalloped means edged with such waves.",
       "ladder": [
         "wavy-edged",
-        "scalloped",
+        "edged like a seashell",
         "scalloped",
         "scalloped (edge)"
       ]
@@ -315,9 +315,9 @@
       "parts": "Precedent means an earlier example. Unprecedented means no earlier example exists.",
       "ladder": [
         "never done before",
+        "never reached before",
         "unprecedented",
-        "unprecedented",
-        "unprecedented"
+        "unprecedented (formal)"
       ]
     },
     "physical-process": {
@@ -330,9 +330,9 @@
       "parts": "Physical means about the material world. A process is a sequence of events doing something.",
       "ladder": [
         "a way nature works",
+        "a natural process",
         "physical process",
-        "physical process",
-        "physical process"
+        "physical process (science)"
       ]
     },
     "tail": {
@@ -375,7 +375,7 @@
       "parts": "Bound + -ary: a bound is a limit line. The boundary is the line that bounds one region from another.",
       "ladder": [
         "the edge",
-        "boundary",
+        "where two regions meet",
         "boundary",
         "boundary"
       ]
@@ -390,7 +390,7 @@
       "parts": "Sense means to feel or detect. Sensitivity is how well an instrument senses faint signals.",
       "ladder": [
         "how faint a signal it can catch",
-        "sensitivity",
+        "how well it detects faint signals",
         "sensitivity",
         "sensitivity (instrument)"
       ]
@@ -420,9 +420,9 @@
       "parts": "Trans- means across. To transition is to cross from one state into the next.",
       "ladder": [
         "changes over",
+        "moves from one state to another",
         "transitions",
-        "transitions",
-        "transitions"
+        "transitions (science)"
       ]
     },
     "spherical": {
@@ -435,8 +435,8 @@
       "parts": "Sphere + -ical: shaped like a sphere, a ball.",
       "ladder": [
         "round like a ball",
-        "spherical",
-        "spherical",
+        "ball-shaped",
+        "spherical (math)",
         "spherical"
       ]
     }
@@ -459,7 +459,7 @@
     },
     "Lagrange-point": {
       "h": "Parking at Lagrange point 1",
-      "p": "At Lagrange point 1, the gravity of Earth and Sun balances so a spacecraft can hold station with little fuel. L1 sits a million miles from Earth toward the Sun — a perfect perch to chart the heliosphere in every direction.",
+      "p": "At Lagrange point 1, the gravity of Earth and Sun balances so a spacecraft can hold station with little fuel. L1 sits a million miles from Earth toward the Sun — a steady perch a million miles toward the Sun.",
       "q": "Lagrange point 1 spacecraft million miles Earth Sun explained"
     },
     "solar-wind": {
@@ -541,7 +541,7 @@
           "15 times|100 times|sensitivity"
         ]
       ],
-      "model": "From Lagrange point 1 a million miles toward the Sun, IMAP collects ENAs that travel in straight lines, with 15 times the energy range and 100 times the sensitivity, doing in six months what IBEX could not do in twenty years."
+      "model": "From Lagrange point 1 a million miles toward the Sun, IMAP collects ENAs that travel in straight lines, with 15 times the energy range and up to 100 times the sensitivity and resolution, doing in six months what IBEX could not do in twenty years."
     },
     {
       "id": "i3",
@@ -579,18 +579,18 @@
         ],
         [
           "belt does not exist",
-          "belt"
+          "belt.{0,30}(does not exist|vanish|separate|absent|no belt)"
         ],
         [
           "narrower ribbon",
-          "ribbon|narrower"
+          "ribbon.{0,30}narrower|narrower.{0,20}ribbon"
         ],
         [
           "cosmic-ray shield",
           "cosmic ray|shield"
         ]
       ],
-      "model": "The filament proves a vortex scalloping the edge, the belt vanishes into separate structures so the long windsock shape wins, and the ribbon proves much narrower, all refining the cosmic-ray shield."
+      "model": "The filament gives first evidence of a vortex scalloping the edge; the belt vanishes into separate structures, favoring the long windsock shape; maps show the ribbon much narrower, refining the cosmic-ray shield."
     }
   ],
   "struct": {
@@ -844,95 +844,95 @@
   "role": {
     "0": [
       "hook",
-      "Paragraph job: hook in part 1 of the IMAP story."
+      "Headline finding: six months of IMAP reveal new structures in the bubble’s shape."
     ],
     "1": [
-      "claim",
-      "Paragraph job: claim in part 1 of the IMAP story."
+      "expert",
+      "Westlake quote: best view ever, continents become mountains."
     ],
     "2": [
       "finding",
-      "Paragraph job: finding in part 1 of the IMAP story."
+      "Filament unveiled, tail sharpened, our home pinpointed at two converging clouds."
     ],
     "3": [
       "expert",
-      "Paragraph job: expert in part 1 of the IMAP story."
+      "Gkioulidou: each structure is a different process; far galaxies seen, own edge unknown until now."
     ],
     "4": [
       "background",
-      "Paragraph job: background in part 2 of the IMAP story."
+      "Where IMAP parks: Lagrange point 1, a million miles toward the Sun; IBEX legacy."
     ],
     "5": [
       "evidence",
-      "Paragraph job: evidence in part 2 of the IMAP story."
+      "McComas: six months beat nearly two decades — and he leads both missions."
     ],
     "6": [
       "background",
-      "Paragraph job: background in part 2 of the IMAP story."
+      "Meeting note: findings presented in San Francisco, Dec. 7–8, 2026."
     ],
     "7": [
       "definition",
-      "Paragraph job: definition in part 2 of the IMAP story."
+      "How ENAs form: charged wind particles pick up electrons at the edge and fly home neutral."
     ],
     "8": [
       "method",
-      "Paragraph job: method in part 2 of the IMAP story."
+      "Why straight flight matters: ENAs trace back to their birthplace, charged particles cannot."
     ],
     "9": [
       "finding",
-      "Paragraph job: finding in part 2 of the IMAP story."
+      "15× energy range, up to 100× sensitivity; some ENAs come from between stars."
     ],
     "10": [
       "finding",
-      "Paragraph job: finding in part 3 of the IMAP story."
+      "New maps reveal the never-seen filament; predicted, but too blurry before."
     ],
     "11": [
       "reason",
-      "Paragraph job: reason in part 3 of the IMAP story."
+      "Cause hypothesis: fast/slow streams curl into vortices as the Sun swings low-to-high."
     ],
     "12": [
       "evidence",
-      "Paragraph job: evidence in part 3 of the IMAP story."
+      "First evidence — not proof — of a vortex; tracking to confirm origin."
     ],
     "13": [
       "claim",
-      "Paragraph job: claim in part 3 of the IMAP story."
+      "The edge is an important cosmic-ray shield, and the region is complex."
     ],
     "14": [
       "expert",
-      "Paragraph job: expert in part 3 of the IMAP story."
+      "Zirnstein: findings may show how the region filters cosmic rays."
     ],
     "15": [
       "background",
-      "Paragraph job: background in part 3 of the IMAP story."
+      "Windsock physics: star winds press the bubble into a trailing tail."
     ],
     "16": [
       "finding",
-      "Paragraph job: finding in part 3 of the IMAP story."
+      "2013 IBEX: four tail lobes from fast/slow streams; directions are field indicators."
     ],
     "17": [
       "finding",
-      "Paragraph job: finding in part 3 of the IMAP story."
+      "New mid-tail structure between the lobes; cause not yet clear."
     ],
     "18": [
       "expert",
-      "Paragraph job: expert in part 3 of the IMAP story."
+      "Allegrini: bouncing between observations and models to refine the picture."
     ],
     "19": [
       "finding",
-      "Paragraph job: finding in part 3 of the IMAP story."
+      "The belt disproved: Cassini band dissolves into separate unseen structures."
     ],
     "20": [
       "expert",
-      "Paragraph job: expert in part 3 of the IMAP story."
+      "Gkioulidou: glasses on — the bubble at high energies in far greater detail."
     ],
     "21": [
       "conclusion",
-      "Paragraph job: conclusion in part 3 of the IMAP story."
+      "Shape verdict: no belt favors the long windsock over the round raindrop."
     ],
     "22": [
       "definition",
-      "Paragraph job: definition in part 3 of the IMAP story."
+      "The ribbon: fields part like water round a sandbar, trap particles; now narrower."
     ]
   },
   "gsent": {
@@ -1106,7 +1106,7 @@
         ],
         "intro": "Six months of IMAP data show a wispy filament at the edge and pinpoint our home where two star-clouds meet.",
         "quest": "Read the opening findings and quote what the filament suggests.",
-        "clue": "The filament suggests the edges are scalloped and change over time.",
+        "clue": "Look for what a wispy new feature suggests about the edge — shape and movement.",
         "talk": [
           [
             "guide",
@@ -1130,7 +1130,7 @@
         ],
         "intro": "IMAP parks a million miles toward the Sun and catches straight-flying ENAs that IBEX could only blur.",
         "quest": "Read how ENAs are made and why straight flight matters.",
-        "clue": "ENAs fly straight, so scientists trace them home to map the boundary.",
+        "clue": "Some messengers fly straight while charged particles bend — find why that matters.",
         "talk": [
           [
             "guide",
@@ -1154,7 +1154,7 @@
         ],
         "intro": "A vortex scallops the edge, the phantom belt vanishes, and the ribbon narrows — the windsock shape wins.",
         "quest": "Read the filament, belt and ribbon sections and judge the bubble’s shape.",
-        "clue": "No belt means no round raindrop: the leading windsock theory is supported.",
+        "clue": "A phantom band disappears — find which bubble shape that supports.",
         "talk": [
           [
             "guide",
@@ -1194,5 +1194,11 @@
     "shareAlike": false,
     "reviewedBy": "BRID-7",
     "reviewedAt": "2026-12-15"
+  },
+  "review": {
+    "pass": 2,
+    "by": "BRID-8",
+    "at": "2026-12-15",
+    "findingsClosed": 12
   }
 }
