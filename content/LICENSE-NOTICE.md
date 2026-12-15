@@ -21,7 +21,7 @@ pilot, so no share-alike obligation applies.
 
 - **Source:** “Listening to the gassy floor of Yellowstone Lake,” US Geological Survey, Yellowstone Volcano Observatory (Caldera Chronicles, Jennifer Lewicki), 7 December 2026.
 - **Status:** US government work, public domain — no copyright obligations; keep the attribution line below.
-- **Basis:** Written by a USGS federal scientist and first published by the USGS on 7 December 2026.
+- **Basis:** Written by a USGS federal scientist and first published by the USGS on 7 December 2026. USGS is a US federal agency; works prepared by its employees as part of their official duties are not subject to copyright in the United States (17 U.S.C. §105). Page carries only the USGS footer credit.
 - **URL:** https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake
 - **Attribution:** US Geological Survey, Yellowstone Volcano Observatory, “Listening to the gassy floor of Yellowstone Lake” (7 Dec 2026)
 
