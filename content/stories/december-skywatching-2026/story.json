@@ -21,7 +21,7 @@
       "zh": "12月3日，NASA的欧罗巴快船在前往木星冰月欧罗巴的旅途中返回地球。它借用地球引力改变航线，获得飞往木星所需的速度。",
       "dp": {
         "q": "Why does a ship going to Jupiter stop at Earth at all?",
-        "a": "Earth's gravity swings it around and speeds it up, saving fuel for the long trip to Jupiter."
+        "a": "Earth's gravity swings it around and speeds it up for the long trip to Jupiter."
       }
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "h": "The shortest day, the Winter Triangle",
-      "x": "On December 21st, [[the winter solstice arrives|the first day of winter comes|winter begins|solstice]]. [[For the Northern Hemisphere, it's the shortest day and longest night of the year|North of Earth's middle, it is the shortest day and longest night|North gets the shortest day and longest night|hemisphere]]. [[In the Southern Hemisphere, it's the opposite|South of the equator, it is the other way round|Down south, the opposite happens|hemisphere]]. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
+      "x": "On December 21st, [[the winter solstice arrives|the shortest day of winter comes|winter begins|solstice]]. [[For the Northern Hemisphere, it's the shortest day and longest night of the year|North of Earth's middle, it is the shortest day and longest night|North gets the shortest day and longest night|hemisphere]]. [[In the Southern Hemisphere, it's the opposite|South of the equator, it is the other way round|Down south, the opposite happens|hemisphere]]. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
       "gs": "December 21st is the winter solstice. Up north it is the shortest day. Down south it flips. Long nights help you find the Winter Triangle: Sirius, Betelgeuse and Procyon.",
       "zh": "12月21日冬至到来。对北半球来说，这是一年中白天最短、夜晚最长的一天。南半球正好相反。12月漫长的夜晚是观赏冬季大三角的好时候，它由三颗明亮的星组成：天狼星、参宿四和南河三。",
       "dp": {
@@ -64,8 +64,8 @@
     },
     {
       "h": "A supermoon to end the month",
-      "x": "December has one more [[skywatching treat, a supermoon|treat for sky watchers, a supermoon|sky treat, a supermoon]]. The Moon [[reaches full phase on December 23rd|is full on December 23rd|turns full on December 23rd|phase]]. [[A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth|A supermoon is a full Moon near the closest point of its path around Earth|A supermoon is a very close full Moon|supermoon]]. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
-      "gs": "December has one more treat: a supermoon. The Moon is full on December 23rd, near its closest path point. It looks a bit bigger and brighter. But you will hardly tell.",
+      "x": "December has one more [[skywatching treat, a supermoon|treat for sky watchers, a supermoon|sky treat, a supermoon]]. The Moon [[reaches full phase on December 23rd|is full on December 23rd|turns full on December 23rd|phase]]. [[A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth|A supermoon is a full Moon near the closest point of its path around Earth|a full Moon near its closest point|supermoon]]. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
+      "gs": "December has one more treat: a supermoon. The Moon is full on December 23rd, near its closest path point. It can look a little bigger and brighter than an average full Moon, but the difference is subtle.",
       "zh": "12月还有一个观星惊喜——超级月亮。月亮12月23日满月。超级月亮发生在满月接近其绕地球轨道最近点时。它看起来可能比平均满月稍大、稍亮，但差别很细微。"
     }
   ],
@@ -185,7 +185,7 @@
       "parts": "Sol (sun) + sist (stand): the sun seems to stand still at its farthest point.",
       "ladder": [
         "shortest day",
-        "first day of winter",
+        "shortest winter day",
         "solstice day",
         "winter solstice"
       ]
@@ -388,7 +388,7 @@
           "supermoon|december 23rd"
         ]
       ],
-      "model": "December 21st brings the winter solstice, the north's shortest day. Long nights reveal the Winter Triangle: follow Orion's Belt down to Sirius, add Betelgeuse and Procyon. A supermoon follows on December 23rd, slightly bigger and brighter."
+      "model": "December 21st brings the winter solstice, the north's shortest day and the south's longest. Long nights reveal the Winter Triangle: follow Orion's Belt down to Sirius, add Betelgeuse and Procyon. A supermoon follows on December 23rd, slightly bigger and brighter."
     }
   ],
   "struct": {
@@ -551,9 +551,9 @@
     "3": [
       "Most showers come from comet dust.",
       "Geminid dust comes from a rock like an asteroid.",
-      "Tonight the thin Moon sets early. The sky stays dark.",
-      "Leave city lights. Let your eyes adjust for half an hour. Then look up.",
-      "For the best view, get away from city lights and look up."
+      "This year the thin Moon sets early, so skies stay dark and viewing is ideal.",
+      "Get away from city lights.",
+      "Let your eyes adjust for half an hour, then look up."
     ],
     "4": [
       "December 21st is the winter solstice.",
@@ -609,7 +609,7 @@
     ]
   },
   "world": {
-    "style": "fable",
+    "style": "explainer",
     "map": "December night sky",
     "cast": {
       "guide": {
@@ -633,7 +633,7 @@
         ],
         "intro": "A NASA ship is swinging past Earth on December 3rd, stealing speed from Earth's gravity on its way to Jupiter.",
         "quest": "Read the Clipper part and find why the swing-by helps.",
-        "clue": "Gravity is Earth's pull. The ship flies close, turns, and leaves faster than it came.",
+        "clue": "Watch what Earth's pull does to the ship.",
         "talk": [
           [
             "guide",
@@ -656,7 +656,7 @@
         ],
         "intro": "On the night of December 13th to 14th, bright meteors streak across the whole sky in one of the year's best showers.",
         "quest": "Read the Geminids part and find when to look and where the dust comes from.",
-        "clue": "Peaks overnight Dec 13–14. The dust is asteroid rock, not comet dust. Dark sky, half an hour of waiting.",
+        "clue": "Find the peak night and the odd dust source.",
         "talk": [
           [
             "guide",
@@ -679,7 +679,7 @@
         ],
         "intro": "December 21st flips day and night, long nights show the Winter Triangle, and a supermoon closes the month on the 23rd.",
         "quest": "Read the last part and find the triangle's three stars and the supermoon date.",
-        "clue": "Orion's Belt leads down to Sirius. Betelgeuse and Procyon finish it. Full Moon on the 23rd is closest.",
+        "clue": "Belt leads down to the brightest star.",
         "talk": [
           [
             "guide",
@@ -697,9 +697,9 @@
     "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
     "publisher": "NASA",
     "edition": "What's Up: December 2026 Skywatching Tips, 1 December 2026",
-    "authorDeathYear": 9999,
     "published": 2026,
-    "excerptNote": "seven body paragraphs whole and in order, from Europa Clipper through the supermoon; headline, standfirst and sign-off cut; no words inside cut"
+    "excerptNote": "seven body paragraphs whole and in order, from Europa Clipper through the supermoon; headline, standfirst and sign-off cut; no words inside cut",
+    "authorDeathYear": 0
   },
   "license": {
     "status": "public-domain-us-gov",
@@ -710,9 +710,9 @@
     "reviewedAt": "2026-12-15"
   },
   "review": {
-    "pass": 0,
-    "by": "BRID-5",
+    "pass": 2,
+    "by": "BRID-8",
     "at": "2026-12-15",
-    "findingsClosed": 0
+    "findingsClosed": 9
   }
 }
