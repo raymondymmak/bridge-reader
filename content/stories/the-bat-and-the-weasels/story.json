@@ -21,9 +21,9 @@
       "zh": "一只蝙蝠掉在地上，被一只黄鼠狼抓住，就要被杀死吃掉时，它央求放它走。"
     },
     {
-      "x": "The {{Weasel|weasel}} said he [[couldn't do that because|would not do that because|would not let it go because]] he was [[an enemy of all birds on principle|a bird hater who never breaks his rule|an enemy of all birds on principle|principle|“On principle” means “by rule, no matter what.” “A bird hater who never breaks his rule” keeps the rule, but loses the proud, strong sound of the original]].",
+      "x": "The {{Weasel|weasel}} said he [[couldn't do that because|would not do that because|would not let it go because]] he was [[an enemy of all birds on principle|a bird hater who never breaks his rule|he was an enemy of all birds|principle|“On principle” means “by rule, no matter what.” “A bird hater who never breaks his rule” keeps the rule, but loses the proud, strong sound of the original]].",
       "gs": "The weasel said he could not do that, because he was an enemy of all birds on principle.",
-      "zh": "黄鼠狼说不行，因为它原则上是所有鸟的敌人。"
+      "zh": "黄鼠狼说不行，因为它立下原则，是所有鸟的敌人，绝不放过。"
     },
     {
       "x": "\"Oh, but,\" said the {{Bat|bat}}, \"[[I'm not a bird at all: I'm a mouse|I am not a bird at all. I am a mouse|I am not a bird. I am a mouse]].\"",
@@ -58,7 +58,7 @@
     {
       "x": "Look and see which way the ((wind|windbg)) blows before you [[commit yourself|make a promise|promise|commit]].",
       "gs": "Look and see which way the wind blows before you commit yourself.",
-      "zh": "先看看风向再作承诺（先看清局势再答应）。",
+      "zh": "先看清局势再作承诺（风向之比）。",
       "views": "windbg",
       "dp": {
         "q": "What does “which way the wind blows” really mean here?",
@@ -89,7 +89,7 @@
     {
       "xr": "fox-flattery",
       "x": "[[Coming and standing under the tree he looked up and said|He came and stood under the tree, looked up, and said|He stood under the tree and looked up and said]], \"[[What a noble bird|What a wonderful bird|What a fine bird]] I see above me! [[Her beauty is without equal|No other bird is as pretty as her|No bird is as pretty as her]], [[the hue of her plumage exquisite|her feathers have a fine color|her feathers have a fine color|plumage]]. [[If only her voice is as sweet as her looks are fair|If her voice is as sweet as she looks|If her voice is sweet too]], [[she ought without doubt to be Queen of the Birds|she ought to be Queen of the Birds|surely she should be Queen of the Birds]].\"",
-      "gs": "The fox stood under the tree and praised her beauty, her plumage, and her sweet voice. She ought to be Queen of the Birds, he said.",
+      "gs": "The fox praised her beauty and plumage. He said if her voice was sweet too, she ought to be Queen of the Birds.",
       "zh": "他来到树下，抬头说：“我看见一只多么高贵的鸟！她的美丽无人能比，羽毛的颜色精美极了。如果她的声音像她的外貌一样甜美，她毫无疑问应该做鸟中之王。”"
     },
     {
@@ -131,7 +131,7 @@
       "def": "A small, long animal that hunts other small animals. It has sharp teeth.",
       "zh": "黄鼠狼",
       "ex": "Some time after this the Bat was caught in just the same way by another Weasel",
-      "parts": "A weasel is a hunter. In these fables it is the one that lets the bat go.",
+      "parts": "A weasel hunts small animals. In this fable each weasel refuses to free the animal it hates — and is tricked into mercy.",
       "ladder": [
         "small hunter",
         "long hunter animal",
@@ -166,7 +166,7 @@
         "promise",
         "promise firmly",
         "pledge yourself",
-        "commit"
+        "commit yourself"
       ]
     },
     "sow": {
@@ -335,7 +335,7 @@
         ],
         [
           "a weasel hates birds on principle",
-          "principle|enemy of all birds"
+          "hated birds|enemy of all birds|principle"
         ],
         [
           "the bat says it is a bird to the second weasel",
@@ -377,7 +377,7 @@
         ],
         [
           "the sow's babies can see at birth",
-          "can see"
+          "can see|could see|see at birth|see when.*born"
         ],
         [
           "the dog's babies are born blind",
@@ -698,7 +698,7 @@
         ],
         "intro": "A bat has fallen to the ground. Two weasels wait. Each one hates a different animal: how will the bat answer each one?",
         "quest": "Read the Bat part and find how the bat answers each weasel.",
-        "clue": "One weasel never harms a mouse. The other never harms a bird. Watch what the bat calls itself.",
+        "clue": "One weasel hates every bird. The other will never let a mouse go. Watch what the bat calls itself each time.",
         "talk": [
           [
             "guide",
@@ -775,9 +775,9 @@
     "reviewedAt": "2026-12-15"
   },
   "review": {
-    "pass": 0,
-    "by": "BRID-5",
+    "pass": 1,
+    "by": "BRID-8",
     "at": "2026-12-15",
-    "findingsClosed": 0
+    "findingsClosed": 9
   }
 }
