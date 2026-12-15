@@ -10,7 +10,7 @@ export const MANIFEST = [
     "fk": {
       "o": 11.91,
       "p": 7.8,
-      "g": 5.49
+      "g": 5.54
     },
     "cards": 16,
     "secs": 3,
@@ -25,7 +25,7 @@ export const MANIFEST = [
     "fk": {
       "o": 7.63,
       "p": 6.09,
-      "g": 3.29
+      "g": 3.66
     },
     "cards": 43,
     "secs": 4,
@@ -40,7 +40,7 @@ export const MANIFEST = [
     "fk": {
       "o": 5.64,
       "p": 2.71,
-      "g": 2.99
+      "g": 2.9
     },
     "cards": 12,
     "secs": 3,
@@ -66,7 +66,7 @@ export const STORIES = [
       {
         "h": "Franklin steps off the boat",
         "x": "[[I have been the|I have told]] {{more particular|particular-detail}} [[in this description of my journey, and shall be so of my first entry into that city, that you may in your mind compare such unlikely beginnings with the figure I have since made there|my journey carefully, and now my first entry into that city. So you can compare my messy start with the man I became|this part carefully so you can compare my messy start with the man I became]]. I was in my [[working dress|work clothes|work clothes]], my best [[cloaths|clothes|clothes|working-cloaths]] being to come round by sea. I was dirty from my journey; my pockets were stuff'd out with shirts and stockings, and I knew [[no soul|nobody|nobody]] nor where to look for [[lodging|a place to stay|a bed|lodging]]. I was [[fatigued|exhausted|very tired]] with travelling, rowing, and want of rest, I was very hungry; and my whole [[stock of cash|money|money]] consisted of a ((Dutch dollar|colonial-money)), and about a shilling in copper. The latter I gave the people of the boat for my [[passage|boat fare|fare|boat-passage]], who at first refus'd it, on account of my rowing; but I insisted on their taking it. A man being sometimes more [[generous|ready to give|ready to give]] when he has but a little money than when he has plenty, perhaps thro' fear of being thought to have but little.",
-        "gs": "Franklin tells this part carefully so you can compare his messy start with the important man he later became. He wore his work clothes; his best clothes were still coming by sea. He was dirty and tired from travelling and rowing. He was very hungry and had almost no money: one Dutch dollar and a shilling in copper. He paid the boat people with the copper for his ride. They refused it at first because he had rowed, but he made them take it.",
+        "gs": "Franklin tells this part carefully so you can compare his messy start with the important man he later became. He wore his work clothes; his best clothes were still coming by sea. He was dirty and tired from travelling and rowing. He was very hungry and had almost no money: one Dutch dollar and a shilling in copper. He paid the boat people with the copper for his ride. They refused it at first because he had rowed, but he made them take it. Franklin guessed that a man with little money sometimes gives more freely, perhaps from fear of seeming poor.",
         "zh": "我对这次旅程的描写十分详细，对我第一次进入那座城市的描写也要如此。这样，你就能在心里把那样的开头，与我后来在那里的地位相比。我穿着工作服；我最好的衣服要随船绕道运来。我一路风尘仆仆，口袋里塞满衬衫和袜子，我既不认识任何人，也不知道去哪里找住处。我走路、划船、缺少休息，累得精疲力竭，肚子非常饿；我全部的现钱只是一个荷兰元和大约一先令的铜钱。我把后者给了船上的人作船费，他们起初因我划了船而拒绝收，我坚持让他们收下。一个人有时在钱少时比钱多时更大方，或许是怕被人认为钱少。",
         "kicker": "Philadelphia, 1723 — Franklin arrives with almost nothing",
         "omitBefore": "The book’s opening and the canal-boat journey north are cut; this excerpt starts as Franklin nears Philadelphia.",
@@ -75,7 +75,7 @@ export const STORIES = [
       },
       {
         "h": "Three rolls for three pennies",
-        "x": "Then I walked up the street, gazing about till near the ((market-house|old-philadelphia)) I met a boy with bread. I had made many a meal on bread, and, inquiring where he got it, I went immediately to the [[baker's|bread shop|bread shop]] he directed me to, in Second-street, and ask'd for [[bisket|hard dry bread|dry bread|bisket-roll]], intending such as we had in Boston; but they, it seems, were not made in Philadelphia. Then I asked for a [[three-penny loaf|loaf costing three pennies|bread for three pennies|three-penny-loaf]], and was told they had none such. [[So not considering or knowing the difference of money, and the greater cheapness nor the names of his bread, I made him give me three-penny worth of any sort|So, not knowing the money or the bread names, I asked for three pennies' worth of any bread|I did not know the money or bread names, so I asked for three pennies' worth of any bread]]. He gave me, accordingly, three great puffy rolls. I was [[surpriz'd|surprised|surprised]] at the quantity, but took it, and, [[having no room in my pockets, walk'd off with a roll under each arm, and eating the other|pockets full, I carried one under each arm and ate one|one under each arm, ate one]]. Thus I went up Market-street as far as Fourth-street, passing by the door of Mr. Read, my future wife's father; when she, standing at the door, saw me, and thought I made, as I certainly did, a most [[awkward|clumsy and silly|clumsy]], ridiculous appearance. Then I turned and went down Chestnut-street and part of Walnut-street, eating my roll all the way, [[and, coming round, found myself again at Market-street wharf, near the boat I came in, to which I went for a draught of the river water; and, being filled with one of my rolls, gave the other two to a woman and her child that came down the river in the boat with us, and were waiting to go farther|and came back to the wharf near my boat. I drank river water there. Full from one roll, I gave the other two to a woman and child from our boat, waiting to go farther|and came back to the wharf, drank river water, and gave my last two rolls to a woman and child from the boat]].",
+        "x": "Then I walked up the street, gazing about till near the ((market-house|old-philadelphia)) I met a boy with bread. I had made many a meal on bread, and, inquiring where he got it, I went immediately to the [[baker's|bread shop|bread shop]] he directed me to, in Second-street, and ask'd for [[bisket|hard dry bread|hard bread that keeps|bisket-roll]], intending such as we had in Boston; but they, it seems, were not made in Philadelphia. Then I asked for a [[three-penny loaf|loaf costing three pennies|bread for three pennies|three-penny-loaf]], and was told they had none such. [[So not considering or knowing the difference of money, and the greater cheapness nor the names of his bread, I made him give me three-penny worth of any sort|So, not knowing the money or the bread names, I asked for three pennies' worth of any bread|I did not know the money or bread names, so I asked for three pennies' worth of any bread]]. He gave me, accordingly, three great puffy rolls. I was [[surpriz'd|surprised|surprised]] at the quantity, but took it, and, [[having no room in my pockets, walk'd off with a roll under each arm, and eating the other|pockets full, I carried one under each arm and ate one|one under each arm, ate one]]. Thus I went up Market-street as far as Fourth-street, passing by the door of Mr. Read, my future wife's father; when she, standing at the door, saw me, and thought I made, as I certainly did, a most [[awkward|clumsy and silly|clumsy]], ridiculous appearance. Then I turned and went down Chestnut-street and part of Walnut-street, eating my roll all the way, [[and, coming round, found myself again at Market-street wharf, near the boat I came in, to which I went for a draught of the river water; and, being filled with one of my rolls, gave the other two to a woman and her child that came down the river in the boat with us, and were waiting to go farther|and came back to the wharf near my boat. I drank river water there. Full from one roll, I gave the other two to a woman and child from our boat, waiting to go farther|and came back to the wharf, drank river water, and gave my last two rolls to a woman and child from the boat]].",
         "gs": "Franklin walked up the street looking for food. A boy with bread showed him where to buy it. He asked for the hard bread he knew from Boston, but Philadelphia did not make it. He asked for a loaf costing three pennies and was told there was none. So he asked for three pennies’ worth of any bread. The baker gave him three big puffy rolls. With no room in his pockets, he carried one under each arm and ate the third. He passed Mr. Read’s door, where his future wife saw him and thought he looked awkward and silly. He walked down Chestnut Street and Walnut Street, still eating, came back to the wharf, drank river water, and gave his last two rolls to a woman and child from the boat.",
         "zh": "于是我沿街走去，东张西望，直到靠近市场房时遇见一个拿着面包的男孩。我常吃面包，我问他在哪里买的，便立刻去了他指给我的、二街的面包铺，要买我们波士顿那样的烤饼（bisket），但那里的人说费城不做这种面包。然后我又要一个三便士面包，他们说没有。我不懂钱的差别，也不知道面包的价钱和名称，于是让他给我三便士的任何面包。他照样给了我三个大大的松软面包卷。我惊讶于数量，但还是拿了；口袋没地方放，我就把每个胳膊下夹一个，边走边吃另一个。这样我沿市场大街走到第四街，路过里德先生的门口；这时他女儿、我未来的妻子站在门口，看见了我，觉得我——确实是——样子最笨拙、最可笑。然后我转身走下栗子街和部分核桃街，一路吃着面包卷，绕回来又到了市场街码头，靠近我乘船来的地方，我到那里喝河水；吃饱一个面包卷后，我把另外两个给了和我们同船顺河而下、正在等着继续前行的一个妇人和孩子。",
         "dp": {
@@ -116,7 +116,7 @@ export const STORIES = [
         "h": "Keimer’s broken press",
         "x": "[[Keimer's printing-house, I found, consisted of an old shatter'd press, and one small, worn-out font of English which he was then using himself, composing an Elegy on Aquila Rose, before mentioned, an ingenious young man, of excellent character, much respected in the town, clerk of the Assembly, and a pretty poet|Keimer's shop had a broken press and one small worn-out font. He was setting an Elegy for Aquila Rose, a clever young man, clerk of the Assembly and a good poet|Keimer had a broken press and one worn-out set of letters. He was setting a poem for Aquila Rose|font-cases]]. Keimer made verses too, but very [[indifferently|badly|badly]]. He could not be said to write them, [[for his manner was to compose them in the types directly out of his head|he set them straight in type, out of his head|He set words in type straight from thought]]. So there being no copy, but one pair of ((cases|font-cases)), and the Elegy likely to require all the letter, no one could help him. [[I endeavor'd to put his press (which he had not yet us'd, and of which he understood nothing) into order fit to be work'd with; and, promising to come and print off his Elegy as soon as he should have got it ready, I return'd to Bradford's, who gave me a little job to do for the present, and there I lodged and dieted|I fixed his press, never used by him, so it could work. I promised to print the Elegy when ready, then went back to Bradford's for a small job, lodging and food|I fixed his press, promised to print his poem later, and went back to Bradford's for a small job, lodging and food]]. A few days after, Keimer sent for me to print off the Elegy. And now he had got another pair of ((cases|font-cases)), and a [[pamphlet|thin booklet|pamphlet|pamphlet]] to reprint, on which he set me to work.",
         "gs": "Keimer’s printing house had an old broken press and a small worn-out font. He was using it to set an Elegy for Aquila Rose, a clever young man of good character, clerk of the Assembly and a fair poet. Keimer wrote verses too, but badly. He did not write them on paper; he set them straight into the metal type out of his head. With no written copy, only one pair of cases and the Elegy needing nearly all the letters, nobody could help him. Franklin put the unused press in working order and promised to print the Elegy when ready. He went back to Bradford’s for a small job, lodging and food. A few days later Keimer sent for him to print the Elegy, and now had another pair of cases and a pamphlet to reprint.",
-        "zh": "我发现凯默的印刷所里只有一台破旧的印刷机，和一套小而破旧的英文字体，他当时正用它排印一篇哀歌，悼念上文提到过的阿奎拉·罗斯——一个才智过人的年轻人，品行优良，在城里很受尊敬，是议会的书记员，也写得一手不错的诗。凯默也写诗，但写得很差。不能说他是在写诗，因为他的方式是直接在铅字里凭脑子构思。没有稿子，只有一副字盘，哀歌又可能需要全部的铅字，所以没人能帮他。我努力把他那台还没用过、他也完全不懂的印刷机修整到能工作的状态，并答应等他准备好就来印哀歌，然后回到布拉德福德那里，他给了我一个目前的小活儿，我还在那里住和吃饭。几天后，凯默派人叫我去印刷那篇哀歌。他这时又弄到一副字盘和一本要重印的小册子，让我干这活。",
+        "zh": "我发现凯默的印刷所里只有一台破旧的印刷机，和一套小而破旧的英文字体，他当时正用它排印一篇哀歌，悼念上文提到过的阿奎拉·罗斯——一个才智过人的年轻人，品行优良，在城里很受尊敬，是议会的书记员，也写得一手不错的诗。凯默也写诗，但写得很差。不能说他是在写诗，因为他的方式是直接在铅字里凭脑子构思。没有稿子，只有一套字箱（放活字的浅木盘），哀歌又可能需要几乎全部的铅字，所以没人能帮他。我努力把他那台还没用过、他也完全不懂的印刷机修整到能工作的状态，并答应等他准备好就来印哀歌，然后回到布拉德福德那里，他给了我一个目前的小活儿，我还在那里住和吃饭。几天后，凯默派人叫我去印刷那篇哀歌。他这时又弄到一套字箱和一本要重印的小册子，让我干这活。",
         "dp": {
           "q": "Why could nobody help Keimer compose his Elegy?",
           "a": "Keimer set the poem straight into the metal types with no written copy, and the poem needed nearly all his letters. With one pair of cases, every letter was already locked in the Elegy."
@@ -320,7 +320,7 @@ export const STORIES = [
         "parts": "A pamphlet is a little book of few pages, stitched or stapled together.",
         "ladder": [
           "a thin little book",
-          "pamphlet",
+          "thin paper-covered booklet",
           "pamphlet",
           "pamphlet"
         ]
@@ -335,7 +335,7 @@ export const STORIES = [
         "parts": "il- means not, plus literate, from littera, a letter: not lettered, not able to use letters.",
         "ladder": [
           "can barely read or write",
-          "illiterate",
+          "barely schooled",
           "illiterate",
           "illiterate"
         ]
@@ -756,7 +756,7 @@ export const STORIES = [
         "I ate there while people slyly asked questions, seeming to suspect from my youth and looks that I might be a runaway."
       ],
       "4": [
-        "After dinner I was sleepy again, lay down undressed, slept until six in the evening, ate supper, went to bed early and slept soundly until morning.",
+        "After dinner I was sleepy again, lay down still dressed, slept until six in the evening, ate supper, went to bed early and slept soundly until morning.",
         "Then I tidied myself as best I could and went to printer Andrew Bradford’s shop.",
         "There I found his old father, whom I had seen in New York and who had reached Philadelphia on horseback before me.",
         "He introduced me to his son, who received me kindly and gave me breakfast but said he had no work now because he had just hired someone; another new printer, Keimer, might employ me, and if not I could lodge with Bradford and do odd jobs until busier work came."
@@ -950,6 +950,12 @@ export const STORIES = [
       "shareAlike": false,
       "reviewedBy": "BRID-7",
       "reviewedAt": "2026-12-15"
+    },
+    "review": {
+      "pass": 1,
+      "by": "BRID-8",
+      "at": "2026-12-15",
+      "findingsClosed": 6
     }
   },
   {
@@ -971,8 +977,8 @@ export const STORIES = [
         "h": "The chief",
         "kicker": "A crow who knows the world",
         "x": "Silverspot was a [[crow of the world|top crow|top crow|crowworld|“Of the world” here does not mean all over the earth. It means a crow who has learned the world and can lead others.]]. He was truly a successful crow. [[He lived in a region that, though full of dangers|He lived in a place full of food and danger|Food place with danger]], [[abounded with food|had lots of food|had lots of food|abound]]. In the old, [[unrepaired nest|old nest that no one fixed|old nest|nest]] he [[raised a brood each year with his wife|raised babies each year with his wife|raised babies]], whom, by the way, I [[never could distinguish|could never tell apart|could not tell]], and when the crows again gathered together he was their [[acknowledged chief|known leader|leader|chief]].",
-        "gs": "Silverspot was a top crow who knew how to live. He lived where food was plentiful, even though danger was close. Each year he and his wife raised babies in the same old nest. When all the crows met again, Silverspot was their known leader.",
-        "zh": "银点是一只懂世故的乌鸦，真正是一只成功的乌鸦。他们住的地方虽然危险，却食物丰富。他和妻子每年在老斁里育小乌鸦，当乌鸦再次聚集时，他是他们得认的首领。",
+        "gs": "Silverspot was a top crow who knew how to live. He lived where food was plentiful, even though danger was close. Each year he and his wife raised babies in the old nest nobody had repaired. When all the crows met again, Silverspot was their known leader.",
+        "zh": "银点是一只懂世故的乌鸦，真正是一只成功的乌鸦。他住在一个虽然处处危险、却食物丰富的地区。他和妻子每年在那座没人修过的老窝里养育一窝小乌鸦；当乌鸦们再次聚集时，他是它们公认的首领。",
         "dp": {
           "q": "Why does Seton call Silverspot a “crow of the world” when he stays in one place?",
           "a": "The phrase does not mean Silverspot travels the earth. It means he knows the world he lives in: where food is, where danger hides, and how the flock works. “Of the world” is Seton’s way of saying worldly and wise.",
@@ -982,7 +988,7 @@ export const STORIES = [
       {
         "x": "The [[reassembling|gathering again|gathering again|reassemble]] [[takes place about the end of June--the young crows|happens in late June, and the young crows|happens late June]] with their [[bob-tails|short tail feathers|short tails|bobtail]], soft wings, and [[falsetto voices|high squeaky voices|high squeaky voices|falsetto]] [[are brought by their parents, whom they nearly equal in size,|come with parents nearly as big,|come with big parents,]] and [[introduced to society at the old pine woods|meet the band in the old pine woods|meet all in pine woods]], a woods that is at once their [[fortress and college|safe fort and school|safe and school|fortress]]. Here they find [[security in numbers|safety in numbers|safety in the group|security]] and in [[lofty yet sheltered perches|high safe branches|high safe branches|perch]], and here they [[begin their schooling|start school|start school]] and [[are taught all the secrets of success in crow life|learn all the secrets of crow life|learn crow secrets]], and in crow life [[the least failure does not simply mean begin again|one miss does not mean start over|no second chance]]. It means death.",
         "gs": "At the end of June the crows meet again in the old pine woods. Parents bring their young crows, whose short tails and soft wings and squeaky voices show how new they are. The woods keep them both safe and teach them. Here the young crows learn how to succeed, in a life where even one mistake can mean death.",
-        "zh": "六月底前后，乌鸦重新集合，父母把年轻乌鸦带到老松林。年轻乌鸦尾巴短、翅膀软、声音尖细，却已几乎和成年乌鸦一样大。林子既是它们的堡垒，也是它们的学校。在这里，年轻乌鸦靠群体和又高又遮蔽的栖木获得安全，并开始上学，学习乌鸦生活成功的全部秘密——而在乌鸦生活里，最小的失败并不意味着重新开始。",
+        "zh": "六月底前后，乌鸦们重新聚集——父母把尾巴短短、翅膀软软、声音尖细的年轻乌鸦带来。它们体形几乎和父母一样大，被介绍到老松林这个社会里；这片林子同时是它们的堡垒和学校。在这里，它们靠成群和又高又遮蔽的栖木获得安全，也在这里开始上学，学习乌鸦生活中成功的全部秘密。而在乌鸦生活中，哪怕最微小的失败，也不仅仅意味着重新开始。它意味着死亡。",
         "xr": "atford"
       },
       {
@@ -996,15 +1002,15 @@ export const STORIES = [
       },
       {
         "h": "The drill school",
-        "x": "In a week or two the [[moulting season|old feather shedding time|shedding time|moult]] comes. At this time the old crows are usually [[irritable and nervous|cross and jumpy|cross|irritable]], but it does not stop them from [[beginning to drill the youngsters|starting to train the young|start training]], who, of course, [[do not much enjoy the punishment and nagging they get|do not like being scolded|hate scolding]] so soon after they have been [[mamma's own darlings|pet babies|babies]]. [[But it is all for their good|It helps them|It helps them]], as the old lady said when she skinned the eels, and old Silverspot [[is an excellent teacher|is a great teacher|great teacher]]. Sometimes he seems to make a speech to them. [[What he says I cannot guess|No one can guess what he says|No one can guess]], but judging by the way they receive it, it must be [[extremely witty|very funny|very funny|witty]]. [[Each morning there is a company drill|Each morning they all drill|Drill each morning]], for the young ones naturally drop into two or three [[squads|small groups|groups|squads]] [[according to their age and strength|by age and strength|by age]]. The rest of the day they [[forage|hunt for food|find food|forage]] with their parents.",
+        "x": "In a week or two the [[moulting season|old feather shedding time|shedding time|moult]] comes. At this time the old crows are usually [[irritable and nervous|cross and jumpy|cross|irritable]], but it does not stop them from [[beginning to drill the youngsters|starting to train the young|start training]], who, of course, [[do not much enjoy the punishment and nagging they get|do not like being scolded much|do not love being scolded]] so soon after they have been [[mamma's own darlings|pet babies|babies]]. [[But it is all for their good|It helps them|It helps them]], as the old lady said when she skinned the eels, and old Silverspot [[is an excellent teacher|is a great teacher|great teacher]]. Sometimes he seems to make a speech to them. [[What he says I cannot guess|No one can guess what he says|No one can guess]], but judging by the way they receive it, it must be [[extremely witty|very funny|very funny|witty]]. [[Each morning there is a company drill|Each morning they all drill|Drill each morning]], for the young ones naturally drop into two or three [[squads|small groups|groups|squads]] [[according to their age and strength|by age and strength|by age]]. The rest of the day they [[forage|hunt for food|find food|forage]] with their parents.",
         "gs": "After a week or two the old crows start to shed their feathers, and they feel cross and jumpy. Yet they begin to train the young. The young do not enjoy being scolded so soon after being darlings, but it is for their good. Silverspot is a first-rate teacher. Sometimes he seems to give a funny speech. Each morning the young crows drill in small groups by age and strength. The rest of the day they hunt for food with their parents.",
         "zh": "一两周后进入换羽季。老乌鸦通常烦躁紧张，却不妨碍它们开始训练年轻乌鸦。年轻乌鸦不久前还是妈妈的心肝宝贝，很不喜欢这份惩罚和唠叨。但这一切都是为它们好，老银点是非常优秀的老师。有时候它好像在发表演讲。它说什么我猜不到，但从它们的反应判断，它一定极其风趣。每天早上都有一次集体训练，因为年轻乌鸦会自然按年龄和体力分成两三队。其余时间它们和父母觅食。",
         "views": "moult"
       },
       {
-        "x": "[[When at length September comes we find a great change.|By September much has changed.|By September all changed.]] The [[rabble of silly little crows|silly young crow group|small silly group|rabble]] [[have begun to learn sense.|have begun to learn sense.|now learn sense.]] The [[delicate blue iris|pale blue eye ring|pale blue eye|iris]] of their eyes, the sign of a [[fool-crow|silly young crow|silly crow|foolcrow]], [[has given place to the dark brown eye of the old stager.|has turned into the dark brown eye of an old expert.|is now dark brown old eye.]] [[They know their drill now and have learned sentry duty.|They know their drill now and have learned watch duty.|Now drill and watch duty.]] [[They have been taught guns and traps|They have learned about guns and traps|Learned guns and traps]] and taken a [[special course in wireworms and green-corn|special course on wire bugs and green corn|lessons on bugs and corn|wireworm]]. [[They know that a fat old farmer's wife is much less dangerous, though so much larger, than her fifteen-year-old son|They know a fat farmer's wife is far less danger than her son, though she is bigger|Fat wife less danger than son]], and [[they can tell the boy from his sister|they can tell boy from girl|tell boy from girl]]. [[They know that an umbrella is not a gun|They know an umbrella is not a gun|Umbrella not gun]], and [[they can count up to six|they can count to six|count to six]], which is fair for young crows, though Silverspot can [[go up nearly to thirty|count nearly to thirty|count near thirty]]. They know the smell of [[gunpowder|the powder that makes guns bang|gun powder|gunpowder]] and the south side of a [[hemlock-tree|hemlock tree|hemlock tree|hemlock]], and [[begin to plume themselves upon being crows of the world|begin to feel proud of being crows of the world|feel proud world crows]]. They always [[fold their wings three times after alighting|fold wings three times after landing|fold wings three times]], to be sure that it is neatly done. [[They know how to worry a fox into giving up half his dinner|They know how to worry a fox till it gives up half its dinner|Worry fox to half dinner]], and also that when the [[kingbird|small bold bird|small bold bird|kingbird]] or the [[purple martin|dark purple bird|purple bird|martin]] [[assails them|attacks them|attacks them|assail]] they must [[dash into a bush|dash into a bush|run into bush]], for it is [[as impossible to fight the little pests as it is for the fat apple-woman to catch the small boys|as hopeless to fight them as for the apple-woman to catch the boys|hopeless to fight them]] who have [[raided her basket|stolen from her basket|took from her basket|raid]]. [[All these things do the young crows know|Young crows know all these things|Young crows know all this]]; but they have taken no lessons in [[egg-hunting|egg stealing|egg hunting]] yet, for it is not the season. They [[are unacquainted with|do not yet know|do not know|unacquainted]] clams, and have never [[tasted horses' eyes|tasted horse eyes|tried horse eyes]], or seen [[sprouted corn|new sprouted corn|new corn|corn]], and [[they don't know a thing about travel|they know nothing about travel|know nothing travel]], the [[greatest educator of all|best teacher of all|best teacher]]. [[They did not think of that two months ago|Two months ago they did not think of that|Two months ago no thought]], and since then they have thought of it, but have learned to [[wait till their betters are ready|wait till older birds are ready|wait for elders]].",
-        "gs": "By September the young crows have changed a lot. Their pale blue eyes have turned dark brown, the sign of an old expert. They know their drill and watch duty. They have learned about guns, traps, wireworms and green corn. They know a fat farmer’s wife is less danger than her son, and they can tell the boy from his sister. An umbrella is not a gun. They can count to six; Silverspot can count nearly to thirty. They know the smell of gunpowder and the south side of a hemlock tree, and they feel proud to be crows of the world. After landing they fold their wings three times so it looks neat. They can nag a fox into giving up half its dinner. When a kingbird or a purple martin attacks them, they dash into a bush — fighting them is hopeless, just as the apple-woman cannot catch the boys who raided her basket. But they have not yet learned egg-hunting, because it is not the season. They do not know clams, have never tasted horses’ eyes or seen sprouted corn, and know nothing about travel, the best teacher of all. Two months ago they did not think of that; now they have thought of it, but have learned to wait until the older birds are ready.",
-        "zh": "到九月，年轻乌鸦已大不相同。淡蓝色的眼青变成了深褐色的眼睛，这是老手才有的标志。它们学会了训练和站岗，学了枪和陷阱、线虫和青玉米的课程。它们知道，胖胖的农妇虽然大得多，却比她十五岁的儿子安全得多，还能把儿子和女儿分清。它们知道伞不是枪，能数到六，而银点能数到接近三十。它们记得枪药的气味和铁杉树的南面，并为成为“世界的乌鸦”而自豪。每次落地之后，它们总要折三次翅膀，确保动作整齐。它们能把狐狸缠到放弃一半晚餐；但当王鸟或紫燕袭击时，就必须冲进灌木——同这些小害虫交手是不可能的，就像胖苹果婆想抓偷了她篮子的小男孩一样。这些东西年轻乌鸦都知道，但还没上过偷蛋的课，因为现在不是季节。它们不认识蛤蜊，从未尝过马眼睛，也没见过发芽的玉米，对旅行——所有教育中最伟大的老师——更是一无所知。两个月前它们还没想到这一点，此后想到了，却学会了等长辈准备好再说。",
+        "x": "[[When at length September comes we find a great change.|By September much has changed.|By September all changed.]] The [[rabble of silly little crows|silly young crow group|small silly group|rabble]] [[have begun to learn sense.|are starting to learn sense.|now learn sense.]] The [[delicate blue iris|pale blue eye ring|pale blue eye|iris]] of their eyes, the sign of a [[fool-crow|silly young crow|silly crow|foolcrow]], [[has given place to the dark brown eye of the old stager.|has become the dark brown eye of an old expert.|is now dark brown old eye.]] [[They know their drill now and have learned sentry duty.|They know their drill and watch duty now.|They know drill and watch duty.]] [[They have been taught guns and traps|They have been taught about guns and traps|They learn guns and traps]] and taken a [[special course in wireworms and green-corn|special course on wire bugs and green corn|lessons on bugs and corn|wireworm]]. [[They know that a fat old farmer's wife is much less dangerous, though so much larger, than her fifteen-year-old son|They know the fat wife is safer than her fifteen-year-old son|The fat wife is safer than her son, who is fifteen]], and [[they can tell the boy from his sister|they can tell the boy from the girl|they tell boy from girl]]. [[They know that an umbrella is not a gun|They know an umbrella is not a gun|An umbrella is not a gun]], and [[they can count up to six|they can count to six|they can count to six]], which is fair for young crows, though Silverspot can [[go up nearly to thirty|count nearly to thirty|count near thirty]]. They know the smell of [[gunpowder|the powder that makes guns bang|gun powder|gunpowder]] and the south side of a [[hemlock-tree|hemlock tree|hemlock tree|hemlock]], and [[begin to plume themselves upon being crows of the world|begin to feel proud of being crows of the world|feel proud to be world crows]]. They always [[fold their wings three times after alighting|fold wings three times after landing|fold wings three times]], to be sure that it is neatly done. [[They know how to worry a fox into giving up half his dinner|They know how to nag a fox and make it give up half its dinner|Nag a fox to give up half its dinner]], and also that when the [[kingbird|small bold bird|small bold bird|kingbird]] or the [[purple martin|dark purple bird|purple bird|martin]] [[assails them|attacks them|attacks them|assail]] they must [[dash into a bush|run into a bush fast|run into bush fast]], for it is [[as impossible to fight the little pests as it is for the fat apple-woman to catch the small boys|as hopeless to fight them as for the apple-woman to catch the boys|hopeless to fight them]] who have [[raided her basket|stolen from her basket|took from her basket|raid]]. [[All these things do the young crows know|Young crows know all these things|Young crows know all this]]; but they have taken no lessons in [[egg-hunting|egg stealing|egg hunting]] yet, for it is not the season. They [[are unacquainted with|do not yet know|do not know|unacquainted]] clams, and have never [[tasted horses' eyes|tasted horse eyes|tried horse eyes]], or seen [[sprouted corn|new sprouted corn|new corn|corn]], and [[they don't know a thing about travel|they know nothing about travel|know nothing travel]], the [[greatest educator of all|best teacher of all|best teacher]]. [[They did not think of that two months ago|Two months ago they did not think of that|Two months ago no thought]], and since then they have thought of it, but have learned to [[wait till their betters are ready|wait till older birds are ready|wait for elders]].",
+        "gs": "By September the young crows have changed a lot. Their pale blue eyes have given way to the dark brown eyes of an old expert — the old pale blue was the sign of a silly young crow. They know their drill and watch duty. They have learned about guns, traps, wireworms and green corn. They know a fat farmer’s wife is far less dangerous than her fifteen-year-old son, even though she is much bigger, and they can tell the boy from his sister. An umbrella is not a gun. They can count up to six, which is fair for young crows; Silverspot can count nearly to thirty. They know the smell of gunpowder and the south side of a hemlock tree, and they feel proud to be crows of the world. After landing they fold their wings three times so it looks neat. They can worry a fox into giving up half its dinner. When a kingbird or a purple martin attacks them, they dash into a bush — fighting them is hopeless, just as the apple-woman cannot catch the boys who raided her basket. But they have not yet learned egg-hunting, because it is not the season. They do not know clams, have never tasted horses’ eyes or seen sprouted corn, and know nothing about travel, the best teacher of all. Two months ago they did not think of that; now they have thought of it, but have learned to wait until the older birds are ready.",
+        "zh": "到九月，年轻乌鸦已大不相同。淡蓝色的虹膜变成了深褐色的眼睛，这是老手才有的标志。它们学会了训练和站岗，学了枪和陷阱、线虫和青玉米的课程。它们知道，胖胖的农妇虽然大得多，却比她十五岁的儿子安全得多，还能把儿子和女儿分清。它们知道伞不是枪，能数到六，而银点能数到接近三十。它们记得枪药的气味和铁杉树的南面，并为成为“世界的乌鸦”而自豪。每次落地之后，它们总要折三次翅膀，确保动作整齐。它们能把狐狸缠到放弃一半晚餐；但当王鸟或紫燕袭击时，就必须冲进灌木——同这些小害虫交手是不可能的，就像胖苹果婆想抓偷了她篮子的小男孩一样。这些东西年轻乌鸦都知道，但还没上过偷蛋的课，因为现在不是季节。它们不认识蛤蜊，从未尝过马眼睛，也没见过发芽的玉米，对旅行——所有教育中最伟大的老师——更是一无所知。两个月前它们还没想到这一点，此后想到了，却学会了等长辈准备好再说。",
         "views": "crowcount"
       },
       {
@@ -1310,7 +1316,7 @@ export const STORIES = [
         "rar": "common",
         "def": "To train by repeating the same movements again and again until they are automatic.",
         "zh": "操练，训练",
-        "ex": "old Silverspot is an excellent teacher. Sometimes he seems to make a speech",
+        "ex": "beginning to drill the youngsters",
         "parts": "drill = soldiers repeat orders until the body obeys without thinking.",
         "ladder": [
           "practice",
@@ -1815,7 +1821,7 @@ export const STORIES = [
           ],
           [
             "They still do not know egg-hunting, clams, or travel",
-            "egg|clam|travel|season"
+            "\\b(not yet|have not|do not|never|no)\\b.{0,30}\\b(egg|clam|travel)\\b"
           ]
         ],
         "model": "First the young crows get to know every crow in the band. Then, in moulting season, the cross old crows drill them each morning. By September they know drill, sentry duty, guns, traps and counting to six — but not yet egg-hunting, clams or travel."
@@ -2328,7 +2334,7 @@ export const STORIES = [
           ],
           "intro": "Morning drill. The young drop into squads by age and strength, while the old crows — cross from moulting — train them anyway.",
           "quest": "List what September’s young crows now know, and what they must still learn later.",
-          "clue": "By September: drill, sentry duty, guns and traps, counting to six. Not yet: eggs, clams, or travel.",
+          "clue": "September inventory is one long paragraph — eyes, drill, dangers, counting. Find what is still missing.",
           "talk": [
             [
               "guide",
@@ -2417,10 +2423,10 @@ export const STORIES = [
       "reviewedAt": "2026-12-15"
     },
     "review": {
-      "pass": 0,
-      "by": "BRID-6",
+      "pass": 1,
+      "by": "BRID-8",
       "at": "2026-12-15",
-      "findingsClosed": 0
+      "findingsClosed": 10
     }
   },
   {
@@ -2446,9 +2452,9 @@ export const STORIES = [
         "zh": "一只蝙蝠掉在地上，被一只黄鼠狼抓住，就要被杀死吃掉时，它央求放它走。"
       },
       {
-        "x": "The {{Weasel|weasel}} said he [[couldn't do that because|would not do that because|would not let it go because]] he was [[an enemy of all birds on principle|a bird hater who never breaks his rule|an enemy of all birds on principle|principle|“On principle” means “by rule, no matter what.” “A bird hater who never breaks his rule” keeps the rule, but loses the proud, strong sound of the original]].",
+        "x": "The {{Weasel|weasel}} said he [[couldn't do that because|would not do that because|would not let it go because]] he was [[an enemy of all birds on principle|a bird hater who never breaks his rule|he was an enemy of all birds|principle|“On principle” means “by rule, no matter what.” “A bird hater who never breaks his rule” keeps the rule, but loses the proud, strong sound of the original]].",
         "gs": "The weasel said he could not do that, because he was an enemy of all birds on principle.",
-        "zh": "黄鼠狼说不行，因为它原则上是所有鸟的敌人。"
+        "zh": "黄鼠狼说不行，因为它立下原则，是所有鸟的敌人，绝不放过。"
       },
       {
         "x": "\"Oh, but,\" said the {{Bat|bat}}, \"[[I'm not a bird at all: I'm a mouse|I am not a bird at all. I am a mouse|I am not a bird. I am a mouse]].\"",
@@ -2483,7 +2489,7 @@ export const STORIES = [
       {
         "x": "Look and see which way the ((wind|windbg)) blows before you [[commit yourself|make a promise|promise|commit]].",
         "gs": "Look and see which way the wind blows before you commit yourself.",
-        "zh": "先看看风向再作承诺（先看清局势再答应）。",
+        "zh": "先看清局势再作承诺（风向之比）。",
         "views": "windbg",
         "dp": {
           "q": "What does “which way the wind blows” really mean here?",
@@ -2514,7 +2520,7 @@ export const STORIES = [
       {
         "xr": "fox-flattery",
         "x": "[[Coming and standing under the tree he looked up and said|He came and stood under the tree, looked up, and said|He stood under the tree and looked up and said]], \"[[What a noble bird|What a wonderful bird|What a fine bird]] I see above me! [[Her beauty is without equal|No other bird is as pretty as her|No bird is as pretty as her]], [[the hue of her plumage exquisite|her feathers have a fine color|her feathers have a fine color|plumage]]. [[If only her voice is as sweet as her looks are fair|If her voice is as sweet as she looks|If her voice is sweet too]], [[she ought without doubt to be Queen of the Birds|she ought to be Queen of the Birds|surely she should be Queen of the Birds]].\"",
-        "gs": "The fox stood under the tree and praised her beauty, her plumage, and her sweet voice. She ought to be Queen of the Birds, he said.",
+        "gs": "The fox praised her beauty and plumage. He said if her voice was sweet too, she ought to be Queen of the Birds.",
         "zh": "他来到树下，抬头说：“我看见一只多么高贵的鸟！她的美丽无人能比，羽毛的颜色精美极了。如果她的声音像她的外貌一样甜美，她毫无疑问应该做鸟中之王。”"
       },
       {
@@ -2556,7 +2562,7 @@ export const STORIES = [
         "def": "A small, long animal that hunts other small animals. It has sharp teeth.",
         "zh": "黄鼠狼",
         "ex": "Some time after this the Bat was caught in just the same way by another Weasel",
-        "parts": "A weasel is a hunter. In these fables it is the one that lets the bat go.",
+        "parts": "A weasel hunts small animals. In this fable each weasel refuses to free the animal it hates — and is tricked into mercy.",
         "ladder": [
           "small hunter",
           "long hunter animal",
@@ -2591,7 +2597,7 @@ export const STORIES = [
           "promise",
           "promise firmly",
           "pledge yourself",
-          "commit"
+          "commit yourself"
         ]
       },
       "sow": {
@@ -2760,7 +2766,7 @@ export const STORIES = [
           ],
           [
             "a weasel hates birds on principle",
-            "principle|enemy of all birds"
+            "hated birds|enemy of all birds|principle"
           ],
           [
             "the bat says it is a bird to the second weasel",
@@ -2802,7 +2808,7 @@ export const STORIES = [
           ],
           [
             "the sow's babies can see at birth",
-            "can see"
+            "can see|could see|see at birth|see when.*born"
           ],
           [
             "the dog's babies are born blind",
@@ -3123,7 +3129,7 @@ export const STORIES = [
           ],
           "intro": "A bat has fallen to the ground. Two weasels wait. Each one hates a different animal: how will the bat answer each one?",
           "quest": "Read the Bat part and find how the bat answers each weasel.",
-          "clue": "One weasel never harms a mouse. The other never harms a bird. Watch what the bat calls itself.",
+          "clue": "One weasel hates every bird. The other will never let a mouse go. Watch what the bat calls itself each time.",
           "talk": [
             [
               "guide",
@@ -3200,10 +3206,10 @@ export const STORIES = [
       "reviewedAt": "2026-12-15"
     },
     "review": {
-      "pass": 0,
-      "by": "BRID-5",
+      "pass": 1,
+      "by": "BRID-8",
       "at": "2026-12-15",
-      "findingsClosed": 0
+      "findingsClosed": 9
     }
   }
 ];
