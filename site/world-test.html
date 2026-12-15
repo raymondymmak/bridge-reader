@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridge Reader — world engine harness</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/reader.css">
+<link rel="stylesheet" href="css/world.css">
+<link rel="stylesheet" href="css/duo.css">
+<link rel="stylesheet" href="css/world-kit.css">
+<style>
+  .harness-head{max-width:1000px;margin:0 auto 14px}
+  .harness-head h1{font-size:clamp(22px,3vw,30px);margin:0 0 4px}
+  .harness-head p{color:var(--muted);margin:0 0 10px;font-size:15px}
+  .harness-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .harness-state{font-size:13px;color:var(--muted)}
+  .harness-state b{color:var(--ink)}
+  #readerPanel{max-width:1000px;margin:14px auto 0}
+  #readerPanel .btn{margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap" style="max-width:1060px">
+  <div class="top">
+    <div class="brand">Bridge <mark>Reader</mark></div>
+    <span class="eyebrow">world engine harness</span>
+  </div>
+  <div class="harness-head">
+    <h1>The Fox and the Grapes — engine test world</h1>
+    <p>A fixture story per plan §3: three SEC parts, one place each, driven only by the
+       generic engine in <code>site/js/world/</code>. No pilot content, no <code>app.js</code>.</p>
+    <div class="harness-actions">
+      <button class="btn primary" id="openWorldBtn">🗺 Open the world</button>
+      <button class="btn" id="resetWorldBtn">↺ Reset progress</button>
+      <span class="harness-state" id="harnessState" aria-live="polite"></span>
+    </div>
+  </div>
+  <div id="worldHost"></div>
+  <section id="readerPanel" hidden aria-label="Opened story part">
+    <div class="card">
+      <span class="eyebrow" id="readerKicker">Story part</span>
+      <h2 id="readerTitle" style="margin:4px 0 8px"></h2>
+      <div id="readerParas"></div>
+      <button class="btn primary" id="readerDoneBtn">✓ Done reading · back to the world</button>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script type="module">
+import { mountWorld, validateWorld } from "./js/world/engine.js";
+import { store } from "./js/store.js";
+
+/* Fixture: ONLY the plan §3 world block (plus the secs it points at). */
+const FIXTURE = {
+  id: "world-test-fox",
+  text: { title: "The Fox and the Grapes" },
+  secs: [
+    { id: "f1", t: "The Fox", paras: [0, 1], look: "What does the fox want?",
+      model: "A thirsty fox tries and fails to reach the grapes, then calls them sour." },
+    { id: "f2", t: "The Jump", paras: [2, 3], look: "How many times does the fox try?",
+      model: "The fox jumps again and again but the grapes hang too high." },
+    { id: "f3", t: "Sour Grapes", paras: [4], look: "What does the fox say at the end?",
+      model: "The fox walks away and says the grapes were sour anyway." },
+  ],
+  world: {
+    style: "fable",
+    map: "grove",
+    cast: {
+      guide: { name: "Nova", role: "Story guide" },
+      critic: { name: "Quinn", role: "Story detective" },
+    },
+    places: [
+      { sec: "f1", name: "The Vineyard", icon: "🍇", pin: [240, 330, "r"],
+        intro: "One hot day. A thirsty fox comes trotting to a sunny vineyard.",
+        quest: "What does the fox want?",
+        clue: "The fox wants the grapes — they look ripe and sweet.",
+        talk: [
+          ["guide", "Welcome to the vineyard! Follow the fox. What is he hoping to find?"],
+          ["critic", "Hold on. Who told us the grapes are sweet — the fox, or someone who tasted them?"],
+          { role: "critic", cq: "source", text: "The fox wants those grapes badly. Does wanting them make them sweet?",
+            ask: [
+              ["Yes, he can tell by looking", "critic", "Wanting is not tasting. Keep your eyes open — and your nose."],
+              ["No, he has not tasted them yet", "guide", "Sharp. The story says the grapes look ripe. Looking is not tasting."],
+              ["Sweet or not, he wants them", "critic", "True — desire is real even when the facts are not in yet."],
+            ] },
+        ] },
+      { sec: "f2", name: "The High Vine", icon: "🌿", pin: [520, 250, "c"],
+        intro: "The grapes hang high on the vine. The fox takes a run and jumps…",
+        quest: "How many times does the fox try, and why does he fail?",
+        clue: "He jumps again and again, but the grapes hang just too high.",
+        talk: [
+          ["guide", "The vine is tall and the grapes hang high. Watch the fox try."],
+          { role: "critic", cq: "evidence", text: "He jumps once, twice, again. What would prove the grapes are truly out of reach?",
+            ask: [
+              ["Count the jumps and see how close he gets", "guide", "Exactly — measure the gap between paw and grapes."],
+              ["Ask the fox", "critic", "The fox is exact… about wanting. About reaching? Check for yourself."],
+              ["Look at the vine", "critic", "Good eyes. Height is evidence you can see."],
+            ] },
+        ] },
+      { sec: "f3", name: "The Fox Walks Away", icon: "🦊", pin: [770, 450, "l"],
+        intro: "At last the fox turns away. His nose rises. His legs walk on.",
+        quest: "What does the fox say at the end — and do we believe him?",
+        clue: "He says the grapes were sour anyway — but earlier he wanted them badly.",
+        talk: [
+          ["guide", "The fox gives up the jump. Listen to what he says as he goes."],
+          ["critic", "“They were sour anyway.” Sour — or just out of reach?"],
+        ] },
+    ],
+  },
+  paras: [
+    "One hot day a thirsty fox came to a vineyard. Grapes hung from a vine, ripe and ready.",
+    "“Just what I need,” thought the fox. He licked his lips and looked up.",
+    "He ran and jumped — splash! No. He backed up, ran faster, and jumped again.",
+    "Higher and higher he jumped, but the grapes hung too high to reach.",
+    "At last he walked away. “Those grapes were sour,” he said. “I do not want sour grapes.”",
+  ],
+};
+
+const issues = validateWorld(FIXTURE.world, { secs: FIXTURE.secs });
+window.__worldIssues = issues.map(({ code, path }) => ({ code, path }));
+
+const toastEl = document.getElementById("toast");
+let toastT;
+function toast(message) {
+  toastEl.textContent = message;
+  toastEl.hidden = false;
+  clearTimeout(toastT);
+  toastT = setTimeout(() => { toastEl.hidden = true; }, 2600);
+}
+
+const panel = document.getElementById("readerPanel");
+const readerTitle = document.getElementById("readerTitle");
+const readerParas = document.getElementById("readerParas");
+const readerKicker = document.getElementById("readerKicker");
+let currentPart = null;
+
+const stateEl = document.getElementById("harnessState");
+function showState(s) {
+  const cleared = Object.keys(s.clear).filter((k) => s.clear[k]).length;
+  const talked = Object.keys(s.talk).filter((k) => s.talk[k]).length;
+  const asked = Object.keys(s.deck).length;
+  const gens = Object.values(s.gen).reduce((n, a) => n + (Array.isArray(a) ? a.length : 0), 0);
+  stateEl.innerHTML =
+    `cleared <b>${cleared}/3</b> · talked <b>${talked}</b> · answered <b>${asked}</b> · generated <b>${gens}</b>` +
+    (issues.length ? ` · validateWorld: <b>${issues.length} issue(s)</b>` : ` · validateWorld: <b>0 issues</b>`);
+}
+
+/* Minimal host: the contract integration will use, with the real reader swapped in. */
+const host = {
+  store,
+  toast,
+  openPart(paraIndexes) {
+    currentPart = paraIndexes.slice();
+    const sec = FIXTURE.secs.find((s) => s.paras.join(",") === paraIndexes.join(","));
+    readerKicker.textContent = "📖 The real story · one part";
+    readerTitle.textContent = sec ? sec.t : "Story part";
+    readerParas.innerHTML = paraIndexes
+      .map((i) => `<p class="para">${FIXTURE.paras[i]}</p>`)
+      .join("");
+    panel.hidden = false;
+    panel.scrollIntoView({ block: "start" });
+  },
+  onProgress(s) { showState(s); },
+  onProblems(list) { console.warn("[world-test] validateWorld issues:", list); },
+};
+
+const api = mountWorld(FIXTURE, {
+  host,
+  root: document.getElementById("worldHost"),
+});
+window.__world = api;
+
+document.getElementById("openWorldBtn").addEventListener("click", () => api.open("map"));
+document.getElementById("resetWorldBtn").addEventListener("click", () => {
+  api.reset();
+  toast("↺ World progress reset");
+});
+document.getElementById("readerDoneBtn").addEventListener("click", () => {
+  panel.hidden = true;
+  const idx = FIXTURE.world.places.findIndex((p) => {
+    const sec = FIXTURE.secs.find((s) => s.id === p.sec);
+    return sec && sec.paras.join(",") === (currentPart || []).join(",");
+  });
+  api.open("place", idx >= 0 ? idx : 0);
+  api.markRead(idx >= 0 ? idx : undefined);
+});
+
+showState(api.state());
+api.open("map");
+</script>
+</body>
+</html>
