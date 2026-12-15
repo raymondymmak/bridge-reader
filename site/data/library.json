@@ -1,0 +1,50 @@
+[
+  {
+    "id": "december-skywatching-2026",
+    "title": "December Skywatching 2026: the Europa Clipper flyby, the Geminids, the solstice, and a supermoon",
+    "band": "A",
+    "bandBasis": "original",
+    "genre": "News brief",
+    "words": 329,
+    "fk": {
+      "o": 6.97,
+      "p": 4.8,
+      "g": 3
+    },
+    "cards": 13,
+    "secs": 3,
+    "license": "public-domain-us-gov"
+  },
+  {
+    "id": "imap-solar-system-edge",
+    "title": "NASA’s IMAP Reveals New Structures at the Solar System’s Edge",
+    "band": "C",
+    "bandBasis": "original",
+    "genre": "Science news",
+    "words": 1048,
+    "fk": {
+      "o": 12.07,
+      "p": 7.75,
+      "g": 6.13
+    },
+    "cards": 18,
+    "secs": 3,
+    "license": "public-domain-us-gov"
+  },
+  {
+    "id": "yellowstone-lake-listening",
+    "title": "Listening to the Gassy Floor of Yellowstone Lake",
+    "band": "B",
+    "bandBasis": "original",
+    "genre": "Science news",
+    "words": 865,
+    "fk": {
+      "o": 8.37,
+      "p": 5.16,
+      "g": 2.68
+    },
+    "cards": 21,
+    "secs": 4,
+    "license": "public-domain-us-gov"
+  }
+]

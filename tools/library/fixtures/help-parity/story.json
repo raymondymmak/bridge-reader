@@ -1,0 +1,756 @@
+{
+  "schema": "bridge-reader.story/1",
+  "id": "help-parity",
+  "band": "C",
+  "text": {
+    "genre": "Sociology paper",
+    "short": "Help",
+    "gcol": "--coin",
+    "src": "American Sociological Review · 2011 · 21 pages",
+    "title": "“I Need Help!” Social Class and Children’s [[Help-Seeking|Asking for Help|Asking for Help]] in Elementary School",
+    "titleZh": "“我需要帮助！”社会阶层与小学生的求助行为",
+    "by": "Jessica McCrory Calarco",
+    "note": "Selected sections in the author’s own words, lightly trimmed. Headings in [brackets] are ours."
+  },
+  "paras": [
+    {
+      "h": "Abstract",
+      "x": "What role do children play in education and {{stratification|stratification}}? Are they merely [[passive recipients|people who just receive|just receivers]] of unequal opportunities that schools and parents create for them? Or do they actively shape their own opportunities? Through a [[longitudinal|long-term|long]], {{ethnographic|ethnographic}} study of one [[socioeconomically diverse|mixed richer-and-poorer|mixed]] public elementary school, I show that children’s social-class backgrounds affect when and how they seek help in the classroom.^^Here, middle-class parents mostly have college degrees and office or professional jobs. Working-class parents mostly have hands-on or service jobs and less schooling.^^ Compared to their working-class peers, middle-class children request more help from teachers and do so using different strategies. Rather than wait for assistance, they call out or approach teachers directly, even interrupting to make requests. In doing so, middle-class children receive more help from teachers, spend less time waiting, and are better able to complete assignments.",
+      "zh": "孩子在教育和社会分层中扮演什么角色？他们只是被动接受学校和父母创造的不平等机会吗？还是会主动塑造自己的机会？通过对一所社会经济背景多元的公立小学的长期民族志研究，我发现孩子的社会阶层背景影响他们在课堂上何时、如何求助。与工人阶级家庭的同学相比，中产阶级孩子向老师求助更多，方式也不同：他们不等待，而是直接喊老师或走过去，甚至打断老师。这样，他们得到更多帮助，等待更少，也更能完成作业。",
+      "gs": "Do kids just get whatever chances school and parents give them? Or do kids make some of their own chances? Calarco watched one school with richer and poorer families for a long time. Kids from middle-class homes asked teachers for help much more. They didn’t wait. They called out or walked up, even interrupting. So they got more help, waited less and finished more work.",
+      "dp": {
+        "q": "Before reading on: in your class, who gets more help, the kids who need it most or the kids who ask most?",
+        "a": "Often the kids who ask most. Teachers can only help with needs they notice, and a loud request is easier to notice than a quiet struggle."
+      }
+    },
+    {
+      "x": "The great [[irony|strange twist|twist]] in education is that while children are the principal [[beneficiaries|people who benefit|people helped]] of schooling, their role in this process is understudied and poorly understood. I compare middle-class and working-class (white) students’ classroom behaviors and teachers’ responses to them. I focus specifically on students’ help-seeking. The classrooms I studied had no [[explicit|clearly stated|clear]] rules for help-seeking.",
+      "zh": "教育中最大的讽刺是：孩子是学校教育的主要受益者，他们自己在其中的作用却很少被研究、很少被理解。我比较中产阶级和工人阶级（白人）学生的课堂行为以及老师的回应，重点关注学生的求助行为。我研究的课堂没有关于求助的明确规则。",
+      "gs": "Here is a funny thing: school is for kids, yet scientists rarely study what kids themselves do there. Calarco compares White kids from middle-class and working-class homes. She looks at one thing: how kids ask teachers for help. In these classrooms, nobody explained the rules for asking.",
+      "dp": {
+        "q": "Why might Calarco compare only White students?",
+        "a": "To study social class without mixing in race. If she found differences, they couldn’t be explained by race."
+      }
+    },
+    {
+      "h": "[What counts as help-seeking]",
+      "x": "Help-seeking means children’s requests for assistance, clarification, information, and checking-of-work from teachers. Research indicates that teachers expect students to seek help when needed, and that doing so [[bolsters|boosts|boosts]] learning and achievement. In interviews, teachers described expecting students to be “{{proactive|proactive}} learners,” which meant not only paying attention and working hard but seeking help when they were struggling. During class, however, these expectations were stated only indirectly, if at all.",
+      "zh": "求助指孩子向老师请求帮助、解释、信息和检查作业。研究表明，老师希望学生需要时主动求助，而这样做能促进学习和成绩。访谈中老师们说，他们希望学生是“主动的学习者”：不仅要专心、努力，遇到困难时还要求助。但在课堂上，这些期望最多只是间接表达，甚至根本不提。",
+      "gs": "Help-seeking means asking a teacher to help you, explain something, tell you more, or check your work. Asking helps you learn. Teachers said they wanted {{proactive|proactive}} learners: kids who speak up when they are stuck. But teachers almost never said this out loud in class.",
+      "dp": {
+        "q": "If teachers want students to ask, why don’t they just say so clearly?",
+        "a": "To adults it feels obvious, so they don’t notice it is a rule. Rules that “everyone knows” are often known only by kids whose families taught them at home."
+      }
+    },
+    {
+      "x": "On the second day of school, Mr. Fischer explained to his 5th graders: “I expect there are times that 5th graders can work independently and be ‘in the zone.’ But if you need me, I’m up here.” Such [[ambiguous|unclear|unclear]] statements gave students little information about when and how to seek help. After going over directions, teachers generally asked: “Any questions?” In doing so, however, they typically waited only ((two or three seconds|wait)) before moving on. Should students ask for help the moment they “get stuck,” or should they try to work through it first? Should they raise their hands, call out, or go up to the teacher?",
+      "zh": "开学第二天，Fischer老师对五年级学生说：“我希望五年级学生有时能独立学习，进入‘状态’。但如果你需要我，我就在这儿。”这样含糊的话几乎没告诉学生何时、如何求助。讲完要求后，老师们通常问“有问题吗？”，但一般只等两三秒就继续。学生该一卡住就问，还是先自己想办法？该举手、直接喊，还是走到老师那里？",
+      "gs": "Mr. Fischer told his class: “If you need me, I’m up here.” But when? And how? Teachers asked “Any questions?” and then waited only ((2 or 3 seconds|wait)). Kids had to guess: ask right away, or try first? Raise a hand, call out, or walk up? Nobody said.",
+      "dp": {
+        "q": "Count to three in your head. Is that enough time to notice you have a question and decide to ask it?",
+        "a": "For most people, no. Short waits reward kids who are already confident and ready, and leave out kids who need a moment.",
+        "more": "In the 1970s, science educator Mary Budd Rowe found that teachers usually waited about one second after asking a question. When they waited three seconds or more, more students answered, and their answers were longer and more thoughtful."
+      }
+    },
+    {
+      "h": "[Ethan and Ted]",
+      "x": "Ethan and Ted, two middle-class boys, were having trouble finding people for their history cards on the super rich. Ethan calls out loudly: “Mr. Fischer! I can’t find any really rich people!” Mr. Fischer called out, telling them where to look in their books, but they still could not find it. Ethan says [[insistently|without giving up|firmly]]: “But it doesn’t say they’re rich!” Mr. Fischer moves quickly toward Ethan, points at a page and reads aloud: “Joseph Pulitzer and William Randolph Hearst both owned major newspapers in New York.”^^Pulitzer and Hearst owned big newspapers around 1900. Today the Pulitzer Prize for journalism is named after Pulitzer.^^ He explains that if these men owned newspapers, they were probably very, very wealthy.",
+      "zh": "中产阶级男孩Ethan和Ted在做历史卡片，找不到“超级富豪”。Ethan大声喊：“Fischer老师！我找不到真正有钱的人！”老师远远地告诉他们去书里哪儿找，可他们还是找不到。Ethan坚持说：“可书上没说他们有钱啊！”老师很快走过来，指着书念：“普利策和赫斯特都在纽约拥有大报社。”并解释说，拥有报社的人很可能非常非常有钱。",
+      "gs": "Ethan and Ted, two middle-class boys, were making cards about very rich people from history. They got stuck. Ethan called out loudly: “Mr. Fischer! I can’t find any really rich people!” The teacher told them where to look. Still stuck, Ethan insisted again. So Mr. Fischer came over and showed them the clue: men who owned big newspapers must have been very rich.",
+      "dp": {
+        "q": "Ethan asked twice. What did he get that a quiet student wouldn’t?",
+        "a": "The teacher came over in person, pointed to the exact line, and explained the clue. That is help with the task, plus a lesson in reading between the lines."
+      }
+    },
+    {
+      "h": "[Anna]",
+      "x": "Anna, a middle-class girl, called out: “Ms. Dunham! I need help! Ms. Dunham!” Ms. Dunham nods, noting [[distractedly|while busy with something else|while busy]]: “I’ll be there soon.” Anna, however, does not give up: “I can’t get it to stay so I can do 170 degrees!” At this, Ms. Dunham immediately moved toward Anna, showing her how to hold the protractor. By persisting in these requests, middle-class children generally succeeded in getting help and getting it right away. This [[persistence|not giving up|not giving up]] seemed to show middle-class children’s sense of {{entitlement|entitlement}} to have teachers meet their needs fully and immediately.",
+      "zh": "中产阶级女孩Anna喊道：“Dunham老师！我需要帮助！Dunham老师！”老师心不在焉地点点头：“我马上来。”Anna没有放弃：“我没法让它固定住，画不出170度！”老师立刻走过去，教她怎么拿量角器。中产阶级孩子坚持请求，通常都能马上得到帮助。这种坚持显示了他们的“权利感”：认为老师应该完全、立刻满足自己的需要。",
+      "gs": "Anna called out: “Ms. Dunham! I need help!” The teacher said: “I’ll be there soon.” Anna didn’t wait. She said exactly what was wrong with her protractor. The teacher came right away. Middle-class kids kept asking until they got help, right then. Calarco calls this a sense of {{entitlement|entitlement}}: feeling you have a right to the teacher’s help.",
+      "dp": {
+        "q": "Is “entitlement” a good or a bad thing here? When does it help, and when does it annoy people?",
+        "a": "In everyday talk it sounds bad: acting like you deserve special treatment. Here it is also useful: believing you have a right to help gets you help. The same habit can look pushy or smart, depending on who has it and where."
+      }
+    },
+    {
+      "h": "Working-class students",
+      "x": "Unlike their middle-class peers, working-class students rarely admitted they were struggling. Sadie and Carter were both bent over their worksheets, frowning. Despite the trouble they were having, they did not admit they were confused or ask for help. During this activity, Ms. Nelson helped three groups of middle-class students who requested her assistance but never helped Sadie or Carter. Fifteen minutes later, they were the only students still working: “You guys! Time’s up. You were the only group that didn’t finish.” Sadie and Carter appear to be upset but do not say anything.",
+      "zh": "与中产阶级同学不同，工人阶级学生很少承认自己有困难。Sadie和Carter皱着眉趴在练习纸上，虽然遇到了麻烦，却没有承认自己不懂，也没有求助。这段时间里，Nelson老师帮助了三组主动求助的中产阶级学生，却从没帮过Sadie和Carter。15分钟后，只有他们俩还没做完。老师说：“你们俩！时间到了，只有你们组没做完。”两人看起来很难过，但什么也没说。",
+      "gs": "Kids from working-class homes rarely said they were stuck. Sadie and Carter frowned at their math worksheet. They argued quietly, but they didn’t ask for help. The teacher helped three middle-class groups who asked. She never helped Sadie and Carter. In the end they were the only ones who didn’t finish, and the teacher scolded them. They said nothing.",
+      "dp": {
+        "q": "Whose fault was it that Sadie and Carter didn’t finish?",
+        "a": "Not only theirs. The teacher never noticed, and the rules for asking were never explained. Calarco’s point: a gap can grow without anyone meaning to be unfair."
+      }
+    },
+    {
+      "h": "[Amelia]",
+      "x": "Many puff-paint bottles were clogged, and six middle-class children went to Ms. Phillips to ask for help getting paint “un-stuck.” Meanwhile, Amelia, a high-achieving working-class girl, was wrestling with a paint bottle. She gives it a good shake. All of a sudden, about a half-cup of red glittery paint explodes out of the bottle and onto Amelia’s paper. Amelia began to cry silently, putting her head down on her desk. By the time teachers [[intervened|stepped in|stepped in]], working-class students’ problems were often much larger than they would have been had they immediately requested help.",
+      "zh": "很多立体颜料瓶堵住了，六个中产阶级孩子去找Phillips老师帮忙“弄通”。同时，成绩很好的工人阶级女孩Amelia自己和颜料瓶较劲。她用力一甩，突然大约半杯红色亮片颜料喷到了她的画上。Amelia默默地哭了，把头埋在桌上。等老师介入时，工人阶级学生的问题往往比一开始就求助要大得多。",
+      "gs": "Paint bottles kept getting stuck. Six middle-class kids went and asked the teacher to open them. Amelia, a working-class girl with good grades, tried to fix hers alone. She shook it hard, and a big splash of red glitter paint exploded onto her work. She cried quietly. By the time the teacher came, a small problem had become a big one.",
+      "dp": {
+        "q": "Amelia was a top student. Why might a strong student still not ask?",
+        "a": "Maybe she learned at home to solve problems yourself and not bother adults. That is a real strength in many places, but in this classroom it cost her."
+      }
+    },
+    {
+      "h": "[Counting the requests]",
+      "x": "When I counted students’ interactions, the average middle-class 5th-grader made ((more than seven requests for help|requests)) from teachers, while the average working-class 5th-grader made only one. Middle-class children asked not only for more help but for a wider range of help, regularly requesting assistance, clarification, information, and checking-of-work. I did not witness any requests for information or checking by working-class students during the counting sessions.",
+      "zh": "我统计了学生的互动：中产阶级五年级学生平均向老师求助七次以上，工人阶级五年级学生平均只有一次。中产阶级孩子不仅求助更多，求助的种类也更广，经常请求帮助、解释、信息和检查作业。在统计期间，我没有看到工人阶级学生请求信息或检查作业。",
+      "views": "requests",
+      "gs": "Calarco counted. A middle-class 5th grader asked teachers for help ((more than 7 times|requests)) while she was counting. A working-class 5th grader asked about once. Middle-class kids also asked for more kinds of help, like “Can you check my work?” Working-class kids never asked that while she was counting.",
+      "dp": {
+        "q": "Stories and numbers: why does Calarco use both?",
+        "a": "Stories show how it happens and how it feels. Counts show it isn’t just a few memorable kids. Together they are much harder to argue with."
+      }
+    },
+    {
+      "h": "[Not better, just a better fit]",
+      "x": "It is important to recognize that middle-class help-seeking styles were more effective not because they were [[inherently|by nature|naturally]] better, or because teachers were [[biased|unfair|unfair]] against working-class students, but because they [[aligned with|matched|fit]] the conditions that exist in [[contemporary|today’s|today’s]] elementary classrooms. Teachers could more [[explicitly|clearly|clearly]] state their expectations regarding appropriate times and strategies for help-seeking, make themselves more [[accessible|easy to reach|easy to reach]], and actively encourage all students (particularly those from working-class backgrounds) to feel comfortable approaching them.",
+      "zh": "需要认识到：中产阶级的求助方式更有效，不是因为它本身更好，也不是因为老师歧视工人阶级学生，而是因为它契合当今小学课堂的条件。老师可以更明确地说明何时、如何求助，让自己更容易被找到，并积极鼓励所有学生（尤其是工人阶级家庭的学生）放心地来找自己。",
+      "xr": "hx1-parity",
+      "gs": "Calarco is careful here. Middle-class kids didn’t win because their way is better, or because teachers were unfair. Their way simply matched busy classrooms, where the teacher helps whoever asks first. Teachers can fix this: explain when and how to ask, be easy to reach, and invite quiet kids to ask, especially working-class kids.",
+      "dp": {
+        "q": "Design one classroom rule that would make asking for help fair for everyone.",
+        "a": "Ideas: a “stuck” card every student can put up; the teacher visits every table once before taking calls; a ten-second wait after “Any questions?”. Each one makes the hidden rule visible.",
+        "link": [
+          "threat",
+          "Steele also says: change the situation, not the child."
+        ]
+      }
+    },
+    {
+      "h": "[What the children said]",
+      "x": "In interviews, both middle- and working-class students reported wanting and appreciating teachers’ help. That said, working-class students expressed uncertainty about when and how to seek help and concern about making teachers upset with their requests. Middle-class children expressed little [[hesitance|hesitation|worry]] about help-seeking, expecting teachers to be [[responsive|quick to answer|helpful]]. It is only when students’ help-seeking habits align with classroom conditions that these behaviors become a form of {{cultural capital|capital}}, yielding meaningful profits in the classroom and beyond.",
+      "zh": "访谈中，中产阶级和工人阶级的学生都说希望得到、也感激老师的帮助。不过，工人阶级学生不确定何时、如何求助，并担心请求会让老师不高兴；中产阶级孩子则很少犹豫，认为老师会回应。只有当学生的求助习惯契合课堂条件时，这些行为才成为一种“文化资本”，在课堂内外带来实际收益。",
+      "gs": "Calarco also asked the kids. All of them liked getting help. But working-class kids weren’t sure when or how to ask, and they worried the teacher would get upset. Middle-class kids weren’t worried; they expected teachers to help. Knowing how to ask is a kind of {{cultural capital|capital}}: like money, it gets you things, here in school.",
+      "dp": {
+        "q": "Calarco calls help-seeking “cultural capital”. What other know-how works like money at school?",
+        "a": "Knowing how to talk to adults, how to email a teacher, what a good essay “sounds like”, how to sign up for clubs. Families pass these on without noticing.",
+        "more": "The idea of cultural capital comes from the French sociologist Pierre Bourdieu in the 1970s. He argued that schools reward habits that richer families teach at home, and then treat those habits as natural talent.",
+        "link": [
+          "promise",
+          "Lee & Zhou describe another kind of capital: a good reputation, which they call symbolic capital."
+        ]
+      }
+    }
+  ],
+  "cards": {
+    "stratification": {
+      "word": "stratification",
+      "pos": "noun",
+      "rar": "legendary",
+      "def": "How a society is split into higher and lower layers, like richer and poorer.",
+      "zh": "社会分层",
+      "ex": "What role do children play in education and stratification?",
+      "parts": "stratum = a layer, like layers of rock. Stratification = making layers.",
+      "ladder": [
+        "rich and poor",
+        "top and bottom layers",
+        "levels in society",
+        "stratification"
+      ]
+    },
+    "ethnographic": {
+      "word": "ethnographic",
+      "pos": "adjective",
+      "rar": "legendary",
+      "def": "Studying people by spending a long time with them and watching their everyday life.",
+      "zh": "民族志的（长期实地观察的）",
+      "ex": "Through a longitudinal, ethnographic study of one … elementary school…",
+      "parts": "ethno (people) + graphic (writing) → writing about people from up close.",
+      "ladder": [
+        "watch and write",
+        "study by being there",
+        "long, close watching",
+        "ethnographic"
+      ]
+    },
+    "proactive": {
+      "word": "proactive",
+      "pos": "adjective",
+      "rar": "rare",
+      "def": "Acting early to make something happen, instead of waiting.",
+      "zh": "主动的",
+      "ex": "…expecting students to be “proactive learners”…",
+      "parts": "pro (before) + active → acting before something happens.",
+      "ladder": [
+        "go-getter",
+        "acts first",
+        "takes the first step",
+        "proactive"
+      ]
+    },
+    "entitlement": {
+      "word": "entitlement",
+      "pos": "noun",
+      "rar": "legendary",
+      "def": "The feeling that you have a right to something, like help from a teacher.",
+      "zh": "（理所当然的）权利感",
+      "ex": "…middle-class children’s sense of entitlement…",
+      "parts": "en (give) + title (a right) → being given a right to something.",
+      "ladder": [
+        "“I should get it”",
+        "feeling it’s your right",
+        "a sense of having a right",
+        "entitlement"
+      ]
+    },
+    "capital": {
+      "word": "cultural capital",
+      "pos": "noun",
+      "rar": "legendary",
+      "def": "Know-how and habits from your family that help you get ahead, the way money does.",
+      "zh": "文化资本",
+      "ex": "…these behaviors become a form of cultural capital…",
+      "parts": "capital = wealth you can use to make more (from Latin caput, head, as in heads of cattle).",
+      "ladder": [
+        "know-how",
+        "family habits that help",
+        "know-how that works like money",
+        "cultural capital"
+      ]
+    },
+    "persist": {
+      "word": "persist",
+      "pos": "verb",
+      "rar": "common",
+      "def": "To keep doing something even when it is hard.",
+      "zh": "坚持",
+      "ex": "Ethan persisted until the teacher helped.",
+      "parts": "per- (through) + sist (stand).",
+      "ladder": [
+        "keep trying",
+        "not give up",
+        "keep going",
+        "persist"
+      ]
+    }
+  },
+  "bg": {
+    "wait": {
+      "h": "Wait time",
+      "p": "After asking “Any questions?”, the teachers waited only two or three seconds. Kids who already knew what to ask got in. Kids who needed a moment to notice they were stuck missed the chance.",
+      "q": "wait time teaching Mary Budd Rowe"
+    },
+    "requests": {
+      "h": "Counting the asks",
+      "p": "Calarco counted every request for help during class. The average middle-class 5th grader asked teachers for help more than seven times. The average working-class 5th grader asked about once.",
+      "q": "Jessica Calarco negotiating opportunities"
+    }
+  },
+  "secs": [
+    {
+      "id": "parity-1",
+      "t": "Asking, waiting, and who gets help",
+      "paras": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "look": "How do middle-class kids get help?",
+      "logic": {
+        "q": "Why do middle-class children receive more help?",
+        "o": [
+          "Because working-class teachers refuse to help",
+          "Because middle-class kids ask directly and persist until helped"
+        ],
+        "a": 1,
+        "why": "Calarco shows middle-class children call out, approach teachers and persist; working-class children rarely ask."
+      },
+      "keys": [
+        [
+          "kids ask teachers for help",
+          "ask|help|teacher"
+        ],
+        [
+          "middle class vs working class",
+          "middle-class|working-class"
+        ]
+      ],
+      "model": "Middle-class children ask teachers for help directly and persist, so they receive more help, wait less, and finish more work."
+    },
+    {
+      "id": "parity-2",
+      "t": "The hidden rules of asking",
+      "paras": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "look": "What happens to kids who do not ask?",
+      "logic": {
+        "q": "Why does Calarco count requests as well as tell stories?",
+        "o": [
+          "Counting proves it is not just a few memorable kids",
+          "Stories alone are enough"
+        ],
+        "a": 0,
+        "why": "Counts show the pattern is systematic; stories show how it happens."
+      },
+      "keys": [
+        [
+          "counts of requests",
+          "count|seven|once|requests"
+        ],
+        [
+          "hidden rules and cultural capital",
+          "rule|capital|hidden"
+        ]
+      ],
+      "model": "Calarco counted requests: middle-class fifth graders asked more than seven times, working-class about once. The hidden rules of asking work like cultural capital."
+    }
+  ],
+  "struct": {
+    "0": [
+      [
+        "Sentence 1",
+        "What role do children play in education and stratification?"
+      ],
+      [
+        "Sentence 2",
+        "Are they merely passive recipients of unequal opportunities that schools and parents create for them?"
+      ],
+      [
+        "Sentence 3",
+        "Or do they actively shape their own opportunities?"
+      ],
+      [
+        "Sentence 4",
+        "Through a longitudinal, ethnographic study of one socioeconomically diverse public elementary school, I show that children’s social-class backgrounds affect when and how they seek help in the classroom."
+      ],
+      [
+        "Sentence 5",
+        "Compared to their working-class peers, middle-class children request more help from teachers and do so using different strategies."
+      ],
+      [
+        "Sentence 6",
+        "Rather than wait for assistance, they call out or approach teachers directly, even interrupting to make requests."
+      ],
+      [
+        "Sentence 7",
+        "In doing so, middle-class children receive more help from teachers, spend less time waiting, and are better able to complete assignments."
+      ]
+    ],
+    "1": [
+      [
+        "Sentence 1",
+        "The great irony in education is that while children are the principal beneficiaries of schooling, their role in this process is understudied and poorly understood."
+      ],
+      [
+        "Sentence 2",
+        "I compare middle-class and working-class (white) students’ classroom behaviors and teachers’ responses to them."
+      ],
+      [
+        "Sentence 3",
+        "I focus specifically on students’ help-seeking."
+      ],
+      [
+        "Sentence 4",
+        "The classrooms I studied had no explicit rules for help-seeking."
+      ]
+    ],
+    "2": [
+      [
+        "Sentence 1",
+        "Help-seeking means children’s requests for assistance, clarification, information, and checking-of-work from teachers."
+      ],
+      [
+        "Sentence 2",
+        "Research indicates that teachers expect students to seek help when needed, and that doing so bolsters learning and achievement."
+      ],
+      [
+        "Sentence 3",
+        "In interviews, teachers described expecting students to be “proactive learners,” which meant not only paying attention and working hard but seeking help when they were struggling."
+      ],
+      [
+        "Sentence 4",
+        "During class, however, these expectations were stated only indirectly, if at all."
+      ]
+    ],
+    "3": [
+      [
+        "Sentence 1",
+        "On the second day of school, Mr."
+      ],
+      [
+        "Sentence 2",
+        "Fischer explained to his 5th graders: “I expect there are times that 5th graders can work independently and be ‘in the zone.’ But if you need me, I’m up here.” Such ambiguous statements gave students little information about when and how to seek help."
+      ],
+      [
+        "Sentence 3",
+        "After going over directions, teachers generally asked: “Any questions?” In doing so, however, they typically waited only two or three seconds before moving on."
+      ],
+      [
+        "Sentence 4",
+        "Should students ask for help the moment they “get stuck,” or should they try to work through it first?"
+      ],
+      [
+        "Sentence 5",
+        "Should they raise their hands, call out, or go up to the teacher?"
+      ]
+    ],
+    "4": [
+      [
+        "Sentence 1",
+        "Ethan and Ted, two middle-class boys, were having trouble finding people for their history cards on the super rich."
+      ],
+      [
+        "Sentence 2",
+        "Ethan calls out loudly: “Mr."
+      ],
+      [
+        "Sentence 3",
+        "Fischer!"
+      ],
+      [
+        "Sentence 4",
+        "I can’t find any really rich people!” Mr."
+      ],
+      [
+        "Sentence 5",
+        "Fischer called out, telling them where to look in their books, but they still could not find it."
+      ],
+      [
+        "Sentence 6",
+        "Ethan says insistently: “But it doesn’t say they’re rich!” Mr."
+      ],
+      [
+        "Sentence 7",
+        "Fischer moves quickly toward Ethan, points at a page and reads aloud: “Joseph Pulitzer and William Randolph Hearst both owned major newspapers in New York.” He explains that if these men owned newspapers, they were probably very, very wealthy."
+      ]
+    ],
+    "5": [
+      [
+        "Sentence 1",
+        "Anna, a middle-class girl, called out: “Ms."
+      ],
+      [
+        "Sentence 2",
+        "Dunham!"
+      ],
+      [
+        "Sentence 3",
+        "I need help!"
+      ],
+      [
+        "Sentence 4",
+        "Ms."
+      ],
+      [
+        "Sentence 5",
+        "Dunham!” Ms."
+      ],
+      [
+        "Sentence 6",
+        "Dunham nods, noting distractedly: “I’ll be there soon.” Anna, however, does not give up: “I can’t get it to stay so I can do 170 degrees!” At this, Ms."
+      ],
+      [
+        "Sentence 7",
+        "Dunham immediately moved toward Anna, showing her how to hold the protractor."
+      ],
+      [
+        "Sentence 8",
+        "By persisting in these requests, middle-class children generally succeeded in getting help and getting it right away."
+      ],
+      [
+        "Sentence 9",
+        "This persistence seemed to show middle-class children’s sense of entitlement to have teachers meet their needs fully and immediately."
+      ]
+    ],
+    "6": [
+      [
+        "Sentence 1",
+        "Unlike their middle-class peers, working-class students rarely admitted they were struggling."
+      ],
+      [
+        "Sentence 2",
+        "Sadie and Carter were both bent over their worksheets, frowning."
+      ],
+      [
+        "Sentence 3",
+        "Despite the trouble they were having, they did not admit they were confused or ask for help."
+      ],
+      [
+        "Sentence 4",
+        "During this activity, Ms."
+      ],
+      [
+        "Sentence 5",
+        "Nelson helped three groups of middle-class students who requested her assistance but never helped Sadie or Carter."
+      ],
+      [
+        "Sentence 6",
+        "Fifteen minutes later, they were the only students still working: “You guys!"
+      ],
+      [
+        "Sentence 7",
+        "Time’s up."
+      ],
+      [
+        "Sentence 8",
+        "You were the only group that didn’t finish.” Sadie and Carter appear to be upset but do not say anything."
+      ]
+    ],
+    "7": [
+      [
+        "Sentence 1",
+        "Many puff-paint bottles were clogged, and six middle-class children went to Ms."
+      ],
+      [
+        "Sentence 2",
+        "Phillips to ask for help getting paint “un-stuck.” Meanwhile, Amelia, a high-achieving working-class girl, was wrestling with a paint bottle."
+      ],
+      [
+        "Sentence 3",
+        "She gives it a good shake."
+      ],
+      [
+        "Sentence 4",
+        "All of a sudden, about a half-cup of red glittery paint explodes out of the bottle and onto Amelia’s paper."
+      ],
+      [
+        "Sentence 5",
+        "Amelia began to cry silently, putting her head down on her desk."
+      ],
+      [
+        "Sentence 6",
+        "By the time teachers intervened, working-class students’ problems were often much larger than they would have been had they immediately requested help."
+      ]
+    ],
+    "8": [
+      [
+        "Sentence 1",
+        "When I counted students’ interactions, the average middle-class 5th-grader made more than seven requests for help from teachers, while the average working-class 5th-grader made only one."
+      ],
+      [
+        "Sentence 2",
+        "Middle-class children asked not only for more help but for a wider range of help, regularly requesting assistance, clarification, information, and checking-of-work."
+      ],
+      [
+        "Sentence 3",
+        "I did not witness any requests for information or checking by working-class students during the counting sessions."
+      ]
+    ],
+    "9": [
+      [
+        "Sentence 1",
+        "It is important to recognize that middle-class help-seeking styles were more effective not because they were inherently better, or because teachers were biased against working-class students, but because they aligned with the conditions that exist in contemporary elementary classrooms."
+      ],
+      [
+        "Sentence 2",
+        "Teachers could more explicitly state their expectations regarding appropriate times and strategies for help-seeking, make themselves more accessible, and actively encourage all students (particularly those from working-class backgrounds) to feel comfortable approaching them."
+      ]
+    ],
+    "10": [
+      [
+        "Sentence 1",
+        "In interviews, both middle- and working-class students reported wanting and appreciating teachers’ help."
+      ],
+      [
+        "Sentence 2",
+        "That said, working-class students expressed uncertainty about when and how to seek help and concern about making teachers upset with their requests."
+      ],
+      [
+        "Sentence 3",
+        "Middle-class children expressed little hesitance about help-seeking, expecting teachers to be responsive."
+      ],
+      [
+        "Sentence 4",
+        "It is only when students’ help-seeking habits align with classroom conditions that these behaviors become a form of cultural capital, yielding meaningful profits in the classroom and beyond."
+      ]
+    ]
+  },
+  "role": {
+    "0": [
+      "background",
+      "parity fixture role"
+    ],
+    "1": [
+      "claim",
+      "parity fixture role"
+    ],
+    "2": [
+      "term",
+      "parity fixture role"
+    ],
+    "3": [
+      "example",
+      "parity fixture role"
+    ],
+    "4": [
+      "example",
+      "parity fixture role"
+    ],
+    "5": [
+      "example",
+      "parity fixture role"
+    ],
+    "6": [
+      "evidence",
+      "parity fixture role"
+    ],
+    "7": [
+      "example",
+      "parity fixture role"
+    ],
+    "8": [
+      "evidence",
+      "parity fixture role"
+    ],
+    "9": [
+      "conclusion",
+      "parity fixture role"
+    ],
+    "10": [
+      "example",
+      "parity fixture role"
+    ]
+  },
+  "gsent": {
+    "0": [
+      "Do kids just get whatever chances school and parents give them?",
+      "Or do kids make some of their own chances?",
+      "Calarco watched one school with richer and poorer families for a long time.",
+      "Kids from middle-class homes asked teachers for help much more.",
+      "They didn’t wait.",
+      "They called out or walked up, even interrupting.",
+      "So they got more help, waited less and finished more work."
+    ],
+    "1": [
+      "Here is a funny thing: school is for kids, yet scientists rarely study what kids themselves do there.",
+      "Calarco compares White kids from middle-class and working-class homes.",
+      "She looks at one thing: how kids ask teachers for help.",
+      "In these classrooms, nobody explained the rules for asking."
+    ],
+    "2": [
+      "Help-seeking means asking a teacher to help you, explain something, tell you more, or check your work.",
+      "Asking helps you learn.",
+      "Teachers said they wanted proactive learners: kids who speak up when they are stuck.",
+      "But teachers almost never said this out loud in class."
+    ],
+    "3": [
+      "Mr.",
+      "Fischer told his class: “If you need me, I’m up here.” But when?",
+      "And how?",
+      "Teachers asked “Any questions?” and then waited only 2 or 3 seconds.",
+      "Kids had to guess: ask right away, or try first?"
+    ],
+    "4": [
+      "Ethan and Ted, two middle-class boys, were making cards about very rich people from history.",
+      "They got stuck.",
+      "Ethan called out loudly: “Mr.",
+      "Fischer!",
+      "I can’t find any really rich people!” The teacher told them where to look.",
+      "Still stuck, Ethan insisted again.",
+      "So Mr."
+    ],
+    "5": [
+      "Anna called out: “Ms.",
+      "Dunham!",
+      "I need help!” The teacher said: “I’ll be there soon.” Anna didn’t wait.",
+      "She said exactly what was wrong with her protractor.",
+      "The teacher came right away.",
+      "Middle-class kids kept asking until they got help, right then.",
+      "Calarco calls this a sense of entitlement: feeling you have a right to the teacher’s help.",
+      "Calarco calls this a sense of entitlement: feeling you have a right to the teacher’s help.",
+      "Calarco calls this a sense of entitlement: feeling you have a right to the teacher’s help."
+    ],
+    "6": [
+      "Kids from working-class homes rarely said they were stuck.",
+      "Sadie and Carter frowned at their math worksheet.",
+      "They argued quietly, but they didn’t ask for help.",
+      "The teacher helped three middle-class groups who asked.",
+      "She never helped Sadie and Carter.",
+      "In the end they were the only ones who didn’t finish, and the teacher scolded them.",
+      "They said nothing.",
+      "They said nothing."
+    ],
+    "7": [
+      "Paint bottles kept getting stuck.",
+      "Six middle-class kids went and asked the teacher to open them.",
+      "Amelia, a working-class girl with good grades, tried to fix hers alone.",
+      "She shook it hard, and a big splash of red glitter paint exploded onto her work.",
+      "She cried quietly.",
+      "By the time the teacher came, a small problem had become a big one."
+    ],
+    "8": [
+      "Calarco counted.",
+      "A middle-class 5th grader asked teachers for help more than 7 times while she was counting.",
+      "A working-class 5th grader asked about once."
+    ],
+    "9": [
+      "Calarco is careful here.",
+      "Middle-class kids didn’t win because their way is better, or because teachers were unfair."
+    ],
+    "10": [
+      "Calarco also asked the kids.",
+      "All of them liked getting help.",
+      "But working-class kids weren’t sure when or how to ask, and they worried the teacher would get upset.",
+      "Middle-class kids weren’t worried; they expected teachers to help."
+    ]
+  },
+  "xray": {
+    "hx1-parity": {
+      "name": "Not because…, but because…",
+      "chunks": [
+        [
+          "Middle-class help-seeking styles were more effective",
+          "the fact",
+          2
+        ],
+        [
+          "not because they were inherently better,",
+          "wrong reason 1",
+          5
+        ],
+        [
+          "or because teachers were biased against working-class students,",
+          "wrong reason 2",
+          5
+        ],
+        [
+          "but because they aligned with the conditions in today’s classrooms.",
+          "the real reason",
+          1
+        ]
+      ],
+      "pattern": "X happened not because ___, but because ___.",
+      "tip": "Careful writers clear away wrong explanations before giving the right one. Count the “not because” parts: each is a reason the writer wants you to throw out.",
+      "try": "I was late not because",
+      "check": "\\bnot because\\b.+\\bbut because\\b"
+    }
+  },
+  "views": {
+    "requests": [
+      [
+        "Picture",
+        "bg:requests"
+      ],
+      [
+        "Talk",
+        "https://www.youtube.com/results?search_query=Jessica%20Calarco%20negotiating%20opportunities"
+      ]
+    ]
+  },
+  "source": {
+    "url": "https://doi.org/10.1177/0003122411409703",
+    "publisher": "American Sociological Review",
+    "edition": "2011",
+    "authorDeathYear": 9999,
+    "published": 2011,
+    "excerptNote": "parity fixture only — copied from inline TEXTS.help, not a licensed library story"
+  },
+  "license": {
+    "status": "cc-by-4.0",
+    "basis": "parity fixture only (test data, not a pilot story): copied verbatim from the inline demo text to prove loader parity",
+    "attribution": "Jessica McCrory Calarco, American Sociological Review 2011 (parity fixture)",
+    "shareAlike": false,
+    "reviewedBy": "BRID-2",
+    "reviewedAt": "2026-12-15"
+  }
+}

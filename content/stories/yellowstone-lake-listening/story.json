@@ -1,0 +1,1172 @@
+{
+  "schema": "bridge-reader.story/1",
+  "id": "yellowstone-lake-listening",
+  "band": "B",
+  "text": {
+    "genre": "Science news",
+    "short": "Yellowstone Lake",
+    "gcol": "--l2",
+    "src": "USGS Yellowstone Volcano Observatory · Yellowstone Caldera Chronicles, 7 Dec 2026",
+    "title": "Listening to the Gassy Floor of Yellowstone Lake",
+    "titleZh": "倾听黄石湖底的气体",
+    "by": "Jennifer Lewicki (USGS)",
+    "note": "One USGS story in the author’s own words, with nothing cut inside it. The standfirst question and everything after the Mud Volcano paragraph are from the same article’s framing and closing lines."
+  },
+  "paras": [
+    {
+      "x": "[[An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents.|A mic placed deep in Yellowstone Lake recorded CO2 bubbles at hot vents.|Deep mic heard CO2 bubbles.]] [[Could this be a clue about how some hydrothermal explosions begin?|Could this clue how some hot explosions start?|Clue to explosion starts?]]",
+      "gs": "A mic deep in the lake heard carbon dioxide bubbles at hot vents. Could that clue how some hot explosions start?",
+      "zh": "一个放在黄石湖最深处的水下麦克风，录到了地热喷口处二氧化碳气泡的形成。这会是理解某些地热爆炸如何开始的线索吗？",
+      "h": "Question + column credit",
+      "omitBefore": "the article’s standfirst is kept here as the opening question"
+    },
+    {
+      "x": "[[Yellowstone Caldera Chronicles is a weekly column written by scientists and collaborators of the Yellowstone Volcano Observatory.|Yellowstone Caldera Chronicles is a weekly story by volcano scientists.|Weekly volcano science story.|caldera]] [[This week's contribution is from Jennifer Lewicki, Research Geologist with the USGS California Volcano Observatory.|This week's piece is by Jennifer Lewicki, a USGS volcano scientist.|By Jennifer Lewicki, USGS.]]",
+      "gs": "This is a weekly volcano story. This week it is by USGS scientist Jennifer Lewicki.",
+      "zh": "《黄石破火山口编年史》是黄石火山观测站科学家撰写的每周专栏。本周的文章由美国地质调查局加州火山观测站的研究地质学家詹妮弗·莱维基撰写。"
+    },
+    {
+      "x": "[[Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water.|Visitors on the shore see cold blue water.|Shore visitors see cold blue.]] Beneath it lies one of Yellowstone’s most [[vigorous hydrothermal areas|very active hot-water areas|very active hot areas|vigorous]] , with [[more than 250 vents mapped on the lake floor|over 250 vents found on the lake floor|over 250 floor vents]], mostly in [[the northern basin and West Thumb, both inside the Yellowstone Caldera|the north basin and West Thumb, both inside the caldera|north basin and West Thumb in caldera|caldera]]. [[These vents release not just hot water but gas|These vents let out hot water and gas|Vents let out hot gas]], and scientists have found that the gas can be heard . [[Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started.|Listening can clue us how some lake-floor explosions may start.|Listening may clue how lake-floor explosions start.]]",
+      "gs": "Visitors see cold blue water. Below lie over 250 hot vents in the caldera. The vents give off hot water and gas you can hear. Listening may clue how some lake-floor blasts start.",
+      "zh": "站在湖边的游客看到的似乎是冰冷的蓝水。水下却躺着黄石最活跃的地热区之一，湖底绘有250多个喷口，大多在北盆地和西拇指，都在黄石破火山口内。这些喷口不仅释放热水，还释放气体，科学家发现这些气体可以被听见。倾听这些声音，或许能为湖底某些地热爆炸如何开始提供线索。",
+      "h": "The hidden hot lake",
+      "dp": {
+        "q": "If you can hear gas under a lake, does that mean an explosion must be coming?",
+        "a": "No. Hearing bubbles proves gas is escaping in small amounts right now. The article says most gas stays dissolved and mixes quietly. A sound can be a clue about a mechanism without being an alarm.",
+        "more": "This is the difference between evidence and warning: the microphone detects a process, while a prediction needs timing and size the one-night recording cannot give."
+      },
+      "omitBefore": "site navigation before the story proper"
+    },
+    {
+      "x": "The [[most energetic vents|strongest vents|strongest vents|energetic]] lie in the Deep Hole, [[just east of Stevenson Island|east of the island|east of island]]. At about 120 m (400 ft), it is [[the deepest part of the lake|the lake\\u2019s deepest spot|the deepest spot]]. In 2016–2018, the Hydrothermal Dynamics of Yellowstone Lake (HD-YLAKE) project explored the area with a [[remotely operated vehicle|robot submarine driven from above|robot sub|rov]]. [[The hottest vent measured 174 °C (345 °F), the hottest yet found in any lake in the world.|The hottest vent was 174°C — the hottest ever found in a lake.|Hottest vent 174°C, lake record.]] [[The water doesn’t boil because the weight of the lake above raises the boiling point to about 180 °C (356 °F).|The lake above presses down, so water boils only near 180 °C.|Lake weight stops boiling.]]",
+      "gs": "The strongest vents are in the Deep Hole, 120 m down. A robot sub explored there. The hottest vent was 174°C. The lake above presses down, so it does not boil.",
+      "zh": "最强烈的喷口位于斯蒂文森岛以东的深洞（Deep Hole）。它深约120米（400英尺），是湖的最深处。2016–2018年间，“黄石湖地热动力学”（HD-YLAKE）项目用遥控潜水器（ROV）探索了该区域。最热的喷口测得174°C（345°F），是迄今在任何湖泊中发现的最热温度。由于上方湖水的重量把沸点抬高到约180°C（356°F），水并不会沸腾。",
+      "h": "Deep Hole heat"
+    },
+    {
+      "x": "The vents are [[fed mostly by steam boiling off deeper hydrothermal water|mostly fed by steam from deeper hot water|fed by deep steam]] . The steam carries [[carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)|carbon dioxide gas and hydrogen sulfide gas|CO2 gas]]. [[As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved.|As steam rises into cold mud at the bottom it turns back to water, but much CO2 stays mixed in.|Steam turns to water but CO2 stays mixed in.]] [[The resulting fluids are saturated with CO 2 .|The water that forms is full of dissolved CO2 — it can hold no more.|Water full of CO2.]] [[Like an unopened bottle of soda, they are primed to fizz with only a small drop in pressure.|Like a sealed soda bottle, they fizz at once if pressure drops a little.|Sealed soda: fizz on pressure drop.]] [[Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water.|Formed bubbles are almost surely CO2. Steam bubbles vanish fast in cold water.|Bubbles are CO2, not steam.]]",
+      "gs": "Steam from deep hot water carries gases up. In cold mud it turns to water, but carbon dioxide stays mixed in. The water is full of gas, like sealed soda ready to fizz. Formed bubbles are almost certainly carbon dioxide, not steam.",
+      "zh": "这些喷口主要由从更深处地热水沸腾出的蒸汽供水。蒸汽携带二氧化碳和硫化氢气体。蒸汽升到冰冷的湖底沉积物中时凝结成水，但大部分二氧化碳仍溶解其中。由此形成的流体中二氧化碳饱和。它们像一瓶未开的汽水，只要压力稍降就会冒泡。形成的任何气泡几乎肯定是二氧化碳，因为蒸汽气泡在冷水中会迅速凝结。",
+      "h": "Soda-bottle water",
+      "dp": {
+        "q": "Why compare deep lake water to a sealed soda bottle?",
+        "a": "Both trap carbon dioxide gas in water under pressure. Twist the cap or drop the pressure, and the gas rushes out as bubbles. The comparison lets you predict lake behaviour from a bottle you have opened.",
+        "link": [
+          "help",
+          "Calarco’s classroom works by hidden rules too: once you see the rule (pressure holds gas), the behaviour stops looking mysterious."
+        ]
+      },
+      "views": "soda-view"
+    },
+    {
+      "x": "[[Gas bubbles make sound.|Gas bubbles make sounds you can hear.|Gas bubbles make sounds.]] [[As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell.|Each new bubble rings like a tiny bell.|Each bubble rings like a tiny bell.]] [[Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes|Underwater mics listen for gas leaks in volcano lakes|Underwater mics listen for gas in lakes|hydrophone]], [[so HD-YLAKE researchers tried the approach in Yellowstone Lake.|so lake researchers tried it in Yellowstone Lake.|so they tried it here.]]",
+      "gs": "Bubbles ring as they form, like tiny bells. Underwater mics already listen for gas in volcano lakes. The team tried that here.",
+      "zh": "气体气泡会发出声音。气泡形成时，会以由其大小决定的音高短暂鸣响，像一口小钟。水下麦克风（水听器）已用于追踪火山湖中泄漏的气体，因此HD-YLAKE研究人员在黄石湖尝试了同样的方法。",
+      "h": "Listening for bubbles",
+      "views": "hydro-view"
+    },
+    {
+      "x": "[[One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight.|One August evening the team set a hydrophone on the Deep Hole floor, 115 m down and 100 m from the vents, and listened all night for 13 hours.|August night: mic down 115 m.|hydrophone]] For about three hours that evening, [[it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor.|it heard 66 clear pings from CO2 bubbles near the floor.|66 bubble pings heard.]] [[The bubbles were roughly 3 to 7 cm (1 to 3 in) across.|The bubbles were about 3 to 7 cm wide.|Bubbles 3–7 cm wide.]] [[Then the activity stopped as suddenly as it began.|Then it stopped as suddenly as it started.|Then sudden stop.]]",
+      "gs": "One August evening the team left a mic 115 m down for 13 hours. For about three hours that evening it heard 66 bubble pings, then all stopped. Bubbles were 3 to 7 cm wide.",
+      "zh": "一个八月的傍晚，团队把一个水听器放在深洞湖底约115米深处，离主喷口区约100米，录了13个小时。当晚约三个小时里，它捕捉到66声清晰的“叮”声，来自湖底附近形成的二氧化碳气泡。气泡直径约3到7厘米。活动像开始时一样突然停止了。",
+      "h": "One night of pings",
+      "dp": {
+        "q": "The hydrophone heard bubbles 100 m from the main vents. What can it not tell you exactly?",
+        "a": "It hears that bubbles formed nearby, but sound alone cannot pinpoint every bubble or measure exactly how much gas each carried. The article notes the bubbles carried very little gas, while most gas stayed dissolved and silent.",
+        "more": "Pitch gives size: each ring’s note is set by bubble size. Count tells frequency. Neither directly measures total dissolved gas, which is why land stations at Mud Volcano are paired with lake listening."
+      }
+    },
+    {
+      "x": "[[More telling was what came just before the bubbles.|More important was what happened just before the bubbles.|What came before matters more.]] [[More than 70% of the pings were preceded, within about a second, by a very small pressure pulse|Over 70% of pings came within a second of a tiny pressure pulse|Most pings followed a tiny pulse|pulse]], [[likely caused by turbulence in hot fluid rising through the sediments.|likely stirred up by hot fluid pushing through the mud.|It was likely stirred by hot fluid.]] [[The bubbles tended to form just as pressure was dropping fastest.|Bubbles formed at fastest drop.|Bubbles formed at the fastest drop.]] [[Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle.|Tiny brief pressure drops pulled CO2 out of the water, like opening soda.|Tiny drops pull CO2 out.]] [[This works only if the fluid already holds microscopic bubbles to act as seeds.|This needs tiny bubbles already in the fluid to start it.|This needs tiny seed bubbles in the water.|seed]] [[The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 .|The study, by Caudron, Vandemeulebrouck and Sohn, came out in 2022.|A 2022 study by three scientists showed this.]]",
+      "gs": "Most pings came just after a tiny pressure pulse. Bubbles formed as pressure fell fastest. Tiny drops pulled gas out, like opening soda. That needs tiny seed bubbles. A 2022 study by Caudron, Vandemeulebrouck and Sohn showed this.",
+      "zh": "更值得注意的是气泡出现之前的情况。70%以上的“叮”声，都在一秒左右内紧跟在一个很小的压力脉冲之后，这很可能是热流体在沉积物中上升时的湍流造成的。气泡往往在压力下降最快时形成。极短暂的微小压降就足以把二氧化碳从溶液中拽出来，就像打开汽水瓶一样。这只有在流体中已含有微小的气泡种子时才成立。该研究由科朗坦·科德龙、让·范德梅勒布鲁克和罗布·索恩完成，2022年发表于《通讯地球与环境》。",
+      "h": "What came before the pings",
+      "dp": {
+        "q": "Most pings followed a pressure pulse within a second. Does ‘after’ prove the pulse caused the bubbles?",
+        "a": "Not by itself — after could be coincidence. The case strengthens because bubbles tended to form as pressure fell fastest, and tiny seed bubbles explain how a drop can start fizzing. Scientists still say ‘likely’ about the pulse’s cause.",
+        "link": [
+          "siegler",
+          "Siegler warns the same way: sequence alone misleads — you need close watching of each try to see how change happens."
+        ]
+      },
+      "xr": "fizzchain"
+    },
+    {
+      "x": "The bubbles carried very little gas. [[Most of the CO 2 leaving the Deep Hole stays dissolved and mixes quietly into the lake.|Most CO2 stays mixed in the lake.|Most CO2 stays mixed in.]] [[But the bubbles show that these fluids need only a slight nudge to release their gas.|But bubbles show a small push frees the gas.|Small push frees gas.]] [[If tiny changes in pressure can release CO 2 , a larger, sudden drop, such as from an earthquake, could release far more and produce a hydrothermal explosion .|If tiny pressure changes free CO2, a big sudden drop — like an earthquake — could free far more and blow.|Big sudden drop could explode.]]",
+      "gs": "The bubbles held very little gas. Most gas stays mixed in the lake. But a small push frees gas. A big sudden drop could free far more and blast.",
+      "zh": "这些气泡携带的气体很少。离开深洞的大部分二氧化碳仍溶解着，安静地混入湖中。但气泡表明，这些流体只需轻微一推就能释放气体。如果微小的压力变化就能释放二氧化碳，那么更大的、突然的压降——例如地震——就可能释放多得多的气体，引发地热爆炸。",
+      "h": "A small push, a big worry"
+    },
+    {
+      "x": "The lake floor suggests this has happened. [[The Deep Hole sits among dozens of crater-like pits|The Deep Hole is ringed by dozens of pit craters|Dozens of pits around]], and [[nearby sediment cores hold debris from several small explosions over the past 6,500 years, the youngest from about 1860.|mud cores nearby hold remains of small explosions over 6,500 years, the newest about 1860.|mud cores show old blasts.]] [[These were probably driven by sudden expansion of steam and gas.|These were probably blown by steam and gas expanding fast.|Blown by expanding gas.]]",
+      "gs": "The floor shows this happened before. Pits ring the Deep Hole. Mud cores hold remains of blasts over 6,500 years. Steam and gas expanding likely blew them.",
+      "zh": "湖底显示这种情况发生过。深洞周围有几十个火山口状的坑，附近的沉积物岩芯保存了过去6,500年间几次小爆炸的碎屑残骸，最近的约在1860年。这些很可能是由蒸汽和气体的突然膨胀驱动的。",
+      "h": "The floor remembers"
+    },
+    {
+      "x": "[[The lake’s giant craters formed differently.|The giant craters formed in another way.|Giant craters: different way.]] [[Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , possibly after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft).|Mary Bay, 2.5 km wide, formed about 13,000 years ago, perhaps when quake and tsunami cut the outlet and lake fell 14 m.|Mary Bay 13,000 years ago.]] [[Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome.|Elliott’s Crater formed 8,000 years ago, likely when a quake burst a gas-filled dome.|Elliott’s from quake-burst dome.]] [[In both, hot liquid water flashed to steam, a far more energetic process than gas expansion.|In both, hot water flashed to steam — far stronger than gas expanding.|Hot water flashed to steam.]]",
+      "gs": "Giant craters formed differently. Mary Bay (2.5 km wide) formed about 13,000 years ago. It may have formed after a quake and tsunami cut the outlet, dropping the lake 14 m. Elliott’s formed 8,000 years ago when a quake burst a gas dome. Hot water flashed to steam in both.",
+      "zh": "湖中巨型火山口的形成方式不同。玛丽湾宽约2.5公里（1.5英里），约13,000年前形成，可能源于地震和海啸侵蚀了湖的出口，使水位下降约14米（46英尺）。埃利奥特火山口约8,000年前形成，人们认为它是由地震震裂一个充满气体的圆顶触发的。两者中，热水都闪蒸成蒸汽，这比气体膨胀猛烈得多。",
+      "h": "Giant craters, different way"
+    },
+    {
+      "x": "[[There is no sign that a large explosion is coming in Yellowstone Lake.|There is no sign a big explosion is coming.|No big blast coming.]] [[Such events are rare, none have ever been observed, and they are unrelated to volcanic eruptions.|Big events are rare, never seen, and not volcano eruptions.|Rare, unseen, not eruptions.]] [[Smaller hydrothermal explosions happen in Yellowstone every few years, however, as the July 2024 explosion at Biscuit Basin reminded us.|Smaller blasts do happen every few years — Biscuit Basin in July 2024 reminded us.|Small blasts every few years.]]",
+      "gs": "No big blast is coming. Large blasts are rare and never seen. Small blasts still happen. Biscuit Basin blew in July 2024.",
+      "zh": "没有迹象表明黄石湖即将发生大爆炸。此类事件罕见，从未被观测到，也与火山喷发无关。然而，黄石较小的地热爆炸每隔几年就会发生，2024年7月的饼干盆地（Biscuit Basin）爆炸就是提醒。",
+      "h": "No big blast coming",
+      "dp": {
+        "q": "How can scientists say ‘no sign a big explosion is coming’ and ‘small blasts happen every few years’ at once?",
+        "a": "They separate size and warning. Giant lake events are rare and never observed, so no current signal points to one. Small hydrothermal blasts like Biscuit Basin in July 2024 are a different, regular hazard nearby.",
+        "more": "Good science writing keeps ‘no sign yet’ distinct from ‘never happens.’ The timeline wall shows both: deep calm today, small blasts on record."
+      }
+    },
+    {
+      "x": "[[The Deep Hole experiment lasted only one night.|The Deep Hole test lasted just one night.|One-night test.]] [[Still, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface.|Still, it proved a hydrophone can hear gas leaving the water as pressure shifts far below.|Hydrophone hears gas freed below.|hydrophone]] [[Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves .|Longer listening could show how often bursts come and if quakes, lake levels or wind waves stir them.|Longer lists: how often, what stirs?]] [[Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline.|With land gas stations at Mud Volcano listening all the time, lake recordings could show how the system breathes, above and below water.|With land stations: full breathing picture.]]",
+      "gs": "The test lasted one night. Still, it showed a hydrophone can hear gas leaving the water as pressure shifts far below the surface. Longer listening could show how often bursts come. With land stations, we could hear the whole system breathe.",
+      "zh": "深洞实验只持续了一晚。尽管如此，它证明水听器能探测到湖面深处因压力变化而从溶液中逸出的气体。更长时间的记录可以揭示这些爆发多久发生一次，以及它们是否响应地震、水位变化或风浪。与陆地上泥火山持续运行的气体站配合，这类记录有助于显示黄石地热系统在水面上下如何“呼吸”。",
+      "h": "One night proved listening",
+      "xr": "stillshowed"
+    }
+  ],
+  "cards": {
+    "vigorous": {
+      "word": "vigorous",
+      "pos": "adjective",
+      "rar": "rare",
+      "def": "Full of strong energy and activity.",
+      "zh": "强劲的，活跃的",
+      "ex": "one of Yellowstone’s most vigorous hydrothermal areas",
+      "parts": "vigour = strength. Vigorous vents bubble with force.",
+      "ladder": [
+        "active",
+        "very active",
+        "full of energy",
+        "vigorous"
+      ]
+    },
+    "caldera": {
+      "word": "caldera",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "A huge bowl-shaped crater left when a volcano empties and collapses.",
+      "zh": "破火山口",
+      "ex": "both inside the Yellowstone Caldera",
+      "parts": "Picture a giant soup bowl sunk into the earth. That bowl is a caldera.",
+      "ladder": [
+        "giant crater bowl",
+        "collapsed volcano crater",
+        "huge volcanic basin",
+        "caldera"
+      ]
+    },
+    "energetic": {
+      "word": "energetic",
+      "pos": "adjective",
+      "rar": "rare",
+      "def": "Full of energy; here, releasing heat and bubbles with great force.",
+      "zh": "充满能量的，强烈的",
+      "ex": "The most energetic vents lie in the Deep Hole",
+      "parts": "energy = power. Energetic vents are strong and active.",
+      "ladder": [
+        "strong",
+        "full of power",
+        "powerfully active",
+        "energetic"
+      ]
+    },
+    "rov": {
+      "word": "remotely operated vehicle",
+      "pos": "noun phrase",
+      "rar": "rare",
+      "def": "A robot submarine steered by cable from a ship above, used to explore deep water.",
+      "zh": "遥控潜水器",
+      "ex": "explored the area with a remotely operated vehicle",
+      "parts": "ROV = remotely operated vehicle. A robot with cameras, driven from the surface.",
+      "ladder": [
+        "robot sub",
+        "underwater robot",
+        "cable-driven explorer",
+        "ROV"
+      ]
+    },
+    "hydrothermal": {
+      "word": "hydrothermal",
+      "pos": "adjective",
+      "rar": "rare",
+      "def": "About very hot water heated underground by rock or magma.",
+      "zh": "地热的",
+      "ex": "CO2 bubbles forming at hydrothermal vents",
+      "parts": "hydro (water) + thermal (heat) = hot water underground",
+      "ladder": [
+        "hot underground water",
+        "hot vent water",
+        "heated by underground heat",
+        "hydrothermal"
+      ]
+    },
+    "explosion": {
+      "word": "explosion",
+      "pos": "noun",
+      "rar": "common",
+      "def": "A sudden burst that throws water, steam and rock outward very fast.",
+      "zh": "爆炸",
+      "ex": "how some hydrothermal explosions begin",
+      "parts": "explode = burst out. A hydrothermal explosion is hot water blasting out.",
+      "ladder": [
+        "big bang",
+        "sudden blast",
+        "hot-water blast",
+        "explosion"
+      ]
+    },
+    "appear": {
+      "word": "appear",
+      "pos": "verb",
+      "rar": "common",
+      "def": "To seem to be something, when really it may be different.",
+      "zh": "看起来像是",
+      "ex": "see what appears to be cold blue water",
+      "parts": "appear = come into sight. It appears cold, but below is hot.",
+      "ladder": [
+        "seem",
+        "look like",
+        "seem to be",
+        "appear"
+      ]
+    },
+    "column": {
+      "word": "column",
+      "pos": "noun",
+      "rar": "common",
+      "def": "A regular short story or series of stories in a magazine or online, often weekly.",
+      "zh": "专栏",
+      "ex": "Yellowstone Caldera Chronicles is a weekly column",
+      "parts": "A column is a tall thin shape; a story column is a regular corner in a magazine.",
+      "ladder": [
+        "weekly story",
+        "regular story series",
+        "weekly magazine series",
+        "column"
+      ]
+    },
+    "contribution": {
+      "word": "contribution",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "A piece of writing or work given by one person to a group.",
+      "zh": "投稿，贡献（文章）",
+      "ex": "This week's contribution is from Jennifer Lewicki",
+      "parts": "con- (together) + tribute (give) = something given together",
+      "ladder": [
+        "piece",
+        "given piece",
+        "contributed writing",
+        "contribution"
+      ]
+    },
+    "saturated": {
+      "word": "saturated",
+      "pos": "adjective",
+      "rar": "rare",
+      "def": "Holding as much dissolved substance as possible; full to the limit.",
+      "zh": "饱和的",
+      "ex": "The resulting fluids are saturated with CO 2",
+      "parts": "saturate = soak full. Sponge-full water is saturated.",
+      "ladder": [
+        "full",
+        "completely full",
+        "holding the maximum",
+        "saturated"
+      ]
+    },
+    "condense": {
+      "word": "condense",
+      "pos": "verb",
+      "rar": "rare",
+      "def": "To change from steam or gas back into liquid water.",
+      "zh": "凝结",
+      "ex": "the steam condenses, but much of the CO 2 stays dissolved",
+      "parts": "Steam squeezes together into water droplets.",
+      "ladder": [
+        "turn to water",
+        "become liquid",
+        "gas becomes water",
+        "condense"
+      ]
+    },
+    "dissolved": {
+      "word": "dissolved",
+      "pos": "adjective",
+      "rar": "common",
+      "def": "Mixed into water so finely it cannot be seen, like sugar in tea.",
+      "zh": "溶解的",
+      "ex": "much of the CO 2 stays dissolved",
+      "parts": "Dissolved gas loosens into the water.",
+      "ladder": [
+        "mixed in",
+        "invisible in water",
+        "spread through liquid",
+        "dissolved"
+      ]
+    },
+    "pressure": {
+      "word": "pressure",
+      "pos": "noun",
+      "rar": "common",
+      "def": "The push of water or air pressing on everything around it.",
+      "zh": "压力",
+      "ex": "with only a small drop in pressure",
+      "parts": "press = push. Deep water presses hard.",
+      "ladder": [
+        "push",
+        "weight push",
+        "force pressing down",
+        "pressure"
+      ]
+    },
+    "hydrophone": {
+      "word": "hydrophone",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "An underwater microphone that listens for sounds in water.",
+      "zh": "水听器",
+      "ex": "Underwater microphones, or hydrophones",
+      "parts": "hydro (water) + phone (sound) = water-sound listener",
+      "ladder": [
+        "underwater mic",
+        "water microphone",
+        "underwater listening device",
+        "hydrophone"
+      ]
+    },
+    "pitch": {
+      "word": "pitch",
+      "pos": "noun",
+      "rar": "common",
+      "def": "How high or low a sound is; small bubbles ring at high pitches.",
+      "zh": "音高",
+      "ex": "it rings briefly at a pitch set by its size",
+      "parts": "Pitch is where a note sits, high or low.",
+      "ladder": [
+        "note height",
+        "high-low of sound",
+        "musical height",
+        "pitch"
+      ]
+    },
+    "turbulence": {
+      "word": "turbulence",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "Wild swirling, uneven flow, like rapids in a stream.",
+      "zh": "湍流，紊流",
+      "ex": "likely caused by turbulence in hot fluid rising",
+      "parts": "Turbulent flow spins and churns.",
+      "ladder": [
+        "swirling flow",
+        "churning flow",
+        "wild uneven flow",
+        "turbulence"
+      ]
+    },
+    "sediments": {
+      "word": "sediments",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "Mud and tiny bits of rock that settle on the lake or river bottom.",
+      "zh": "沉积物",
+      "ex": "cold lake-bottom sediments",
+      "parts": "Lake mud is soft sediment.",
+      "ladder": [
+        "mud",
+        "bottom mud",
+        "settled lake mud",
+        "sediments"
+      ]
+    },
+    "seed": {
+      "word": "seed bubble",
+      "pos": "noun phrase",
+      "rar": "rare",
+      "def": "A microscopic bubble already in the water where new gas bubbles can start forming.",
+      "zh": "气泡种子（微气泡）",
+      "ex": "holds microscopic bubbles to act as seeds",
+      "parts": "Seeds start plants. Seed bubbles start bigger bubbles.",
+      "ladder": [
+        "starter bubble",
+        "tiny starting bubble",
+        "bubble that starts others",
+        "seed"
+      ]
+    },
+    "pulse": {
+      "word": "pressure pulse",
+      "pos": "noun phrase",
+      "rar": "rare",
+      "def": "A very small, brief push or wave of pressure.",
+      "zh": "压力脉冲",
+      "ex": "by a very small pressure pulse",
+      "parts": "A pressure pulse is a tiny throb of pressure.",
+      "ladder": [
+        "tiny push wave",
+        "brief pressure beat",
+        "momentary pressure throb",
+        "pulse"
+      ]
+    },
+    "ruptured": {
+      "word": "ruptured",
+      "pos": "verb",
+      "rar": "rare",
+      "def": "Burst open suddenly under pressure.",
+      "zh": "破裂，爆裂",
+      "ex": "an earthquake ruptured a gas-pressurized dome",
+      "parts": "A dome ruptures like a balloon popping.",
+      "ladder": [
+        "burst",
+        "broke open",
+        "suddenly burst open",
+        "rupture"
+      ]
+    },
+    "eroded": {
+      "word": "eroded",
+      "pos": "verb",
+      "rar": "common",
+      "def": "Worn away bit by bit by water, waves or wind.",
+      "zh": "侵蚀",
+      "ex": "tsunami eroded the lake’s outlet",
+      "parts": "Waves erode a shore bit by bit.",
+      "ladder": [
+        "worn away",
+        "washed away",
+        "worn down by water",
+        "erode"
+      ]
+    }
+  },
+  "bg": {
+    "soda": {
+      "h": "Why compare lake water to soda?",
+      "p": "A sealed soda bottle holds carbon dioxide gas dissolved in the water under pressure. Open the bottle and pressure drops, so the gas rushes out as fizz. The article says deep lake water works the same way: it holds dissolved carbon dioxide and fizzes when pressure falls.",
+      "q": "why does soda fizz when opened pressure explained for kids"
+    },
+    "hydrophone-bg": {
+      "h": "What is a hydrophone?",
+      "p": "A hydrophone is an underwater microphone. Scientists lower it into a lake or the sea to listen. Bubbles ring as they form, and each bubble’s size sets its note, so scientists can hear bubbles they cannot see.",
+      "q": "what is a hydrophone underwater microphone explained"
+    },
+    "explosion-geo": {
+      "h": "What is a hydrothermal explosion?",
+      "p": "Hot underground water can flash to steam or release gas so suddenly that it blasts rock and water outward. The article stresses these lake events are rare, have never been watched as they happened, and are not volcano eruptions. Small ones still happen every few years.",
+      "q": "what is a hydrothermal explosion explained for kids"
+    }
+  },
+  "secs": [
+    {
+      "id": "hidden-heat",
+      "t": "Calm water, hot floor",
+      "paras": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "look": "What lies under the calm lake, and how hot and deep is it?",
+      "logic": {
+        "q": "Why does the water at 174°C not boil?",
+        "o": [
+          "Because the vent is sealed shut by rock",
+          "Because the weight of the lake above presses down and lifts the boiling point to about 180°C",
+          "Because cold lake water keeps mixing in and cooling it"
+        ],
+        "a": 1,
+        "why": "The article gives the mechanism directly: ‘the weight of the lake above raises the boiling point to about 180 °C.’ At 120 m down, pressure is high, so 174°C water stays liquid. That pressure is the key to the soda-bottle idea later."
+      },
+      "keys": [
+        [
+          "A mic deep in the lake heard CO2 bubbles at hot vents",
+          "microphone|mic|recorded|bubbles|vents"
+        ],
+        [
+          "Under calm blue water lie 250+ vents in the caldera",
+          "250|vents|caldera|north basin|west thumb"
+        ],
+        [
+          "Deep Hole is 120 m down; hottest vent 174°C without boiling",
+          "120|174|deep hole|boil|180"
+        ]
+      ],
+      "model": "A microphone deep in Yellowstone Lake recorded carbon dioxide bubbles at hot vents. Beneath calm blue water lie over 250 vents in the caldera. In the Deep Hole, 120 m down, the hottest vent reaches 174°C without boiling, because the lake’s weight lifts the boiling point."
+    },
+    {
+      "id": "soda-bottle",
+      "t": "Water full of gas, ready to fizz",
+      "paras": [
+        4,
+        5
+      ],
+      "look": "Where does the gas come from, where does it hide, and how can listening find it?",
+      "logic": {
+        "q": "How does the article argue the heard bubbles are carbon dioxide, not steam?",
+        "o": [
+          "Steam bubbles are too big to ring like bells",
+          "Steam bubbles would quickly condense back to water in the cold lake, so lasting bubbles must be carbon dioxide",
+          "Hydrophones can only record carbon dioxide sounds"
+        ],
+        "a": 1,
+        "why": "The article eliminates steam explicitly: steam bubbles ‘would quickly condense in the cold water,’ while the carbon dioxide stays dissolved until pressure drops. The bubble identity follows from what can survive, not from the microphone."
+      },
+      "keys": [
+        [
+          "Steam carries gases into cold mud; most CO2 stays dissolved",
+          "steam|condens|dissolv|sediment"
+        ],
+        [
+          "Saturated water fizzes like sealed soda on a pressure drop",
+          "saturat|soda|fizz|pressure drop"
+        ],
+        [
+          "Bubbles ring at a pitch set by size; hydrophones listen for them",
+          "ring|pitch|bell|hydrophone"
+        ]
+      ],
+      "model": "Steam from deeper water carries carbon dioxide and hydrogen sulfide into cold lake mud. The steam condenses, but most carbon dioxide stays dissolved, leaving water saturated like sealed soda. Bubbles ring at a pitch set by size, so hydrophones can listen for them."
+    },
+    {
+      "id": "one-night",
+      "t": "One night of pings",
+      "paras": [
+        6,
+        7,
+        8
+      ],
+      "look": "What did one night of listening prove — and what did it not prove?",
+      "logic": {
+        "q": "What is the strongest thing the one-night recording actually shows?",
+        "o": [
+          "That a big explosion is coming soon",
+          "That tiny pressure drops can pull dissolved carbon dioxide out as bubbles, so a bigger sudden drop could do far more",
+          "That earthquakes definitely cause the Deep Hole bubbles"
+        ],
+        "a": 1,
+        "why": "The pings follow tiny pressure pulses within a second, and bubbles form as pressure falls fastest. The article then reasons carefully: if tiny drops free gas, a larger sudden drop ‘could release far more.’ It says could — it does not claim an explosion is coming."
+      },
+      "keys": [
+        [
+          "Hydrophone at 115 m heard 66 pings in three hours",
+          "115|66|ping|13 hours|hydrophone"
+        ],
+        [
+          "Most pings followed tiny pressure pulses within a second",
+          "70%|pulse|second|preced"
+        ],
+        [
+          "Tiny drops free gas; a bigger sudden drop could explode",
+          "(tiny|small).{0,25}(drop|change).{0,80}(could|far more)"
+        ]
+      ],
+      "model": "At 115 m the hydrophone heard 66 bubble pings in three hours, then sudden stop. Over 70% followed a tiny pressure pulse within a second, as pressure fell fastest. Tiny drops freed gas like opening soda — so a larger sudden drop could release far more."
+    },
+    {
+      "id": "past-and-present",
+      "t": "Old craters, no blast coming",
+      "paras": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "look": "What does the lake floor remember, and what is happening now?",
+      "logic": {
+        "q": "Why are the giant Mary Bay and Elliott’s craters different from the small Deep Hole pits?",
+        "o": [
+          "They are much older, so their deposits have faded",
+          "Hot liquid water flashed to steam there — far stronger than gas expanding",
+          "They sit deeper, where pressure is higher"
+        ],
+        "a": 1,
+        "why": "The article separates the two histories: small pits likely came from steam and gas expanding, while ‘in both’ giant craters ‘hot liquid water flashed to steam, a far more energetic process than gas expansion.’ Age and depth are not the stated cause; the mechanism is."
+      },
+      "keys": [
+        [
+          "Lake floor pits and mud cores record explosions over 6,500 years",
+          "pit|core|6,500|1860|debris"
+        ],
+        [
+          "Giant craters formed by water flashing to steam after quakes",
+          "mary bay|elliott|13,000|8,000|flashed|steam"
+        ],
+        [
+          "No big explosion is coming; small blasts still happen",
+          "no sign|rare|observed|biscuit|2024"
+        ],
+        [
+          "Longer listening with land stations could show how the system breathes",
+          "longer|breath|mud volcano|waterline|recordings"
+        ]
+      ],
+      "model": "Pits and mud cores record small explosions over 6,500 years, the newest about 1860. Giant Mary Bay (2.5 km wide) may have formed when quake and tsunami cut the outlet 13,000 years ago; Elliott’s likely when a quake burst a gas dome. No big blast is coming, but longer listening could show how the system breathes."
+    }
+  ],
+  "struct": {
+    "0": [
+      [
+        "Hook",
+        "An underwater microphone placed in the deepest part of Yellowstone Lake recorded CO2 bubbles forming at hydrothermal vents."
+      ],
+      [
+        "Question",
+        "Could this be a clue about how some hydrothermal explosions begin?"
+      ]
+    ],
+    "1": [
+      [
+        "Credit",
+        "Yellowstone Caldera Chronicles is a weekly column written by scientists and collaborators of the Yellowstone Volcano Observatory."
+      ],
+      [
+        "Byline",
+        "This week's contribution is from Jennifer Lewicki, Research Geologist with the USGS California Volcano Observatory."
+      ]
+    ],
+    "2": [
+      [
+        "Surface",
+        "Visitors standing on the shore of Yellowstone Lake see what appears to be cold blue water."
+      ],
+      [
+        "Hidden heat",
+        "Beneath it lies one of Yellowstone’s most vigorous hydrothermal areas , with more than 250 vents mapped on the lake floor, mostly in the northern basin and West Thumb, both inside the Yellowstone Caldera."
+      ],
+      [
+        "Heard gas",
+        "These vents release not just hot water {but} gas, and scientists have found that the gas can be heard ."
+      ],
+      [
+        "Question",
+        "Listening to it offers clues about how some hydrothermal explosions on the lake floor may get started."
+      ]
+    ],
+    "3": [
+      [
+        "Deep Hole",
+        "The most energetic vents lie in the Deep Hole, just east of Stevenson Island."
+      ],
+      [
+        "Depth",
+        "At about 120 m (400 ft), it is the deepest part of the lake."
+      ],
+      [
+        "Robot survey",
+        "In 2016–2018, the Hydrothermal Dynamics of Yellowstone Lake (HD-YLAKE) project explored the area with a remotely operated vehicle."
+      ],
+      [
+        "Record heat",
+        "The hottest vent measured 174 °C (345 °F), the hottest yet found in any lake in the world."
+      ],
+      [
+        "No boiling",
+        "The water doesn’t boil {because} the weight of the lake above raises the boiling point to about 180 °C (356 °F)."
+      ]
+    ],
+    "4": [
+      [
+        "Steam feed",
+        "The vents are fed mostly by steam boiling off deeper hydrothermal water ."
+      ],
+      [
+        "Gases carried",
+        "The steam carries carbon dioxide (CO 2 ) and hydrogen sulfide (H 2 S)."
+      ],
+      [
+        "Cooling + dissolved",
+        "As it rises into the cold lake-bottom sediments , the steam condenses, but much of the CO 2 stays dissolved."
+      ],
+      [
+        "Saturated",
+        "The resulting fluids are saturated with CO 2 ."
+      ],
+      [
+        "Soda fizz",
+        "{Like} an unopened bottle of soda, they are primed to fizz with only a small drop in pressure."
+      ],
+      [
+        "Bubble guess",
+        "Any bubbles that form are almost certainly CO 2 , because steam bubbles would quickly condense in the cold water."
+      ]
+    ],
+    "5": [
+      [
+        "Bubbles sing",
+        "Gas bubbles make {so}und."
+      ],
+      [
+        "Tiny bell",
+        "As a bubble forms, it rings briefly at a pitch set by its size, like a tiny bell."
+      ],
+      [
+        "Hydrophone trick",
+        "Underwater microphones, or hydrophones, are already used to track gas leaking from volcanic lakes, {so} HD-YLAKE researchers tried the approach in Yellowstone Lake."
+      ]
+    ],
+    "6": [
+      [
+        "One night setup",
+        "One August evening, the team placed a hydrophone on the floor of the Deep Hole at about 115 m depth, roughly 100 m from the main vent field, and recorded for 13 hours overnight."
+      ],
+      [
+        "66 pings",
+        "For about three hours that evening, it picked up 66 distinct “pings” from CO 2 bubbles forming near the lake floor."
+      ],
+      [
+        "Bubble size",
+        "The bubbles were roughly 3 to 7 cm (1 to 3 in) across."
+      ],
+      [
+        "Sudden stop",
+        "{Then} the activity stopped as suddenly as it began."
+      ]
+    ],
+    "7": [
+      [
+        "Before the bubbles",
+        "More telling was what came just before the bubbles."
+      ],
+      [
+        "70% pulse",
+        "More than 70% of the pings were preceded, within about a second, by a very small pressure pulse, likely caused by turbulence in hot fluid rising through the sediments."
+      ],
+      [
+        "Fastest fall",
+        "The bubbles tended to form just as pressure was dropping fastest."
+      ],
+      [
+        "Soda crack",
+        "Tiny, momentary pressure drops were enough to pull CO 2 out of solution, like cracking open a soda bottle."
+      ],
+      [
+        "Seed bubbles",
+        "This works {only if} the fluid already holds microscopic bubbles to act as seeds."
+      ],
+      [
+        "Study credit",
+        "The study, by Corentin Caudron, Jean Vandemeulebrouck, and Rob Sohn, was published in Communications Earth & Environment in 2022 ."
+      ]
+    ],
+    "8": [
+      [
+        "Little gas",
+        "The bubbles carried very little gas."
+      ],
+      [
+        "Stays dissolved",
+        "Most of the CO 2 leaving the Deep Hole stays dissolved and mixes quietly into the lake."
+      ],
+      [
+        "Small push",
+        "But the bubbles show that these fluids need only a slight nudge to release their gas."
+      ],
+      [
+        "Big-drop worry",
+        "{If} tiny changes in pressure can release CO 2 , a larger, sudden drop, such as from an earthquake, could release far more and produce a hydrothermal explosion ."
+      ]
+    ],
+    "9": [
+      [
+        "Floor evidence",
+        "The lake floor suggests this has happened."
+      ],
+      [
+        "Pits + cores",
+        "The Deep Hole sits among dozens of crater-like pits, and nearby sediment cores hold debris from several small explosions over the past 6,500 years, the youngest from about 1860."
+      ],
+      [
+        "Blown by gas",
+        "These were probably driven by sudden expansion of steam and gas."
+      ]
+    ],
+    "10": [
+      [
+        "Different way",
+        "The lake’s giant craters formed differently."
+      ],
+      [
+        "Mary Bay",
+        "Mary Bay, about 2.5 km (1.5 mi) across, formed about 13,000 years ago , {possibly} after an earthquake and tsunami eroded the lake’s outlet and dropped the lake level by about 14 m (46 ft)."
+      ],
+      [
+        "Elliott's",
+        "Elliott’s Crater formed about 8,000 years ago and is thought to have been triggered when an earthquake ruptured a gas-pressurized dome."
+      ],
+      [
+        "Steam flash",
+        "In both, hot liquid water flashed to steam, a far more energetic process than gas expansion."
+      ]
+    ],
+    "11": [
+      [
+        "No sign coming",
+        "There is no sign that a large explosion is coming in Yellowstone Lake."
+      ],
+      [
+        "Rare + unrelated",
+        "Such events are rare, none have ever been observed, and they are unrelated to volcanic eruptions."
+      ],
+      [
+        "Small blasts do happen",
+        "Smaller hydrothermal explosions happen in Yellowstone every few years, {however}, as the July 2024 explosion at Biscuit Basin reminded us."
+      ]
+    ],
+    "12": [
+      [
+        "One night only",
+        "The Deep Hole experiment lasted only one night."
+      ],
+      [
+        "Still proved listening",
+        "{Still}, it showed that a hydrophone can detect gas coming out of solution due to pressure changes deep beneath the lake surface."
+      ],
+      [
+        "What longer listening adds",
+        "Longer recordings could reveal how often these bursts happen and whether they respond to earthquakes , changing lake levels , or wind-driven waves ."
+      ],
+      [
+        "Breathing system",
+        "Paired with the continuous gas stations on land at Mud Volcano , such recordings could help show how Yellowstone’s hydrothermal system breathes, both above and below the waterline."
+      ]
+    ]
+  },
+  "gsent": {
+    "0": [
+      "A microphone placed deep in Yellowstone Lake recorded carbon dioxide bubbles forming at hot vents.",
+      "Could that be a clue to how some hot-water explosions start?"
+    ],
+    "1": [
+      "Yellowstone Caldera Chronicles is a weekly story by volcano scientists and partners.",
+      "This week's piece is by Jennifer Lewicki, a USGS volcano scientist."
+    ],
+    "2": [
+      "Visitors on the shore see what looks like cold blue water.",
+      "Below lies one of Yellowstone's most active hot-water areas, with over 250 vents on the floor, mostly in the north basin and West Thumb inside the caldera.",
+      "The vents let out hot water and gas, and scientists have found the gas can be heard.",
+      "Listening may clue how some lake-floor explosions start."
+    ],
+    "3": [
+      "The strongest vents are in the Deep Hole, just east of Stevenson Island.",
+      "At about 120 m down, it is the lake's deepest spot.",
+      "From 2016 to 2018 a lake team explored it with a robot submarine.",
+      "The hottest vent was 174°C, the hottest ever found in a lake.",
+      "The water does not boil because the lake above presses down and lifts the boiling point to about 180°C."
+    ],
+    "4": [
+      "The vents are fed mostly by steam boiling off deeper hot water.",
+      "The steam carries carbon dioxide gas and hydrogen sulfide gas.",
+      "As it rises into cold mud at the bottom, the steam condenses, but much carbon dioxide stays dissolved.",
+      "The water that forms is saturated with carbon dioxide.",
+      "Like a sealed soda bottle, they are ready to fizz if pressure drops a little.",
+      "Bubbles that form are almost surely carbon dioxide, because steam bubbles would vanish fast in cold water."
+    ],
+    "5": [
+      "Gas bubbles make sound.",
+      "As a bubble forms it rings briefly at a note set by its size, like a tiny bell.",
+      "Underwater mics, or hydrophones, already track leaking gas in volcano lakes, so the lake team tried it here."
+    ],
+    "6": [
+      "One August evening the team set a hydrophone on the Deep Hole floor about 115 m down, some 100 m from the vents, and recorded overnight for 13 hours.",
+      "For about three hours it heard 66 clear pings from carbon dioxide bubbles forming near the floor.",
+      "The bubbles were about 3 to 7 cm across.",
+      "Then the activity stopped as suddenly as it began."
+    ],
+    "7": [
+      "Even more telling was what came just before the bubbles.",
+      "Over 70% of the pings came within about a second of a very small pressure pulse, likely stirred up by hot fluid rising through the mud.",
+      "The bubbles tended to form just as pressure was dropping fastest.",
+      "Tiny brief pressure drops pulled carbon dioxide out of solution, like cracking open a soda bottle.",
+      "This works only if the fluid already holds microscopic bubbles to act as seeds.",
+      "The study, by Caudron, Vandemeulebrouck and Sohn, came out in Communications Earth & Environment in 2022."
+    ],
+    "8": [
+      "The bubbles carried very little gas.",
+      "Most carbon dioxide leaving the Deep Hole stays dissolved and mixes quietly into the lake.",
+      "But the bubbles show these fluids need only a slight push to release their gas.",
+      "If tiny pressure changes can release carbon dioxide, a larger sudden drop, such as from an earthquake, could release far more and produce a hot-water explosion."
+    ],
+    "9": [
+      "The lake floor suggests this has happened.",
+      "The Deep Hole sits among dozens of crater-like pits, and nearby mud cores hold remains of several small explosions over 6,500 years, the newest about 1860.",
+      "These were probably driven by sudden expansion of steam and gas."
+    ],
+    "10": [
+      "The giant craters formed in a different way.",
+      "Mary Bay, about 2.5 km across, formed about 13,000 years ago, possibly after an earthquake and tsunami cut the outlet and dropped the lake level about 14 m.",
+      "Elliott's Crater formed about 8,000 years ago and likely began when a quake burst a gas-filled dome.",
+      "In both, hot liquid water flashed to steam, far stronger than gas expanding."
+    ],
+    "11": [
+      "There is no sign a large explosion is coming in Yellowstone Lake.",
+      "Such big events are rare, none has ever been seen, and they are not volcano eruptions.",
+      "Smaller hot-water explosions do happen every few years, as the July 2024 Biscuit Basin blast reminded us."
+    ],
+    "12": [
+      "The Deep Hole test lasted only one night.",
+      "Still, it proved a hydrophone can hear gas coming out of solution as pressure changes far below the surface.",
+      "Longer listening could show how often bursts happen and whether they answer to quakes, lake levels or wind waves.",
+      "Paired with land gas stations at Mud Volcano, such listening could show how the hot system breathes, above and below the waterline."
+    ]
+  },
+  "role": {
+    "0": [
+      "hook",
+      "a microphone hears bubbles deep in the lake — could that clue explosions?"
+    ],
+    "1": [
+      "background",
+      "credit: a weekly volcano-science column this week by Jennifer Lewicki"
+    ],
+    "2": [
+      "background",
+      "calm surface, 250+ hot vents below; gas can be heard"
+    ],
+    "3": [
+      "evidence",
+      "Deep Hole depths and temperatures; why 174°C water does not boil"
+    ],
+    "4": [
+      "reason",
+      "steam carries gases; condensate saturates like sealed soda"
+    ],
+    "5": [
+      "method",
+      "bubbles ring like bells; hydrophones listen, so the team listens"
+    ],
+    "6": [
+      "evidence",
+      "one August night: 66 pings in three hours, then sudden stop"
+    ],
+    "7": [
+      "finding",
+      "pings follow tiny pressure pulses; drops free gas with seed bubbles"
+    ],
+    "8": [
+      "predict",
+      "tiny drops free gas, so a big sudden drop could explode"
+    ],
+    "9": [
+      "evidence",
+      "pits and mud cores remember small explosions over millennia"
+    ],
+    "10": [
+      "contrast",
+      "giant craters took steam flashing, a stronger mechanism"
+    ],
+    "11": [
+      "conclusion",
+      "no big blast coming; small blasts still happen every few years"
+    ],
+    "12": [
+      "conclusion",
+      "one night proved listening works; longer listening is the next step"
+    ]
+  },
+  "xray": {
+    "fizzchain": {
+      "name": "Tiny drop, then fizz",
+      "chunks": [
+        [
+          "Tiny, momentary pressure drops were enough to pull CO 2 out of solution,",
+          "the nudge",
+          2
+        ],
+        [
+          " like cracking open a soda bottle.",
+          "soda picture",
+          1
+        ]
+      ],
+      "pattern": "Tiny ___ drop pulls ___ out, like ___.",
+      "tip": "The writers explain pressure with a soda bottle you already know. If you understand why opening soda fizzes, you understand how a pressure drop frees gas in the lake.",
+      "try": "Tiny pressure drops pulled CO 2 out,",
+      "check": "\\bpressure drops?\\b.+\\b(like|pull)"
+    },
+    "stillshowed": {
+      "name": "Still, it showed…",
+      "chunks": [
+        [
+          "Still, it showed that a hydrophone can detect gas coming out of solution",
+          "the limit first: one night only",
+          4
+        ],
+        [
+          " due to pressure changes deep beneath the lake surface.",
+          "what it proved",
+          1
+        ]
+      ],
+      "pattern": "Still, it showed ___.",
+      "tip": "‘Still’ signals a careful claim after a limit. One night is small evidence, but still enough to prove the method works. Watch for could vs showed: the writers keep them apart.",
+      "try": "Still, it showed that",
+      "check": "\\bstill,? it showed\\b"
+    }
+  },
+  "views": {
+    "soda-view": [
+      [
+        "Picture",
+        "bg:soda"
+      ]
+    ],
+    "hydro-view": [
+      [
+        "Picture",
+        "bg:hydrophone-bg"
+      ]
+    ]
+  },
+  "world": {
+    "style": "explainer",
+    "map": "yellowstone lake instruments",
+    "cast": {
+      "guide": {
+        "name": "Dr. Lewicki",
+        "role": "USGS volcano scientist"
+      },
+      "critic": {
+        "name": "Marlin",
+        "role": "Student diver who asks what the sounds really prove"
+      }
+    },
+    "places": [
+      {
+        "sec": "hidden-heat",
+        "name": "Lake Shore to Deep Hole",
+        "icon": "🌊",
+        "pin": [
+          180,
+          300,
+          "l"
+        ],
+        "intro": "You start on the shore above calm blue water, then ride down with the instruments to the Deep Hole, 120 m below Stevenson Island.",
+        "quest": "Find why 174°C water down there does not boil.",
+        "clue": "The lake above presses down hard. Pressure lifts the boiling point to about 180°C, so the hottest vent stays liquid.",
+        "talk": [
+          [
+            "guide",
+            "From shore it looks cold and calm. Below us the floor is one of Yellowstone’s hottest places — over 250 vents."
+          ],
+          [
+            "critic",
+            "174 degrees and no boiling? Water boils at 100!"
+          ],
+          [
+            "guide",
+            "At sea level, yes. Down here the whole lake presses on the vent, so water needs about 180 degrees to boil."
+          ]
+        ]
+      },
+      {
+        "sec": "soda-bottle",
+        "name": "Soda-Bottle Lab",
+        "icon": "🥤",
+        "pin": [
+          420,
+          180,
+          "l"
+        ],
+        "intro": "At the instrument bench: steam rises from deep water, condenses in cold mud, and leaves the water packed with dissolved carbon dioxide.",
+        "quest": "Explain the soda-bottle comparison in your own words.",
+        "clue": "Sealed soda fizzes when you open it because pressure drops. Saturated lake water is primed the same way — tiny drops can free gas.",
+        "talk": [
+          [
+            "guide",
+            "Think of a sealed soda bottle. The gas is trapped in the drink until you twist the cap."
+          ],
+          [
+            "critic",
+            "So the lake is a giant soda bottle?"
+          ],
+          [
+            "guide",
+            "In one way, yes: pressure holds the gas in. Let pressure fall, and bubbles form — and ring like tiny bells."
+          ]
+        ]
+      },
+      {
+        "sec": "one-night",
+        "name": "Hydrophone Night Watch",
+        "icon": "🎧",
+        "pin": [
+          650,
+          360,
+          "r"
+        ],
+        "intro": "One August evening. The hydrophone sits on the Deep Hole floor at 115 m, listening through the night while bubbles ping above it.",
+        "quest": "Sort what the pings prove from what is still only a worry.",
+        "clue": "Timing is the clue: what came just before each ping?",
+        "talk": [
+          [
+            "guide",
+            "Listen: 66 pings in three hours, then sudden stop. Most came just after a tiny pressure pulse."
+          ],
+          [
+            "critic",
+            "So the lake is about to explode?"
+          ],
+          [
+            "guide",
+            "Careful. One night proves listening works and small drops free gas. Whether a big drop blows is a question, not a warning."
+          ]
+        ]
+      },
+      {
+        "sec": "past-and-present",
+        "name": "Crater Timeline Wall",
+        "icon": "🕳️",
+        "pin": [
+          830,
+          220,
+          "r"
+        ],
+        "intro": "Mud cores and crater pits line the wall: small explosions over 6,500 years, giant steam-flash craters, and today’s quiet lake.",
+        "quest": "Tell two explosion stories apart, then say why today is calm.",
+        "clue": "Small pits: gas expanding. Giant craters: water flashing to steam. Today: no sign a big blast is coming — small blasts still happen.",
+        "talk": [
+          [
+            "guide",
+            "The floor remembers: pits, cores, Mary Bay, Elliott’s Crater. Same lake, different mechanisms."
+          ],
+          [
+            "critic",
+            "All that exploding — should we worry now?"
+          ],
+          [
+            "guide",
+            "The article is clear: no sign a large explosion is coming. Longer listening will show how the system breathes."
+          ]
+        ]
+      }
+    ]
+  },
+  "source": {
+    "url": "https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
+    "publisher": "U.S. Geological Survey",
+    "edition": "Yellowstone Caldera Chronicles, 7 Dec 2026",
+    "authorDeathYear": 0,
+    "published": 2026,
+    "excerptNote": "Podcast-length column body from the shore paragraph through the Mud Volcano closing paragraph, plus its standfirst question and credit line"
+  },
+  "license": {
+    "status": "public-domain-us-gov",
+    "basis": "Written by a USGS federal scientist and first published by the USGS on 7 December 2026, so it is a US government work in the public domain in the United States under 17 U.S.C. §105.",
+    "attribution": "Jennifer Lewicki, USGS Yellowstone Volcano Observatory, Yellowstone Caldera Chronicles (7 Dec 2026), https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
+    "shareAlike": false,
+    "reviewedBy": "BRID-6",
+    "reviewedAt": "2026-12-15"
+  },
+  "review": {
+    "pass": 2,
+    "by": "BRID-8",
+    "at": "2026-12-15",
+    "findingsClosed": 11
+  }
+}

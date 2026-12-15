@@ -1,0 +1,18 @@
+/* Generic story-world engine (site/js/world/engine.js) — only what the shared
+   world.css/duo.css classes do not already cover. The engine reuses .wtop,
+   .wbtn, .stage, .pin, .hs, .dlg, .dbtn, .clue, .team, .quest, .nb, .cq*,
+   .castduo and .cqkinds from the existing stylesheets; this file adds the
+   embedded (non-fullscreen) shell and small layout fixes. */
+#world.wl-embedded{position:relative;inset:auto;z-index:auto;overflow:visible;border-radius:16px;min-height:480px}
+#world.wl-embedded .wbody{overflow:visible}
+
+/* dialogue chips: the engine's buttons, with the legacy span form as fallback
+   when the host provides no card/bg opener (world.css styles button.wchip) */
+#world span.wchip{display:inline;background:#FFE14D;color:#18203A;border-radius:6px;padding:0 4px;font-weight:700;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+#world span.wchip.bg{background:#CFE6FF}
+
+/* pin labels stay readable over busy map art */
+#world .pin .pl{max-width:230px;overflow:hidden;text-overflow:ellipsis}
+
+/* long guide/critic lines wrap inside the dialogue box instead of overflowing */
+#world .dlg .say{overflow-wrap:anywhere}

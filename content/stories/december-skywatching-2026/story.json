@@ -1,0 +1,718 @@
+{
+  "schema": "bridge-reader.story/1",
+  "id": "december-skywatching-2026",
+  "band": "A",
+  "text": {
+    "genre": "News brief",
+    "short": "Skywatching",
+    "gcol": "--accent",
+    "src": "NASA \"What's Up: December 2026 Skywatching Tips\" · 1 Dec 2026",
+    "title": "December Skywatching 2026: the [[Europa Clipper|NASA ship|NASA ship to Jupiter|europa]] flyby, the [[Geminids|December meteors|December meteors|geminids]], the solstice, and a supermoon",
+    "titleZh": "2026年12月观星：欧罗巴快船飞掠、双子座流星雨、冬至与超级月亮",
+    "by": "NASA",
+    "note": "Seven short paragraphs, whole and in order. Nothing inside them is cut."
+  },
+  "paras": [
+    {
+      "h": "A ship swings by Earth",
+      "omitBefore": "the page headline, standfirst, and sign-off were cut",
+      "x": "On December 3rd, NASA's {{Europa Clipper|europa}} [[makes a return visit to Earth on its journey to Jupiter's icy moon, Europa|comes back to Earth on its trip to icy Europa, a moon of Jupiter|flies back past Earth to Europa, a moon of Jupiter|europa]]. [[It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter|It uses Earth's pull to turn and gain the speed it needs for the long trip to Jupiter|Earth's pull swings it round faster for the long trip|gravity]].",
+      "gs": "On December 3rd, a NASA ship swings by Earth. It is going to Europa, a moon of Jupiter. Earth's pull turns the ship and speeds it up.",
+      "zh": "12月3日，NASA的欧罗巴快船在前往木星冰月欧罗巴的旅途中返回地球。它借用地球引力改变航线，获得飞往木星所需的速度。",
+      "dp": {
+        "q": "Why does a ship going to Jupiter stop at Earth at all?",
+        "a": "Earth's gravity swings it around and speeds it up for the long trip to Jupiter."
+      }
+    },
+    {
+      "x": "{{Europa Clipper|europa}} [[is scheduled to arrive at Jupiter in 2030|will get to Jupiter in 2030|reaches Jupiter in 2030]]. [[Check out NASA's Eyes on the Solar System to preview this event or follow along in real time|Try NASA's Eyes on the Solar System to see the trip first, or follow it live|watch it on NASA's Eyes screen, ahead or live|preview]].",
+      "gs": "It will reach Jupiter in 2030. You can watch the trip on NASA's Eyes on the Solar System, ahead of time or live.",
+      "zh": "欧罗巴快船计划于2030年抵达木星。可以在NASA的“太阳系之眼”上预先观看这一事件，或实时跟随。",
+      "views": "eyes"
+    },
+    {
+      "h": "The Geminid meteor shower",
+      "x": "Next up, one of the best meteor showers of the year. [[The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the sky|The Geminids shine brightest overnight from December 13th to 14th. Bright meteors cross the sky|The shower peaks the night of December 13th to 14th|geminids]]. [[The meteors appear to radiate from the constellation Gemini, but you don't have to look straight at Gemini to see them|The meteors look like they spread out from Gemini, but you do not have to look right at Gemini to see them|Meteors seem to spread from Gemini, but you need not stare at Gemini|radiate]]. Just find a wide view of the sky.",
+      "gs": "Next up is a top meteor shower. The Geminids peak on the night of December 13th to 14th. Bright meteors cross the sky. Meteors seem to spread out from Gemini. You do not need to stare at Gemini. Just find wide sky.",
+      "zh": "接下来是全年最佳的流星雨之一。双子座流星雨在12月13日夜到14日夜达到高峰，天空各处都有明亮的流星。流星看起来从双子座辐射而出，但你不必直视双子座才能看到它们。只要找一片开阔的天空就好。",
+      "dp": {
+        "q": "If the meteors spread out from Gemini, why not look right at Gemini?",
+        "a": "Meteors streak all over the sky. A wide view catches more of them than staring at one spot."
+      }
+    },
+    {
+      "x": "Most meteor showers come from [[comet debris|comet dust|comet dust|debris]]. [[The Geminids are different|Those meteors are not like that|Geminids are different]]. Their tiny bits of debris come from [[an asteroid-like object|a rock like an asteroid|a rock like an asteroid|asteroid]]. [[This year, the crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting Geminids meteors|This year the thin Moon sets early, so the sky stays dark and the view is great for those meteors|This year the thin Moon sets early, leaving dark skies, ideal for Geminids]]. ((For the best view, get away from city lights, give your eyes around a half an hour to adjust to the dark, and look up.|bestviewbg))",
+      "gs": "Most showers come from comet dust. Geminid dust comes from a rock like an asteroid. This year the thin Moon sets early. The sky stays dark and the view is ideal. Get away from city lights. Let your eyes rest in the dark for half an hour. Then look up.",
+      "zh": "大多数流星雨来自彗星碎片。双子座流星雨不同。它的细小碎片来自一颗类似小行星的天体。今年残月早早落下，天空更暗，是观测双子座流星的理想条件。想看得最好，要远离城市灯光，让眼睛适应黑暗约半小时，然后抬头看。",
+      "views": "bestviewbg"
+    },
+    {
+      "h": "The shortest day, the Winter Triangle",
+      "x": "On December 21st, [[the winter solstice arrives|the shortest day of winter comes|winter begins|solstice]]. [[For the Northern Hemisphere, it's the shortest day and longest night of the year|North of Earth's middle, it is the shortest day and longest night|North gets the shortest day and longest night|hemisphere]]. [[In the Southern Hemisphere, it's the opposite|South of the equator, it is the other way round|Down south, the opposite happens|hemisphere]]. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
+      "gs": "December 21st is the winter solstice. Up north it is the shortest day. Down south it flips. Long nights help you find the Winter Triangle: Sirius, Betelgeuse and Procyon.",
+      "zh": "12月21日冬至到来。对北半球来说，这是一年中白天最短、夜晚最长的一天。南半球正好相反。12月漫长的夜晚是观赏冬季大三角的好时候，它由三颗明亮的星组成：天狼星、参宿四和南河三。",
+      "dp": {
+        "q": "Why is December 21st the shortest day up north but the flip down south?",
+        "a": "Earth tilts as it orbits the Sun. On the solstice the north leans away, so its day is shortest; the south leans toward, so its day is longest."
+      }
+    },
+    {
+      "xr": "follow-stars",
+      "x": "Start by finding Orion's Belt. [[Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky|Follow the three stars down to Sirius. Sirius is the brightest star you can see at night|Sirius, the sky's brightest star, is down the Belt|horizon]]. Then look for [[reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle|red Betelgeuse on Orion's shoulder, with Procyon close by, to finish the triangle|red Betelgeuse, plus nearby Procyon|betelgeuse]].",
+      "gs": "Start with Orion's Belt. Follow its stars down to Sirius, the brightest star. Then look for red Betelgeuse and close Procyon to close the triangle.",
+      "zh": "先找到猎户座的腰带。沿着三颗星向下朝地平线找，就能找到天狼星，它是夜空中最亮的星。然后在猎户座的肩膀上找泛红的参宿四和附近的南河三，补全这个三角形。"
+    },
+    {
+      "h": "A supermoon to end the month",
+      "x": "December has one more [[skywatching treat, a supermoon|treat for sky watchers, a supermoon|sky treat, a supermoon]]. The Moon [[reaches full phase on December 23rd|is full on December 23rd|turns full on December 23rd|phase]]. [[A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth|A supermoon is a full Moon near the closest point of its path around Earth|a full Moon near its closest point|supermoon]]. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
+      "gs": "December has one more treat: a supermoon. The Moon is full on December 23rd, near its closest path point. It can look a little bigger and brighter than an average full Moon, but the difference is subtle.",
+      "zh": "12月还有一个观星惊喜——超级月亮。月亮12月23日满月。超级月亮发生在满月接近其绕地球轨道最近点时。它看起来可能比平均满月稍大、稍亮，但差别很细微。"
+    }
+  ],
+  "cards": {
+    "europa": {
+      "word": "Europa Clipper",
+      "pos": "noun (spacecraft name)",
+      "rar": "rare",
+      "def": "NASA's spacecraft. It flies past Earth by gravity, then on to Jupiter's icy moon Europa.",
+      "zh": "欧罗巴快船（NASA航天器）",
+      "ex": "NASA's Europa Clipper makes a return visit to Earth",
+      "parts": "Europa is a moon of Jupiter. The Clipper clip-swings by Earth to gain speed.",
+      "ladder": [
+        "NASA ship",
+        "ship to Jupiter's moon",
+        "probe on a gravity swing",
+        "Europa Clipper"
+      ]
+    },
+    "gravity": {
+      "word": "gravity",
+      "pos": "noun",
+      "rar": "common",
+      "def": "The pull that draws things toward Earth, the Moon, and other big bodies in space.",
+      "zh": "引力，重力",
+      "ex": "It's using Earth's gravity to change its course",
+      "parts": "Gravity is Earth's pull. Swinging close to Earth, the ship steals some of that pull for speed.",
+      "ladder": [
+        "pull",
+        "Earth's pull",
+        "pull of a planet",
+        "gravity"
+      ]
+    },
+    "preview": {
+      "word": "preview",
+      "pos": "verb",
+      "rar": "rare",
+      "def": "To see something before it happens, like a trailer before a film.",
+      "zh": "预演，提前看",
+      "ex": "to preview this event or follow along in real time",
+      "parts": "Pre (before) + view (see): you see it before it happens.",
+      "ladder": [
+        "see first",
+        "see ahead of time",
+        "watch before it happens",
+        "preview"
+      ]
+    },
+    "geminids": {
+      "word": "Geminids",
+      "pos": "noun (meteor shower name)",
+      "rar": "rare",
+      "def": "A meteor shower in mid-December. Tiny bits of rock burn up as bright streaks in the sky.",
+      "zh": "双子座流星雨",
+      "ex": "The Geminids peak overnight between December 13th and 14th",
+      "parts": "The name comes from Gemini, the constellation they seem to spread from.",
+      "ladder": [
+        "December meteors",
+        "best meteor shower",
+        "mid-December shower",
+        "Geminids"
+      ]
+    },
+    "radiate": {
+      "word": "radiate",
+      "pos": "verb",
+      "rar": "rare",
+      "def": "To spread out from one center, like spokes from a wheel hub.",
+      "zh": "辐射，呈放射状",
+      "ex": "The meteors appear to radiate from the constellation Gemini",
+      "parts": "Picture spokes on a wheel: meteors streak out from Gemini like spokes.",
+      "ladder": [
+        "spread out",
+        "spread from a center",
+        "fly out in all ways",
+        "radiate"
+      ]
+    },
+    "debris": {
+      "word": "debris",
+      "pos": "noun",
+      "rar": "common",
+      "def": "Tiny broken bits and dust left behind by a comet or a rock in space.",
+      "zh": "碎片（天体的）",
+      "ex": "Most meteor showers come from comet debris",
+      "parts": "Comets shed dust as they fly. That dust is the debris we see as meteors.",
+      "ladder": [
+        "dust bits",
+        "space dust",
+        "tiny rock dust",
+        "debris"
+      ]
+    },
+    "asteroid": {
+      "word": "asteroid",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "A rocky lump in space, smaller than a planet, circling the Sun.",
+      "zh": "小行星",
+      "ex": "an asteroid-like object",
+      "parts": "Aster (star) + -oid (like): a star-like rock. The Geminid dust comes from one instead of a comet.",
+      "ladder": [
+        "space rock",
+        "rocky lump in orbit",
+        "small rocky body",
+        "asteroid"
+      ]
+    },
+    "solstice": {
+      "word": "solstice",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "The day the Sun seems farthest north or south, giving the shortest day or longest night.",
+      "zh": "冬至（至日）",
+      "ex": "the winter solstice arrives",
+      "parts": "Sol (sun) + sist (stand): the sun seems to stand still at its farthest point.",
+      "ladder": [
+        "shortest day",
+        "shortest winter day",
+        "solstice day",
+        "winter solstice"
+      ]
+    },
+    "hemisphere": {
+      "word": "hemisphere",
+      "pos": "noun",
+      "rar": "rare",
+      "def": "One half of Earth, split by the equator: the north half or the south half.",
+      "zh": "半球",
+      "ex": "For the Northern Hemisphere, it's the shortest day",
+      "parts": "Hemi (half) + sphere (ball): half of the Earth-ball, north or south of the middle.",
+      "ladder": [
+        "half of Earth",
+        "north or south half",
+        "half-ball of Earth",
+        "hemisphere"
+      ]
+    },
+    "horizon": {
+      "word": "horizon",
+      "pos": "noun",
+      "rar": "common",
+      "def": "The line where the sky seems to meet the land or sea, far ahead of you.",
+      "zh": "地平线",
+      "ex": "Follow the three stars down toward the horizon",
+      "parts": "Think of the far edge of a field where sky and land meet.",
+      "ladder": [
+        "far edge",
+        "sky meets land",
+        "far sky line",
+        "horizon"
+      ]
+    },
+    "betelgeuse": {
+      "word": "Betelgeuse",
+      "pos": "noun (star name)",
+      "rar": "rare",
+      "def": "A big reddish star on Orion's shoulder, one corner of the Winter Triangle.",
+      "zh": "参宿四（猎户座的恒星）",
+      "ex": "look for reddish Betelgeuse in Orion's shoulder",
+      "parts": "Say it: beetle-juice. Its red color is the sign to look for.",
+      "ladder": [
+        "red star",
+        "Orion's shoulder star",
+        "red giant star",
+        "Betelgeuse"
+      ]
+    },
+    "phase": {
+      "word": "phase",
+      "pos": "noun",
+      "rar": "common",
+      "def": "The shape of the lit part of the Moon we see, from crescent to full.",
+      "zh": "月相",
+      "ex": "The Moon reaches full phase on December 23rd",
+      "parts": "Full phase means the whole face is lit, as on December 23rd.",
+      "ladder": [
+        "Moon shape",
+        "lit shape",
+        "stage of the Moon",
+        "phase"
+      ]
+    },
+    "supermoon": {
+      "word": "supermoon",
+      "pos": "noun",
+      "rar": "common",
+      "def": "A full Moon that comes near the closest part of its path around Earth, so it looks a bit bigger.",
+      "zh": "超级月亮",
+      "ex": "December has one more skywatching treat, a supermoon",
+      "parts": "Super (very near and big) + moon: a very close, big-looking full Moon.",
+      "ladder": [
+        "big full Moon",
+        "very close full Moon",
+        "closest full Moon",
+        "supermoon"
+      ]
+    }
+  },
+  "bg": {
+    "bestviewbg": {
+      "h": "Best view tips",
+      "p": "Get away from city lights so the sky is dark. Give your eyes about half an hour to adjust to the dark. Then look up and let your eyes roam the wide sky.",
+      "q": "how to watch a meteor shower for kids"
+    },
+    "eyes": {
+      "h": "NASA's Eyes on the Solar System",
+      "p": "NASA's Eyes is a free screen model of the Solar System. You can preview Europa Clipper's trip, or follow along while it happens in real time.",
+      "q": "NASA Eyes on the Solar System Europa Clipper"
+    }
+  },
+  "secs": [
+    {
+      "id": "clipper",
+      "t": "Europa Clipper swings by Earth",
+      "paras": [
+        0,
+        1
+      ],
+      "look": "Why does a Jupiter ship stop at Earth?",
+      "logic": {
+        "q": "Why does Europa Clipper visit Earth on December 3rd?",
+        "o": [
+          "To pick up new parts",
+          "Earth's gravity turns it and gives it speed for Jupiter",
+          "To land on the Moon first"
+        ],
+        "a": 1,
+        "why": "The ship uses Earth's gravity to change course and gain speed for the long trip to Jupiter, arriving in 2030."
+      },
+      "keys": [
+        [
+          "Europa Clipper returns to Earth on December 3rd",
+          "december 3rd|return visit"
+        ],
+        [
+          "Earth's gravity gives it speed",
+          "gravity"
+        ],
+        [
+          "it arrives at Jupiter in 2030",
+          "2030"
+        ],
+        [
+          "preview or follow live with NASA's Eyes",
+          "preview|eyes"
+        ]
+      ],
+      "model": "Europa Clipper returns to Earth on December 3rd, using Earth's gravity to turn and gain speed for Jupiter. It arrives in 2030; preview or follow it live with NASA's Eyes on the Solar System."
+    },
+    {
+      "id": "geminids",
+      "t": "The Geminid meteor shower",
+      "paras": [
+        2,
+        3
+      ],
+      "look": "When are the Geminids best, and why are they odd?",
+      "logic": {
+        "q": "Where does the Geminids' dust come from?",
+        "o": [
+          "From a comet, like most showers",
+          "From an asteroid-like object",
+          "From the Moon"
+        ],
+        "a": 1,
+        "why": "Most showers are comet debris, but the Geminids' bits come from an asteroid-like object. The thin Moon sets early, leaving dark skies."
+      },
+      "keys": [
+        [
+          "the Geminids peak December 13th to 14th",
+          "december 13th"
+        ],
+        [
+          "meteors seem to spread from Gemini but need not be stared at",
+          "radiate|gemini"
+        ],
+        [
+          "dust from an asteroid-like object, not a comet",
+          "asteroid"
+        ],
+        [
+          "best view tips: dark sky, half an hour, look up",
+          "half an hour|city lights"
+        ]
+      ],
+      "model": "The Geminids peak overnight December 13th to 14th, bright meteors seeming to radiate from Gemini. Most showers are comet debris, but their dust comes from an asteroid-like object; the early-setting crescent Moon leaves darker skies. Get away from city lights and let your eyes adjust half an hour."
+    },
+    {
+      "id": "solstice-supermoon",
+      "t": "Solstice, triangle, and supermoon",
+      "paras": [
+        4,
+        5,
+        6
+      ],
+      "look": "What December sky treats close the month?",
+      "logic": {
+        "q": "What makes a supermoon?",
+        "o": [
+          "A full Moon near the closest part of its orbit",
+          "A bigger Moon than usual by far",
+          "The Moon turning red"
+        ],
+        "a": 0,
+        "why": "A supermoon is a full Moon near the closest part of its orbit around Earth. It looks slightly bigger and brighter, though the difference is subtle."
+      },
+      "keys": [
+        [
+          "winter solstice on December 21st, shortest day up north",
+          "december 21st|solstice"
+        ],
+        [
+          "the Winter Triangle via Orion's Belt to Sirius",
+          "sirius|orion"
+        ],
+        [
+          "a supermoon on December 23rd, slightly bigger",
+          "supermoon|december 23rd"
+        ]
+      ],
+      "model": "December 21st brings the winter solstice, the north's shortest day and the south's longest. Long nights reveal the Winter Triangle: follow Orion's Belt down to Sirius, add Betelgeuse and Procyon. A supermoon follows on December 23rd, slightly bigger and brighter."
+    }
+  ],
+  "struct": {
+    "0": [
+      [
+        "News",
+        "On December 3rd, NASA's Europa Clipper makes a return visit to Earth on its journey to Jupiter's icy moon, Europa."
+      ],
+      [
+        "How",
+        "It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter."
+      ]
+    ],
+    "1": [
+      [
+        "Date",
+        "Europa Clipper is scheduled to arrive at Jupiter in 2030."
+      ],
+      [
+        "Watch",
+        "Check out NASA's Eyes on the Solar System to preview this event or follow along in real time."
+      ]
+    ],
+    "2": [
+      [
+        "Teaser",
+        "Next up, one of the best meteor showers of the year."
+      ],
+      [
+        "Peak",
+        "The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the sky."
+      ],
+      [
+        "Where to look",
+        "The meteors appear to radiate from the constellation Gemini, but you don't have to look straight at Gemini to see them."
+      ],
+      [
+        "Tip",
+        "Just find a wide view of the sky."
+      ]
+    ],
+    "3": [
+      [
+        "Usual source",
+        "Most meteor showers come from comet debris."
+      ],
+      [
+        "Odd one out",
+        "The Geminids are different."
+      ],
+      [
+        "Real source",
+        "Their tiny bits of debris come from an asteroid-like object."
+      ],
+      [
+        "Perfect night",
+        "This year, the crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting Geminids meteors."
+      ],
+      [
+        "Best view",
+        "For the best view, get away from city lights, give your eyes around a half an hour to adjust to the dark, and look up."
+      ]
+    ],
+    "4": [
+      [
+        "Date",
+        "On December 21st, the winter solstice arrives."
+      ],
+      [
+        "North",
+        "For the Northern Hemisphere, it's the shortest day and longest night of the year."
+      ],
+      [
+        "South",
+        "In the Southern Hemisphere, it's the opposite."
+      ],
+      [
+        "Treat",
+        "December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon."
+      ]
+    ],
+    "5": [
+      [
+        "Start",
+        "Start by finding Orion's Belt."
+      ],
+      [
+        "Follow",
+        "Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky."
+      ],
+      [
+        "Finish",
+        "Then look for reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle."
+      ]
+    ],
+    "6": [
+      [
+        "Teaser",
+        "December has one more skywatching treat, a supermoon."
+      ],
+      [
+        "Date",
+        "The Moon reaches full phase on December 23rd."
+      ],
+      [
+        "What",
+        "A supermoon happens {when} a full Moon occurs near the closest part of its orbit around Earth."
+      ],
+      [
+        "How much",
+        "It can look a little bigger and brighter than the average full Moon, though the difference is subtle."
+      ]
+    ]
+  },
+  "role": {
+    "0": [
+      "story",
+      "Europa Clipper swings by Earth for gravity speed"
+    ],
+    "1": [
+      "predict",
+      "arrival in 2030; preview or follow live"
+    ],
+    "2": [
+      "story",
+      "best meteor shower peaks Dec 13–14"
+    ],
+    "3": [
+      "reason",
+      "asteroid dust, dark skies, best-view tips"
+    ],
+    "4": [
+      "background",
+      "solstice flips day length north vs south"
+    ],
+    "5": [
+      "method",
+      "find the triangle via Orion's Belt to Sirius"
+    ],
+    "6": [
+      "ending",
+      "supermoon closes the month, barely bigger"
+    ]
+  },
+  "gsent": {
+    "0": [
+      "On December 3rd, a NASA ship swings by Earth. It is going to Europa, a moon of Jupiter.",
+      "Earth's pull turns the ship and speeds it up."
+    ],
+    "1": [
+      "It will reach Jupiter in 2030.",
+      "You can watch the trip on NASA's Eyes on the Solar System, ahead of time or live."
+    ],
+    "2": [
+      "Soon comes a top meteor shower.",
+      "The Geminids peak on the night of December 13th to 14th. Bright meteors cross the sky.",
+      "They seem to spread out from Gemini. You do not need to stare at Gemini.",
+      "Just find wide sky."
+    ],
+    "3": [
+      "Most showers come from comet dust.",
+      "Geminid dust comes from a rock like an asteroid.",
+      "This year the thin Moon sets early, so skies stay dark and viewing is ideal.",
+      "Get away from city lights.",
+      "Let your eyes adjust for half an hour, then look up."
+    ],
+    "4": [
+      "December 21st is the winter solstice.",
+      "Up north it is the shortest day and the longest night.",
+      "Down south it flips.",
+      "Long nights help you find the Winter Triangle: Sirius, Betelgeuse and Procyon."
+    ],
+    "5": [
+      "Find Orion's Belt first.",
+      "Follow its stars down to Sirius, the brightest star.",
+      "Add red Betelgeuse and close Procyon to close the triangle."
+    ],
+    "6": [
+      "December has one more treat: a supermoon.",
+      "The Moon is full on December 23rd, near its closest path point.",
+      "It looks a bit bigger and brighter than usual.",
+      "But you will hardly tell."
+    ]
+  },
+  "xray": {
+    "follow-stars": {
+      "name": "Follow the line down to…",
+      "chunks": [
+        [
+          "Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky. ",
+          "follow + find",
+          2
+        ],
+        [
+          "Then look for reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle.",
+          "find + finish",
+          5
+        ]
+      ],
+      "pattern": "Follow ___ down to ___. Then look for ___ to complete ___.",
+      "tip": "Sky guides work like treasure maps: start at a bright landmark, follow a line, and add one star at a time until the shape is done.",
+      "try": "Follow the three stars down to find the brightest star, then look for a red one to finish.",
+      "check": "\\bfollow\\b.+\\bto find\\b"
+    }
+  },
+  "views": {
+    "eyes": [
+      [
+        "Picture",
+        "bg:eyes"
+      ]
+    ],
+    "bestviewbg": [
+      [
+        "Picture",
+        "bg:bestviewbg"
+      ]
+    ]
+  },
+  "world": {
+    "style": "explainer",
+    "map": "December night sky",
+    "cast": {
+      "guide": {
+        "name": "Nova",
+        "role": "Sky guide"
+      },
+      "critic": {
+        "name": "Quinn",
+        "role": "Question asker"
+      }
+    },
+    "places": [
+      {
+        "sec": "clipper",
+        "name": "Europa Clipper's Swing-by",
+        "icon": "🚀",
+        "pin": [
+          180,
+          320,
+          "l"
+        ],
+        "intro": "A NASA ship is swinging past Earth on December 3rd, stealing speed from Earth's gravity on its way to Jupiter.",
+        "quest": "Read the Clipper part and find why the swing-by helps.",
+        "clue": "Watch what Earth's pull does to the ship.",
+        "talk": [
+          [
+            "guide",
+            "Welcome to December's sky! First stop: a ship stealing Earth's speed."
+          ],
+          [
+            "critic",
+            "Who says so? NASA does. How can Earth's pull speed a ship up?"
+          ]
+        ]
+      },
+      {
+        "sec": "geminids",
+        "name": "Geminid Meteor Night",
+        "icon": "☄️",
+        "pin": [
+          500,
+          170,
+          "c"
+        ],
+        "intro": "On the night of December 13th to 14th, bright meteors streak across the whole sky in one of the year's best showers.",
+        "quest": "Read the Geminids part and find when to look and where the dust comes from.",
+        "clue": "Find the peak night and the odd dust source.",
+        "talk": [
+          [
+            "guide",
+            "Meteors tonight! Find wide, dark sky and give your eyes time."
+          ],
+          [
+            "critic",
+            "Who is missing? City lights. What else could ruin the view?"
+          ]
+        ]
+      },
+      {
+        "sec": "solstice-supermoon",
+        "name": "Solstice & Supermoon",
+        "icon": "🌙",
+        "pin": [
+          820,
+          360,
+          "r"
+        ],
+        "intro": "December 21st flips day and night, long nights show the Winter Triangle, and a supermoon closes the month on the 23rd.",
+        "quest": "Read the last part and find the triangle's three stars and the supermoon date.",
+        "clue": "Belt leads down to the brightest star.",
+        "talk": [
+          [
+            "guide",
+            "Shortest day, longest night — then a supermoon to finish. Follow Orion's Belt down!"
+          ],
+          [
+            "critic",
+            "Is it true everywhere? Down south the solstice flips. Check the map side."
+          ]
+        ]
+      }
+    ]
+  },
+  "source": {
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "publisher": "NASA",
+    "edition": "What's Up: December 2026 Skywatching Tips, 1 December 2026",
+    "published": 2026,
+    "excerptNote": "seven body paragraphs whole and in order, from Europa Clipper through the supermoon; headline, standfirst and sign-off cut; no words inside cut",
+    "authorDeathYear": 0
+  },
+  "license": {
+    "status": "public-domain-us-gov",
+    "basis": "This is a US government work: NASA is a US federal agency and this article is NASA-authored, first published 1 December 2026, so it is public domain in the United States under 17 U.S.C. 105 (works of the US federal government are not copyrighted).",
+    "attribution": "NASA, What's Up: December 2026 Skywatching Tips (1 December 2026), https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "shareAlike": false,
+    "reviewedBy": "BRID-5",
+    "reviewedAt": "2026-12-15"
+  },
+  "review": {
+    "pass": 2,
+    "by": "BRID-8",
+    "at": "2026-12-15",
+    "findingsClosed": 9
+  }
+}
