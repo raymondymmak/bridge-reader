@@ -1,5 +1,9 @@
 import { store } from "./store.js";
 import * as _data from "./data/content.js";
+import { parse, strip, txt, cardsOf, walkAll } from "./data/markup.js";
+import { syl, wordsOf, fk, gradeLabel } from "./data/metrics.js";
+import { STORIES } from "./data/library.generated.js";
+import { applyStory } from "./data/library.js";
 const {
   V,
   person,
@@ -296,41 +300,22 @@ const READ=1, SHEET=2, REVIEW=3, DONE=4;
 const DAY=86400000, GAPS=[0,1,3,7,14];
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const strip=o=>o.replace(/\*(.+?)\*/g,"$1");
+/* strip moved to data/markup.js (txt depends on it) */
 
 const S={step:0, zh:false, texts:["nyt"], layer:null, page:false, flip:new Set(), seen:{}, met:{}, mem:store.get("mem",{}), review:null, xopen:null, lensY:null, sheet:null, sheetStats:{knew:0,total:0}};
 
-/* ---------- parsing the markup ---------- */
-const MARKS=["<<","[[","{{","((","^^"];
-function parse(s){
-  const out=[]; let i=0;
-  while(i<s.length){
-    if(s.startsWith("<<",i)){const j=s.indexOf(">>",i+2);let body=s.slice(i+4,j),rep=null;const k=body.lastIndexOf("=>");if(k>=0){rep=body.slice(k+2);body=body.slice(0,k)}out.push({k:"det",t:s[i+2],rep,kids:parse(body)});i=j+2;continue}
-    if(s.startsWith("[[",i)){const j=s.indexOf("]]",i);const f=s.slice(i+2,j).split("|");out.push({k:"ph",o:f[0],p:f[1],g:f[2]||f[1],card:f[3]||"",nu:f[4]||""});i=j+2;continue}
-    if(s.startsWith("{{",i)){const j=s.indexOf("}}",i);const f=s.slice(i+2,j).split("|");out.push({k:"cw",w:f[0],card:f[1]});i=j+2;continue}
-    if(s.startsWith("((",i)){const j=s.indexOf("))",i);const f=s.slice(i+2,j).split("|");out.push({k:"bg",w:f[0],id:f[1]});i=j+2;continue}
-    if(s.startsWith("^^",i)){const j=s.indexOf("^^",i+2);out.push({k:"dn",s:s.slice(i+2,j)});i=j+2;continue}
-    let j=i+1; while(j<s.length&&!MARKS.some(m=>s.startsWith(m,j))) j++;
-    out.push({k:"t",s:s.slice(i,j)}); i=j;
-  }
-  return out;
-}
+/* ---------- parsing the markup (implementation in data/markup.js) ---------- */
+STORIES.forEach(story=>applyStory(story,{TEXTS,CARDS,BG,SEC,ROLE,STRUCT,GSENT,XRAY,VIEWS,TITLE_ZH,GIST,DEEP}));
+for(const k of Object.keys(CARDS)) if(!CARD_ORDER.includes(k)) CARD_ORDER.push(k);
 const DET={};
 Object.values(TEXTS).forEach(T=>{
   T.titleN=parse(T.title);
   T.paras.forEach((p,i)=>{p.pid=T.id+i; p.text=T.id; if(p.gs)p.gsN=parse(p.gs); if(p.x){p.n=parse(p.x); let k=0; const walk=ns=>ns.forEach(n=>{if(n.k==="det"){n.did=p.pid+"d"+(k++);DET[n.did]={...n,pid:p.pid,text:T.id};walk(n.kids)}}); walk(p.n)}});
 });
 
-/* text of a node list at one layer: o original, p plain, g gist, d deep */
-function txt(ns,L){return ns.map(n=>n.k==="t"?n.s:n.k==="ph"?(L==="p"?n.p:L==="g"?n.g:strip(n.o)):n.k==="cw"||n.k==="bg"?n.w:n.k==="dn"?(L==="d"?" ("+n.s+")":""):n.k==="det"?(L==="g"?(n.rep||""):txt(n.kids,L)):"").join("")}
-function cardsOf(ns,out=[]){ns.forEach(n=>{if((n.k==="ph"||n.k==="cw")&&n.card)out.push(n.card);if(n.k==="det")cardsOf(n.kids,out)});return out}
-function walkAll(ns,f){ns.forEach(n=>{f(n);if(n.k==="det")walkAll(n.kids,f)})}
+/* txt/cardsOf/walkAll live in data/markup.js; syl/wordsOf/fk/gradeLabel in data/metrics.js */
 
 /* ---------- reading level & how much each layer keeps ---------- */
-function syl(w){w=w.toLowerCase().replace(/[^a-z]/g,"");if(!w)return 0;if(w.length<=3)return 1;w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,"").replace(/^y/,"");const m=w.match(/[aeiouy]{1,2}/g);return m?m.length:1}
-const wordsOf=t=>t.match(/[A-Za-z0-9][A-Za-z0-9’'%-]*/g)||[];
-function fk(t){const w=wordsOf(t),s=Math.max(1,(t.match(/[.!?](?=["”’)]?(\s|$))/g)||[]).length);return {words:w.length,sents:s,grade:0.39*w.length/s+11.8*w.reduce((a,x)=>a+syl(x),0)/Math.max(1,w.length)-15.59}}
-function gradeLabel(g){return g>=16?"college+":g>=13?"college":"grade "+Math.max(1,Math.round(g))}
 const STATS={};
 Object.values(TEXTS).forEach(T=>{
   const body=L=>T.paras.filter(p=>p.n).map(p=>txt(p.n,L)).join("\n");
@@ -440,7 +425,7 @@ function seenDots(id){const n=Math.min(S.seen[id]||0,5);return `<span class="mem
 function bump(id){S.seen[id]=(S.seen[id]||0)+1}
 
 function startHTML(){
-  const due=dueWords(), LIB=["nvda","idp","nest","goals","ece","hs","hied","threat","promise","help","siegler","nyt","paper"];
+  const due=dueWords(), LIB=["nvda","idp","nest","goals","ece","hs","hied","threat","promise","help","siegler","nyt","paper",...STORIES.map(s=>s.id).filter(id=>TEXTS[id])];
   const demoP=TEXTS.threat.paras[4];
   const card=id=>{const T=TEXTS[id],st=STATS[id];return `<div class="tcard"><span class="genre" style="border-color:var(${T.gcol})">${esc(T.genre)}</span>
     <h3>${esc(txt(T.titleN,"o"))}</h3><span class="src">${esc(T.by)} · ${esc(T.src)}</span>

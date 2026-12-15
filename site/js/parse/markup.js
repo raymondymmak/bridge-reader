@@ -1,2 +1,3 @@
-/** Markup helpers live in app.js (from “parsing the markup” through walkAll). */
+/** Markup helpers live in ../data/markup.js (shared by reader + validator). */
+export { parse, strip, txt, cardsOf, walkAll } from "../data/markup.js";
 export { store } from "../store.js";
